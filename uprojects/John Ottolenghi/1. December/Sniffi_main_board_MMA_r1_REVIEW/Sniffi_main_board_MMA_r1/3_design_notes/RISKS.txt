@@ -1,0 +1,87 @@
+Sniffi main board MMA r1 - risk list (3 Dec 2026)
+=================================================
+Checks passed (KiCad 10.0.8, 3 Dec): electrical check 0 errors; layout check 0 errors, 0 unconnected,
+board = schematic (0 differences). Gerbers, drill and pick-and-place were re-exported from the board and are
+identical to the files in 2_fab_package. BOM = pick-and-place (136 parts each, same references).
+Every chip pin was checked against its datasheet (AUDIT_2026-12-01.md). No human engineer has reviewed the board.
+
+The numbers in brackets are the item numbers in AUDIT_2026-12-01.md.
+
+FOUND IN THE AUDIT AND FIXED
+ a. Charger cell mid-point (the BLOCKER, #1). The 1M/1M divider could not drive the BQ25887 MID pin.
+    R58/R59 are now not fitted. The pack's real mid-point wire is soldered into J2 pin 2.
+ b. Inductors (#2): XAL4020 is discontinued and the 4.7 uH value never existed. Now Coilcraft XGL4020-102MEC (L1)
+    and XGL4020-472MEC (L2, L3).
+ c. Switches (#3): now KMR221NGLFS, the version without the ground tab, which matches the footprint.
+ d. Assembler README (#4, #21, #23, #27): not-fitted list and counts corrected; reflow order, J3 shell tabs and
+    "1 oz on all four layers" added.
+ e. Vias on the battery path (#7, #8), changed 3 Dec. Between the top layer and the battery plane there are now
+    8 vias next to F1 (was 3), 6 next to Q2 (was 3), 2 at the charger's BAT pins (was 1) and 3 at the 5 V buck
+    input (was 2). The copper from the vias to Q2's source pins went from 0.6 to 1.0 mm wide. The 5 V buck's input
+    pin and its capacitor C13 are now joined on the top layer. Nothing else moved; the checks were re-run.
+ f. Buck regulator input loops, changed 3 Dec. On U3 (5 V) and U8 (6 V) the input capacitor now connects to both
+    the input pin and the ground pin with top-layer copper. Before, each side met only through its own via and
+    the planes. At U3 the +5 V track that ran between the capacitor and the ground pin now hops to the bottom
+    layer through two 0.6 / 0.3 mm vias.
+
+KNOWN AND NOT CHANGED - WE WOULD LIKE YOUR OPINION ON THESE FIRST
+ 1. The new battery-path vias (item e above) have not been looked at by anyone but us. They make more holes in the
+    In1 ground plane at those four spots; the largest group, under Q2, is about 3 x 3.5 mm. Per via the load is now
+    about 0.6-0.7 A at the fuse and at Q2, and about 1.1 A at the charger at full charge current.
+ 2. Charger capacitors after DC-bias derating (#9, #10, #11): C12 (BAT, 10 uF 0805), C9-C11 (SNS, 3 x 22 uF),
+    C8 (REGN, 4.7 uF 10 V 0603) are all below what TI asks for once derated.
+ 3. Fuse margin (#6): heater 3.5-4.1 A plus 0.5-0.7 A for the rest is 80-95 % of the 5 A fuse. The fuse is in a
+    clip holder, so a 7 A fuse can be tried.
+ 4. INA226 range (#5): full scale is 4.096 A with the 20 milliohm shunt. A cold coil of 2.0 ohm at 8.4 V is at
+    the limit. The coil must be 2.2 ohm or more when cold.
+ 5. Dead-man release (#14): when ALIVE stops, Q2 can sit half-on for 50-150 ms. Firmware must drive COL_EN low
+    first on every error path. The dead-man is the backstop only.
+ 6. D5, the heater freewheel diode, is an MBR0540 (0.5 A) on a coil that carries up to 4 A. The coil is a few
+    turns of wire with very little inductance, so the pulse is short. Not checked by calculation.
+ 7. No pack thermistor (#13): a fixed 10 k tells the charger the pack is always at 25 C. Firmware must block
+    charging when it is too cold or too hot.
+ 8. The charger has no power path (#16) and starts at a 500 mA input limit (#17). Firmware must keep the loads idle
+    while charging and raise the input limit from the CC-pin reading.
+ 9. Reverse battery (#19): D1 clamps and blows F1, but the charger and the bucks see about -1 V for a moment
+    (their limit is -0.3 V). The leads are soldered once, by hand, with + and - marked on the board.
+10. No ESD parts on the Qwiic, Hall, pump, fan and heater plugs (#18).
+11. 3.3 V regulator heat (#12): the LDO drops 5 V to 3.3 V. Fine on average, hot during long Wi-Fi bursts.
+12. ESP32 antenna keep-out is 34 mm wide, not the 45 mm Espressif shows. The USB-C socket's metal shell sits
+    just outside it. Wi-Fi and Bluetooth range is not known until a board is built.
+13. Sensor chamber: 21 tented vias inside the sealed area. If the mask does not close them they leak air into
+    a chamber that measures ppb levels. The keep-out area drawn in the board file covers only one of the four
+    sides of the gasket band; the other three sides were checked by script (no vias, no pads, 3 short tracks pass
+    under the band on the top layer).
+14. Footprints not compared with a maker drawing: the XGL4020 inductors sit on KiCad's XAL4020 footprint;
+    USB4105, Micro-Fit, JST PH and SH, the fuse holder, the BME680 and the KMR2 pad sizes are the stock
+    KiCad footprints (pin numbers were checked, pad dimensions were not).
+15. SGP41 pads are 0.45 mm long; Sensirion draws about 0.53-0.55 mm (#22).
+16. TGS2620 pin positions on the can were taken from Figaro's text, not from the drawing. It is fitted by hand,
+    so it will be checked against the real part first.
+17. Resistors in the BOM have value, tolerance and size but no maker part number.
+18. The stack-up is not defined in the board file (PCBWay standard 4-layer). Nothing on the board needs
+    controlled impedance except the short USB 2.0 pair, which is not impedance-controlled.
+19. Battery drain when off is about 45 uA (#25).
+20. The +5 V hop at U3 (item f above) has not been looked at by anyone but us. That track is the 5 V regulator's
+    feedback sense and carries up to about 0.6 A to the 3.3 V regulator, now through two more small vias.
+21. A comment in the circuit file says the charger input ceiling is 3.3 A. That is TI's maximum; typical is 2.9 A (#20).
+
+FIRST POWER-UP CHECKS (a full test plan is not written yet)
+ 1. Before the battery: check with a meter that + and - are not shorted and that the fuse is in.
+ 2. First power from a bench supply on the battery pads (7.4 V, limited to 0.5 A), not from the pack and not from
+    USB. Hold SW1 and check +5 V, +3.3 V and +6 V.
+ 3. With blank firmware, press and release SW1 on battery: PWR_EN must fall back to 0 V (TP5). The board must not
+    stay on by itself.
+ 4. With blank firmware the heater plug J5 must stay at 0 V (Q2 off). HEAT_ARM (TP6) must be 0 V.
+ 5. Solder the battery leads and the mid-point wire. Check the mid-point reads half the pack voltage at J2 pin 2
+    before plugging in USB.
+ 6. Charge with USB. Read the charger over I2C (0x6B): both cell voltages must look right and charging must reach
+    the end, not stop early.
+ 7. Heater: first run with a power resistor in place of the coil. Stop the ALIVE signal and confirm the heater
+    drops out in about half a second.
+ 8. Fit the TGS2620 last, after checking its pins against the footprint.
+
+AT ORDER TIME
+ - 5 bare boards, 2 of them assembled (Brett, 1 Dec).
+ - Tell PCBWay: 1 oz copper on the inner layers too, ENIG, vias tented both sides, no board wash, no coating.
+ - Re-check stock of every part. No substitutes without approval.

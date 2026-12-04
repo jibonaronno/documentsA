@@ -1,0 +1,53 @@
+MSE4 control board r1 - risk list (3 Dec 2026, after the final re-check)
+================================================
+Checks passed: KiCad electrical check 0 errors / 0 warnings; layout check 0 errors, 0 unconnected,
+board = schematic (0 differences); every footprint pad matches a schematic pin; every chip pin checked
+against its datasheet (REVIEW.md).  16 layout WARNINGS remain, all cosmetic: 15 silkscreen (WAGO outlines touch
+the board edge; one module label touches its outline - PCBWay trims these) and 1 short stub of battery copper that
+ends inside the wide battery track.  The package was checked against the board (check_package.py): layers, outline,
+hole counts, BOM = pick-and-place.
+
+FOUND AND FIXED IN THE FINAL RE-CHECK (3 Dec)
+ a. On/off latch would have come up ON when the battery is plugged in (C14 moved to the 3.3 V rail; simulated).
+ b. SEN66 socket was facing into the board (turned round; opening now at the front edge).
+ c. Main power path had 3 vias into the power plane (now 11), ground return 3 (now 6), battery minus 2 (now 4).
+ d. ENC2 had no "G" mark; all four encoder sockets now have "G" at pin 1.
+
+MUST DO AT FIRST POWER-UP (in the test plan)
+ 1. Encoder plug orientation. Wire order confirmed (black GND, yellow A, green B, blue VCC) but the plug has no
+    pin-1 mark, so which way it sits in a genuine Molex socket is checked with a meter before power.
+    If reversed: flip the 4 crimp contacts in each plug (about 5 min per cable).
+ 2. XT60 polarity. The + / - marks come from KiCad's footprint; AMASS's drawing has no marks. Check the battery
+    lead with a meter. A wrong lead does NOT damage the board (everything before the switch survives reverse polarity).
+ 3. Soft on/off latch is my own circuit (no maker reference exists for it). It is test step 1-3.
+
+KNOWN LIMITS / DESIGN CHOICES
+ 4. Board is 120 x 90 mm (target was ~100 x 80): the parts alone need ~7700 mm2. The case CAD must use the new
+    outline, the 4 M3 holes (4.5 mm in from each corner) and the connector edges shown in the labelled picture.
+ 5. Motor output tracks are 0.45-1.0 mm wide (1 oz copper). Fine at normal current; at a full 2 A stall they warm
+    by roughly 25 C. Do not run stalled for minutes.
+ 6. Fan on the 5 V option (JP2 rear pair): keep it under ~1 A. Bigger fans: use the battery option.
+ 7. Bulk capacitance is 4 x 100 uF + ceramics (the 470 uF cans did not fit). Enough for these motors; inrush ~0.5 A.
+ 8. The 12 V module input is rated 22 V; the 18 V TVS clamps up to ~29 V during a very large surge.
+ 8a. No hardware "force off": off is done by the Pico. If the Pico firmware hangs, pull the 20 A fuse or the battery plug.
+ 8b. Battery gauge (INA226) only counts while the board is ON. Charging on the dock with the robot off is not counted
+     (firmware should reset to "full" when the charger tapers). At high discharge current its inputs sit a few mV
+     below ground (inside the absolute rating, slightly outside the datasheet's 0 V measuring range).
+ 8c. The button's ring LED is switched, not dimmed: it sees battery voltage (up to 14.6 V on a 12 V LED).
+ 9. WAGO wire-entry side was worked out from WAGO's dimensioned side view (no 3D model installed). High confidence;
+    compare the first terminal with the board before soldering.
+10. Signal routing is autorouted (Freerouting); power paths hand-drawn. No outside engineer reviewed it.
+    Two signals (M3_IN1 and ENC3_B) could not be finished by the autorouter and were completed by a small
+    maze-router script: they use 6 and 10 vias and short hops (6.5 mm and 10.4 mm) on the inner power layer, which
+    leaves thin slits in that plane. Electrically fine for these slow signals; it is not pretty.
+10a. Power copper: battery path is good for about 16 A continuous at a 20 C rise (the fuse is 20 A; the robot draws
+    about 5 A, peaks 12-14 A). audit_power.py lists every high-current pad.
+11. Pico USB pads: TP2 = D-, TP3 = D+ taken from the official KiCad footprint labels (Brett's decision).
+
+AT ORDER TIME
+ 0. Order = 2 assembled boards (Brett, 3 Dec). Each board needs its own pair of Pololu modules (D36V50F5 + S13V25F12):
+    the email to Jan asked for ONE of each, so a second pair is needed for board 2.
+    PCBWay's pre-payment review checks files and manufacturability; it does not check that the circuit works.
+12. Re-check stock of every part. Tell PCBWay: authorized distributors or LCSC only, no substitutes without approval.
+    LTC4368 must be the "-1" version (LTC4368IMS-1#PBF).
+13. Two-sided assembly: 58 small parts are on the bottom side.

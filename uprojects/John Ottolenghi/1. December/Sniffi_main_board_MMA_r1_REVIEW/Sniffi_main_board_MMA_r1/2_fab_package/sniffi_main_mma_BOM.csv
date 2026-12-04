@@ -1,0 +1,58 @@
+Item #,Ref Des,Qty,Manufacturer,Mfg Part #,Description / Value,Package / Footprint,Type,Notes
+1,"C1, C2, C5, C6, C9, C10, C11, C15, C16, C35, C36",11,,GRM31CR61E226KE15L,22 uF 25 V X5R 1206,C_1206_3216Metric,SMD,
+2,"C3, C14, C20, C23, C24, C26, C27, C28, C29, C30, C31, C32, C34, C40, C41, C42, C43, C44",18,,CL10B104KB8NNNC,100 nF 50 V X7R 0603,C_0603_1608Metric,SMD,
+3,"C4, C17, C21, C25, C38, C39, C45, C46",8,,CL10A105KA8NNNC,1 uF 25 V X5R 0603,C_0603_1608Metric,SMD,
+4,C7,1,,CL10B473KB8NNNC,47 nF 50 V X7R 0603,C_0603_1608Metric,SMD,
+5,C8,1,,CL10A475KP8NNNC,4.7 uF 10 V X5R 0603,C_0603_1608Metric,SMD,
+6,"C12, C13, C18, C19, C33",5,,GRM21BR61E106KA73L,10 uF 25 V X5R 0805,C_0805_2012Metric,SMD,
+7,C37,1,,CL10C101JB8NNNC,100 pF 50 V C0G 0603,C_0603_1608Metric,SMD,
+8,D1,1,onsemi,SS34,reverse-battery clamp (blows F1),D_SMA,SMD,
+9,"D2, D3",2,Nexperia,BAT54C,"dual Schottky, common cathode",SOT-23,SMD,
+10,"D5, D6, D8",3,onsemi,MBR0540T1G,Schottky 40 V 0.5 A,D_SOD-123,SMD,
+11,D9,1,onsemi,1N4148WS,drops the LED supply so 3.3 V data is read reliably,D_SOD-323,SMD,
+12,D10,1,Nexperia,BAT54S,"dual Schottky, series pair (charge pump)",SOT-23,SMD,
+13,F1,1,Littelfuse,0154005.DR,5 A fast fuse in a clip holder (OMNI-BLOK); spare fuse 0451005.MRL,Fuseholder_Littelfuse_Nano2_154x,SMD,
+14,J3,1,GCT,USB4105-GF-A,"USB-C receptacle, USB 2.0, 16 pin",USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,SMD,
+15,J5,1,Molex,43650-0200,"Micro-Fit 3.0 2-pin, heater coil",Molex_Micro-Fit_3.0_43650-0200_1x02_P3.00mm_Horizontal,THT,
+16,"J6, J11",2,JST,S2B-PH-SM4-TB,JST PH 2-pin,JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal,SMD,
+17,J9,1,JST,SM04B-SRSS-TB,"JST SH 4-pin, Qwiic/STEMMA QT expansion",JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,SMD,
+18,J10,1,JST,SM03B-SRSS-TB,"JST SH 3-pin, wand Hall sensor",JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,SMD,
+19,L1,1,Coilcraft,XGL4020-102MEC,"1 uH shielded inductor 4x4x2 mm (XGL4020 replaces the discontinued XAL4020, same land pattern)",L_Coilcraft_XAL4020-XXX,SMD,
+20,"L2, L3",2,Coilcraft,XGL4020-472MEC,4.7 uH shielded inductor 4x4x2 mm (XGL4020 replaces the discontinued XAL4020),L_Coilcraft_XAL4020-XXX,SMD,
+21,LED1,1,Worldsemi,WS2812B-2020,RGB status LED,LED_WS2812B-2020_PLCC4_2.0x2.0mm,SMD,
+22,Q2,1,Diodes Inc,DMP3013SFV-7,"P-channel MOSFET 30 V 17 mOhm, heater high-side switch",Diodes_PowerDI3333-8,SMD,
+23,"Q4, Q8",2,Nexperia,2N7002,"N-channel MOSFET, gate driver",SOT-23,SMD,
+24,"Q5, Q7, Q10",3,Alpha & Omega,AO3400A,N-channel MOSFET 30 V 5.7 A,SOT-23,SMD,
+25,Q9,1,Nexperia,BSS84,P-channel MOSFET 50 V 130 mA (feeds the low-battery divider),SOT-23,SMD,
+26,"R1, R22",2,,,resistor 220k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+27,"R2, R5, R6, R7, R8, R16, R17, R23",8,,,resistor 100k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+28,"R3, R4",2,,,resistor 5.1k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+29,R9,1,,,resistor 383 ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+30,R10,1,,,resistor 5.23k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+31,R11,1,,,resistor 30.1k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+32,"R12, R18, R19, R24, R29, R34, R36, R39, R43, R52, R55, R56",12,,,resistor 10k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+33,R13,1,,,resistor 300 ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+34,"R14, R15",2,,,resistor 100 ohm 1 % 1206,R_1206_3216Metric,SMD,"any major brand, 1 %"
+35,"R20, R44, R50",3,,,resistor 1k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+36,"R21, R51",2,,,resistor 470k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+37,"R25, R26, R53, R54",4,,,resistor 4.7k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+38,"R27, R28",2,,,resistor 2.2k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+39,"R35, R37, R38, R42",4,,,resistor 100 ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+40,R45,1,,,resistor 1M ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+41,R46,1,,,resistor 63.4k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+42,R47,1,,,resistor 13.7k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+43,R48,1,,,resistor 158k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+44,R49,1,,,resistor 24.3k ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+45,R57,1,,,resistor 4.7 ohm 1 % 0603,R_0603_1608Metric,SMD,"any major brand, 1 %"
+46,RS2,1,Vishay,WSK2512R0200FEA,4-terminal current shunt 20m 1% 1 W,R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm,SMD,
+47,"SW1, SW2, SW3",3,C&K,KMR221NGLFS,top-push tactile switch (printed plunger from above),SW_Push_1P1T_NO_CK_KMR2,SMD,
+48,U1,1,Texas Instruments,BQ25887RGER,"2-cell boost charger with cell balancing, 5 V USB input",Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,SMD,
+49,U2,1,STMicroelectronics,USBLC6-2SC6,USB ESD protection,SOT-23-6,SMD,
+50,U3,1,Diodes Inc,AP63205WU-7,5 V 2 A buck regulator,TSOT-23-6,SMD,
+51,U4,1,Diodes Inc,AP2112K-3.3TRG1,3.3 V 600 mA regulator,SOT-23-5,SMD,
+52,U5,1,Espressif,ESP32-S3-MINI-1-N8,"ESP32-S3 module, 8 MB flash, PCB antenna",ESP32-S3-MINI-1_EdgeAntenna_Keepout17,SMD,leave unprogrammed; customer flashes over USB
+53,U7,1,Texas Instruments,INA226AIDGSR,current/voltage monitor (coil resistance = coil temperature),TSSOP-10_3x3mm_P0.5mm,SMD,
+54,U8,1,Diodes Inc,AP63200WU-7,"adjustable 2 A buck regulator, set to 6.0 V",TSOT-23-6,SMD,
+55,U9,1,Texas Instruments,ADS1115IDGSR,"16-bit ADC, I2C address 0x48 (reads the Figaro sensor)",TSSOP-10_3x3mm_P0.5mm,SMD,
+56,U11,1,Bosch Sensortec,BME680,"gas / humidity / temperature sensor, I2C address 0x77",Bosch_LGA-8_3x3mm_P0.8mm_ClockwisePinNumbering,SMD,"gas sensor: no-clean paste, NO board wash, NO conformal coating, keep the opening uncovered"
+57,U12,1,Sensirion,SGP41-D-R4,"VOC + NOx sensor, I2C address 0x59",Sensirion_SGP4x_DFN-6-1EP_2.44x2.44mm_P0.8mm,SMD,"gas sensor: no-clean paste, NO board wash, NO conformal coating, keep the opening uncovered; SGP41 is REFLOW ONLY (no hand soldering / rework iron, no ultrasonic)"

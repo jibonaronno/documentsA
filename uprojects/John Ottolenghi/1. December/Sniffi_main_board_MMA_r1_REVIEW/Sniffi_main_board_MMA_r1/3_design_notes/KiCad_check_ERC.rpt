@@ -1,0 +1,34 @@
+ERC report (2026-12-03T14:29:44, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(38.10 mm, 594.36 mm): Symbol Q5 [AO3400A]
+[lib_symbol_mismatch]: Symbol '2N7002' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(93.98 mm, 454.66 mm): Symbol Q4 [2N7002]
+[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(139.70 mm, 535.94 mm): Symbol Q10 [AO3400A]
+[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(152.40 mm, 596.90 mm): Symbol Q6 [AO3400A]
+[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(269.24 mm, 596.90 mm): Symbol Q7 [AO3400A]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(276.86 mm, 657.86 mm): Symbol U11 Pin 5 [SDO, Bidirectional, Line]
+    @(165.10 mm, 266.70 mm): Symbol U4 Pin 5 [VOUT, Power output, Line]
+[lib_symbol_mismatch]: Symbol '2N7002' doesn't match copy in library 'Transistor_FET'
+    ; warning
+    @(388.62 mm, 276.86 mm): Symbol Q8 [2N7002]
+
+ ** ERC messages: 7  Errors 0  Warnings 7
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

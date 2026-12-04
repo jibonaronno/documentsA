@@ -1,0 +1,4 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","1u","C_0603_1608Metric",10.300000,-9.400000,90.000000,top
+"J1","USB-C","USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",6.500000,-2.670000,180.000000,top
+"U1","USBLC6-2SC6","SOT-23-6",6.500000,-9.400000,0.000000,top

@@ -1,0 +1,82 @@
+** Drc report for sniffi_main.kicad_pcb **
+** Created on 2026-12-03T20:30:52 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 16 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(12.1450 mm, 39.7150 mm): Segment of F1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(22.0950 mm, 40.1750 mm): Segment of F1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(87.4400 mm, 40.3100 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(97.5600 mm, 40.3100 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(62.4250 mm, -0.8500 mm): Segment of U5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(62.7000 mm, 20.1000 mm): Segment of U5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(78.3000 mm, -0.6000 mm): Segment of U5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(35.9650 mm, 40.1100 mm): Segment of J5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(44.8350 mm, 39.1100 mm): Segment of J5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 38.0000 mm): Arc on Edge.Cuts
+    @(1.2400 mm, 40.4900 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(11.3600 mm, 40.4900 mm): Segment of J1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(11.8000 mm, 31.6000 mm): Footprint text of J1 (+)
+    @(12.5000 mm, 31.2000 mm): Pad 1 [/VBAT] of D1 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r1 - bottom' on B.Silkscreen
+    @(72.6400 mm, 36.6000 mm): Segment of D7 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(72.6400 mm, 38.6000 mm): Segment of D7 on B.Silkscreen
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r1 - bottom' on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r1 - bottom' on B.Silkscreen
+    @(76.6500 mm, 37.6000 mm): Pad 2 [/VALVE_N] of D7 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r1 - bottom' on B.Silkscreen
+    @(73.3500 mm, 37.6000 mm): Pad 1 [/+6V] of D7 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

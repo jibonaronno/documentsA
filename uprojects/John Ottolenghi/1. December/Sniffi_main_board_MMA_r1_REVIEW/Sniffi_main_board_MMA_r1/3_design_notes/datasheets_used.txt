@@ -1,0 +1,30 @@
+Sniffi main board MMA r1 - datasheets used in the pre-order check (AUDIT_2026-12-01.md)
+======================================================================================
+The PDFs are not in this zip. All are the makers' public datasheets.
+
+READ PIN BY PIN (every pin and the support parts checked against these)
+  Texas Instruments  BQ25887            SLUSD89B          2-cell boost charger
+  Diodes Inc         AP63200/1/3/5      DS41326 Rev 3-2   5 V and 6 V buck regulators
+  Diodes Inc         AP2112             -                 3.3 V regulator
+  Texas Instruments  INA226             SBOS547C          heater current / voltage monitor
+  Texas Instruments  ADS1115            -                 16-bit ADC
+  Sensirion          SGP41              v1.0              gas sensor (pin table, Fig. 6 circuit, Fig. 18 land pattern, 5.4 soldering)
+  Bosch Sensortec    BME680             DS001 rev 1.9     gas / humidity / temperature sensor
+  Espressif          ESP32-S3-MINI-1    v1.7              module (pin table 3-1)
+  Espressif          ESP32-S3 series    v2.2              strapping pins, ADC
+  Diodes Inc         DMP3013SFV         DS40141           heater P-FET (PowerDI3333-8)
+  Alpha & Omega      AO3400A            -                 low-side N-FETs
+  Vishay             WSK2512            doc 30108         4-terminal shunt
+  C&K                KMR2               -                 tactile switches (ground-pin option, land pattern)
+  Worldsemi          WS2812B-2020       V6                status LED
+  STMicroelectronics USBLC6-2SC6        (KiCad symbol)    USB ESD protection
+
+USED FOR ONE FACT ONLY
+  Coilcraft          XAL4020 -> XGL4020 cross-reference   inductor part numbers
+  Littelfuse         0451 / 0154 series                   fuse derating
+  Figaro             TGS2620                              pin functions (text only; the drawing was NOT read)
+
+NOT CHECKED AGAINST A DRAWING (stock KiCad 10 footprints trusted as they are)
+  GCT USB4105 (USB-C), Molex Micro-Fit 43650-0200, JST PH S2B-PH-SM4-TB, JST SH SM03B/SM04B-SRSS,
+  Littelfuse 154 fuse holder, Bosch LGA-8, C&K KMR2 pad sizes, WS2812B-2020 pin-1 corner,
+  Coilcraft XGL4020 land pattern (the board uses KiCad's XAL4020 footprint for the XGL4020 parts).
