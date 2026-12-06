@@ -1,0 +1,501 @@
+** Drc report for sniffi_main.kicad_pcb **
+** Created on 2026-12-06T22:12:10 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano2_154x' does not match copy in library 'Fuse'
+    Local override; warning
+    @(17.1200 mm, 37.5500 mm): Footprint F1
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenna_Keepout17' does not match copy in library 'sniffi'
+    Local override; warning
+    @(70.5000 mm, 9.7500 mm): Footprint U5
+
+** Found 0 unconnected pads **
+
+** Found 159 Footprint errors **
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(78.6000 mm, 29.9000 mm): Footprint C1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(57.6000 mm, 27.0000 mm): Footprint C2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(26.5000 mm, 38.0000 mm): Footprint C3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(95.4000 mm, 12.7000 mm): Footprint C4
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(98.6000 mm, 11.9000 mm): Footprint C5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(101.2000 mm, 11.9000 mm): Footprint C6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(102.1500 mm, 16.0000 mm): Footprint C7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(98.9000 mm, 21.8000 mm): Footprint C8
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(105.0000 mm, 19.7000 mm): Footprint C9
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(105.0000 mm, 22.1000 mm): Footprint C10
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(105.0000 mm, 24.5000 mm): Footprint C11
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(101.7000 mm, 20.9000 mm): Footprint C12
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(74.0000 mm, 28.1000 mm): Footprint C13
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(74.0000 mm, 22.2000 mm): Footprint C14
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(84.0000 mm, 23.5000 mm): Footprint C15
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(84.0000 mm, 28.4000 mm): Footprint C16
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(61.0000 mm, 23.5000 mm): Footprint C17
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(69.0000 mm, 23.5000 mm): Footprint C18
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(61.2000 mm, 9.6000 mm): Footprint C19
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(61.2000 mm, 6.2000 mm): Footprint C20
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(86.4000 mm, 10.0000 mm): Footprint C21
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(45.3000 mm, 18.3000 mm): Footprint C23
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(53.8000 mm, 36.6000 mm): Footprint C24
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(55.7000 mm, 15.6000 mm): Footprint C25
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(57.6000 mm, 13.0000 mm): Footprint C26
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(59.4000 mm, 19.8000 mm): Footprint C27
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(59.4000 mm, 13.0000 mm): Footprint C28
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(59.4000 mm, 6.2000 mm): Footprint C29
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(59.4000 mm, 9.6000 mm): Footprint C30
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(57.6000 mm, 19.8000 mm): Footprint C31
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(55.7000 mm, 22.8000 mm): Footprint C32
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(64.0000 mm, 34.1000 mm): Footprint C33
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(64.0000 mm, 28.0000 mm): Footprint C34
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(69.1000 mm, 35.4000 mm): Footprint C35
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(69.1000 mm, 38.0000 mm): Footprint C36
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(60.0000 mm, 34.0000 mm): Footprint C37
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(40.0000 mm, 7.6000 mm): Footprint C38
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(46.4000 mm, 7.6000 mm): Footprint C39
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(30.0000 mm, 20.0000 mm): Footprint C40
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(25.1000 mm, 26.0000 mm): Footprint C41
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(25.1000 mm, 14.0000 mm): Footprint C42
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(26.9000 mm, 26.0000 mm): Footprint C43
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(28.7000 mm, 26.0000 mm): Footprint C44
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(26.9000 mm, 14.0000 mm): Footprint C45
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(30.5000 mm, 14.0000 mm): Footprint C46
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(14.5000 mm, 31.2000 mm): Footprint D1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(50.5000 mm, 15.4000 mm): Footprint D2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(50.5000 mm, 11.6000 mm): Footprint D3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(47.7000 mm, 29.6000 mm): Footprint D5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(40.8000 mm, 15.2000 mm): Footprint D6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(75.0000 mm, 37.6000 mm): Footprint D7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(111.0000 mm, 18.5000 mm): Footprint D8
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(53.8000 mm, 33.0000 mm): Footprint D9
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(46.9000 mm, 4.0000 mm): Footprint D10
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(17.1200 mm, 37.5500 mm): Footprint F1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(32.0000 mm, 3.5000 mm): Footprint H1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(32.0000 mm, 36.5000 mm): Footprint H2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(111.0000 mm, 3.5000 mm): Footprint H3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(111.0000 mm, 36.5000 mm): Footprint H4
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(21.0000 mm, 7.5000 mm): Footprint H5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(21.0000 mm, 32.5000 mm): Footprint H6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(6.3000 mm, 36.3000 mm): Footprint J1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(92.5000 mm, 36.3000 mm): Footprint J2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(95.0000 mm, -6.4000 mm): Footprint J3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(39.9000 mm, 36.3000 mm): Footprint J5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(41.5000 mm, 3.7000 mm): Footprint J6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(78.0000 mm, 35.1000 mm): Footprint J7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(13.0000 mm, 3.2000 mm): Footprint J9
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(3.1000 mm, 4.8000 mm): Footprint J10
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(103.0000 mm, 36.3000 mm): Footprint J11
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(80.0000 mm, 14.4000 mm): Footprint J12
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(104.8500 mm, 12.8000 mm): Footprint L1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(79.1000 mm, 25.0000 mm): Footprint L2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(69.1000 mm, 31.0000 mm): Footprint L3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(50.0000 mm, 34.0000 mm): Footprint LED1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(44.5000 mm, 25.5000 mm): Footprint Q2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(44.5000 mm, 13.5000 mm): Footprint Q4
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(40.8000 mm, 12.0000 mm): Footprint Q5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(75.0000 mm, 33.5000 mm): Footprint Q6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(111.0000 mm, 13.5000 mm): Footprint Q7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(50.5000 mm, 19.2000 mm): Footprint Q8
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(50.5000 mm, 23.0000 mm): Footprint Q9
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(51.2000 mm, 4.0000 mm): Footprint Q10
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(57.6000 mm, 6.2000 mm): Footprint R1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(57.6000 mm, 9.6000 mm): Footprint R2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(89.8000 mm, 3.0000 mm): Footprint R3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(100.2000 mm, 3.0000 mm): Footprint R4
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(89.8000 mm, 6.4000 mm): Footprint R5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(100.2000 mm, 6.4000 mm): Footprint R6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(102.6000 mm, 7.0000 mm): Footprint R7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(57.6000 mm, 16.4000 mm): Footprint R8
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(97.2000 mm, 21.8000 mm): Footprint R9
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(93.6000 mm, 21.8000 mm): Footprint R10
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(92.0000 mm, 21.8000 mm): Footprint R11
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(90.4000 mm, 21.8000 mm): Footprint R12
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(95.5000 mm, 21.8000 mm): Footprint R13
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(110.0000 mm, 28.0000 mm): Footprint R14
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(112.6000 mm, 28.0000 mm): Footprint R15
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(104.4000 mm, 7.0000 mm): Footprint R16
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(106.2000 mm, 7.0000 mm): Footprint R17
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(79.3000 mm, 18.5000 mm): Footprint R18
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(81.1000 mm, 18.5000 mm): Footprint R19
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(54.0000 mm, 12.0000 mm): Footprint R20
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(54.0000 mm, 15.6000 mm): Footprint R21
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(55.7000 mm, 12.0000 mm): Footprint R22
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(59.4000 mm, 16.4000 mm): Footprint R23
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(86.4000 mm, 6.6000 mm): Footprint R24
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(61.2000 mm, 13.0000 mm): Footprint R25
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(61.2000 mm, 16.4000 mm): Footprint R26
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(61.2000 mm, 19.8000 mm): Footprint R27
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(82.9000 mm, 18.5000 mm): Footprint R28
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(85.5000 mm, 18.5250 mm): Footprint R29
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(44.0000 mm, 21.6000 mm): Footprint R34
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(45.8000 mm, 21.6000 mm): Footprint R35
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(48.0000 mm, 13.5000 mm): Footprint R36
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(47.6000 mm, 21.6000 mm): Footprint R37
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(44.0000 mm, 12.0000 mm): Footprint R38
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(45.8000 mm, 12.0000 mm): Footprint R39
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(79.0000 mm, 33.6000 mm): Footprint R40
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(80.8000 mm, 33.6000 mm): Footprint R41
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(110.0000 mm, 23.0000 mm): Footprint R42
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(111.8000 mm, 23.0000 mm): Footprint R43
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(8.0000 mm, 9.0000 mm): Footprint R44
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(54.0000 mm, 19.2000 mm): Footprint R45
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(55.7000 mm, 19.2000 mm): Footprint R46
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(54.0000 mm, 22.8000 mm): Footprint R47
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(60.0000 mm, 30.5000 mm): Footprint R48
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(58.3000 mm, 33.8000 mm): Footprint R49
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(43.2000 mm, 7.6000 mm): Footprint R50
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(40.0000 mm, 9.8000 mm): Footprint R51
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(36.0000 mm, 20.0000 mm): Footprint R52
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(21.5000 mm, 26.0000 mm): Footprint R53
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(23.3000 mm, 26.0000 mm): Footprint R54
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(21.5000 mm, 14.0000 mm): Footprint R55
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(23.3000 mm, 14.0000 mm): Footprint R56
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(28.7000 mm, 14.0000 mm): Footprint R57
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(109.4000 mm, 9.0000 mm): Footprint R58
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(111.2000 mm, 9.0000 mm): Footprint R59
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(40.2000 mm, 23.5000 mm): Footprint RS2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(50.0000 mm, 6.0000 mm): Footprint SW1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(82.0000 mm, 7.0000 mm): Footprint SW2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(82.0000 mm, 11.0000 mm): Footprint SW3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(19.0000 mm, 2.0000 mm): Footprint TP1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(22.5000 mm, 2.0000 mm): Footprint TP4
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(51.0000 mm, 27.0000 mm): Footprint TP5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(26.0000 mm, 2.0000 mm): Footprint TP6
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(23.0000 mm, 20.0000 mm): Footprint TP7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(26.5000 mm, 20.0000 mm): Footprint TP8
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(98.0000 mm, 17.0000 mm): Footprint U1
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(95.0000 mm, 4.0000 mm): Footprint U2
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(74.0000 mm, 25.0000 mm): Footprint U3
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(65.0000 mm, 23.5000 mm): Footprint U4
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(70.5000 mm, 9.7500 mm): Footprint U5
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(45.3000 mm, 18.3000 mm): Footprint U7
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(64.0000 mm, 31.0000 mm): Footprint U8
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(33.0000 mm, 20.0000 mm): Footprint U9
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(11.4600 mm, 20.0000 mm): Footprint U10
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(25.0000 mm, 23.5000 mm): Footprint U11
+[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' in footprint
+    Local override; warning
+    @(25.0000 mm, 16.5000 mm): Footprint U12
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

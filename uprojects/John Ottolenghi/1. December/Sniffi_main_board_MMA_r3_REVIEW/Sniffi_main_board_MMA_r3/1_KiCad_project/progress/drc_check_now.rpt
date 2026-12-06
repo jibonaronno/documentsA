@@ -1,0 +1,169 @@
+** Drc report for sniffi_main.kicad_pcb **
+** Created on 2026-12-06T19:42:06 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 46 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(12.1450 mm, 39.7150 mm): Segment of F1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.1150 mm)
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(12.1450 mm, 40.1750 mm): Segment of F1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts
+    @(22.0950 mm, 40.1750 mm): Segment of F1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(62.4250 mm, -0.8500 mm): Segment of U5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(62.7000 mm, 20.1000 mm): Segment of U5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(78.3000 mm, -0.6000 mm): Segment of U5 on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(3.6000 mm, 9.9000 mm): PCB text 'WAND' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(3.6000 mm, 9.9000 mm): PCB text 'WAND' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(13.0000 mm, 7.6000 mm): PCB text 'QWIIC' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(13.0000 mm, 7.6000 mm): PCB text 'QWIIC' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(14.0000 mm, 9.2000 mm): PCB text 'SNIFFI MMA r3' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(14.0000 mm, 9.2000 mm): PCB text 'SNIFFI MMA r3' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(21.0000 mm, 13.4500 mm): PCB text 'NO WASH - NO COATING' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(21.0000 mm, 13.4500 mm): PCB text 'NO WASH - NO COATING' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(47.6000 mm, 2.0000 mm): PCB text 'PUMP' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(47.6000 mm, 2.0000 mm): PCB text 'PUMP' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(103.0000 mm, 29.0000 mm): PCB text 'FAN' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(103.0000 mm, 29.0000 mm): PCB text 'FAN' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(78.9000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(78.9000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(78.9000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(78.9000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(95.0000 mm, -2.6000 mm): Reference field of J3
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(90.5000 mm, -11.1500 mm): Footprint text of J3 (5V)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(90.5000 mm, -11.1500 mm): Footprint text of J3 (5V)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(90.5000 mm, -4.6500 mm): Footprint text of J3 (CC1)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(90.5000 mm, -4.6500 mm): Footprint text of J3 (CC1)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(93.5000 mm, -11.1500 mm): Footprint text of J3 (GND)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(93.5000 mm, -11.1500 mm): Footprint text of J3 (GND)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(93.5000 mm, -4.6500 mm): Footprint text of J3 (D+)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(93.5000 mm, -4.6500 mm): Footprint text of J3 (D+)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(96.5000 mm, -11.1500 mm): Footprint text of J3 (GND)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(96.5000 mm, -11.1500 mm): Footprint text of J3 (GND)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(96.5000 mm, -4.6500 mm): Footprint text of J3 (D-)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(96.5000 mm, -4.6500 mm): Footprint text of J3 (D-)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(99.5000 mm, -11.1500 mm): Footprint text of J3 (5V)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(99.5000 mm, -11.1500 mm): Footprint text of J3 (5V)
+[text_thickness]: Text thickness out of range (board setup constraints silk text thickness min thickness 0.1500 mm; actual 0.1200 mm)
+    Rule: board setup constraints silk text thickness; warning
+    @(99.5000 mm, -4.6500 mm): Footprint text of J3 (CC2)
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(99.5000 mm, -4.6500 mm): Footprint text of J3 (CC2)
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0976 mm)
+    Rule: board setup constraints silk; warning
+    @(78.3000 mm, -0.6000 mm): Segment of U5 on F.Silkscreen
+    @(78.9000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1309 mm)
+    Rule: board setup constraints silk; warning
+    @(78.9000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen
+    @(78.3000 mm, -0.6000 mm): Segment of U5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0702 mm)
+    Rule: board setup constraints silk; warning
+    @(101.2500 mm, 31.6000 mm): PCB text '+' on F.Silkscreen
+    @(100.8000 mm, 32.7500 mm): Polygon of J11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r3 - bottom' on B.Silkscreen
+    @(72.6400 mm, 36.6000 mm): Segment of D7 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1012 mm)
+    Rule: board setup constraints silk; warning
+    @(72.6400 mm, 38.6000 mm): Segment of D7 on B.Silkscreen
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r3 - bottom' on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r3 - bottom' on B.Silkscreen
+    @(76.6500 mm, 37.6000 mm): Pad 2 [/VALVE_N] of D7 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(80.0000 mm, 37.0000 mm): PCB text 'SNIFFI MMA r3 - bottom' on B.Silkscreen
+    @(73.3500 mm, 37.6000 mm): Pad 1 [/+6V] of D7 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,4 @@
+Item #,Ref Des,Qty,Manufacturer,Mfg Part #,Description / Value,Package / Footprint,Type,Notes
+1,J1,1,GCT,USB4105-GF-A,"USB-C receptacle, USB 2.0, 16 pin (same part as the old main-board J3)",USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,SMD + THT shell tabs,pin-in-paste or hand-solder the 4 shell tabs
+2,U1,1,STMicroelectronics,USBLC6-2SC6,USB ESD protection at the socket,SOT-23-6,SMD,
+3,C1,1,,CL10A105KA8NNNC,1 uF 25 V X5R 0603 (VBUS bypass at the socket),C_0603_1608Metric,SMD,
