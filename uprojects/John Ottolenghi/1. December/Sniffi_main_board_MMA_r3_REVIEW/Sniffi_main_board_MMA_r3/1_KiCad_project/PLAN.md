@@ -159,3 +159,55 @@ Full list of all 92 connections: `progress/drc_p3_stripped.rpt` (section "unconn
 - Fields copied to board footprints (backup `board_p1_before_dk_sync.kicad_pcb`). DRC `progress/drc_p1_fields.rpt`:
   0 errors, 0 unconnected, 0 parity; 2 lib_footprint_mismatch warnings (F1/U5).
 - Tail USB board (`4_tail_USB_board/KiCad_project`): MPN/LCSC/DIGIKEY on C1, U1, J1 (J2 DNP, H1 hole blank). DRC clean.
+
+## Reviewer response_01 item 1: lid gasket keep-out (2026-12-07)
+- Gasket band = 1.6 mm ring inside the sensor chamber rectangle x 4-38, y 11-29. The keep-out "lid gasket band" only covered
+  y 11-12.6. Added 3 more keep-out zones with the same name and settings (F.Cu, no vias/pads/footprints, tracks + pour allowed):
+  y 27.4-29, x 4-5.6, x 36.4-38. Backup `board_p8_before_gasket_keepout.kicad_pcb`.
+- DRC `progress/drc_p8_gasket.rpt`: 4 errors, all items_not_allowed on the x = 38 side; 0 unconnected, 0 parity;
+  2 lib_footprint_mismatch warnings (F1/U5) unchanged.
+  **User to move:** PUMP_PWM via 37.6/23.2, COL_KP 37.1/22.3, COL_KN 37.3/20.4 and 37.21/17.2 (centre must be < 36.1 or > 38.3).
+  GND via (was 30.4/27.3) already moved by user to 30.4/26.46, clear.
+- 2026-12-07: user moved the 4 vias. DRC `progress/drc_p8_gasket_fixed.rpt`: 0 errors, 0 unconnected, 0 parity;
+  2 lib_footprint_mismatch warnings (F1/U5). No via within the 1.6 mm band on any side. **Item 1 done.**
+
+## Reviewer response_01 item 2: GND stitching (2026-12-07)
+- Worklist `progress/worklist_item2_gnd_vias.md`: 18 via spots (U3, C13, C19, C20, C30, C46, ESP32 pins 42/46/47/63/64 + 6
+  around the EP), all DRC-checked on a scratch copy. U8/C33 already OK. C29: no spot -> track to C20. ESP32 EP gaps
+  (0.45 mm) too small for vias; top row 50-60 blocked by antenna keep-out. Board-wide: 74 GND pads > 2 mm from a via.
+  **User to place.** Board not modified.
+- 2026-12-07: Claude placed 17 vias at user request (all except optional #11). Backup `board_p9_before_gnd_vias.kicad_pcb`.
+  DRC `progress/drc_p9_gnd_vias.rpt`: 0 errors, 0 unconnected, 0 parity; F1/U5 warnings only. Via count 293 -> 310.
+  Joined to their pad by the pour on the pad's layer: #1,2,4,6,8,9,10,12. **Need a short pad->via track (user):**
+  #3 C19.2, #7 C46.2 (B.Cu), #13-17 U5 EP, #18 U5.63, #19 U5.64. C29.2 -> C20.2 track also still to do.
+- 2026-12-07: Claude drew pad->via tracks at user request. Backup `board_p10_before_gnd_tracks.kicad_pcb`.
+  Drawn: #19 U5.64 -> via 75.10/18.40 (0.2 mm, 2 seg), C29.2 -> C20.2 (0.4 mm, straight). DRC `progress/drc_p10_gnd_tracks.rpt`:
+  0 errors, 0 unconnected, 0 parity; F1/U5 warnings only.
+  **Not possible without moving signal tracks:** #3 C19.2 (+3V3 loop), #7 C46.2 (+3V3, B.Cu, in chamber), #13-17 U5 EP
+  (CC2_SNS/ADS_RDY/PWR_HOLD/INA_ALERT fan-out), #18 U5.63 (SDA1/SCL1/COL_EN). No alternative via spot within 2.5 mm with a
+  straight or one-bend track. Those 8 vias remain as plane stitching only. User decision: reroute, keep, or remove (esp. #7, chamber).
+
+## Phase 8 / reviewer item 9: fab packages (2026-12-07)
+- `progress/make_fab.py` (system python, needs openpyxl; calls kicad-cli + `progress/fab_dump_parts.py`) writes
+  `../JLCPROD` and `../PCBWAYPROD`: same Gerbers (Protel ext, no X2, mask subtracted from silk, abs origin) + Excellon
+  PTH/NPTH mm; JLC BOM (Comment/Designator/Footprint/LCSC Part # + Qty/Manufacturer/MPN/DIGIKEY/...), JLC CPL;
+  PCBWay BOM template + Digi-Key/LCSC columns, centroid, schematic + assembly PDFs. READMEs hand-written (kept on rerun).
+  137 placed (113 top / 24 bottom), 61 BOM lines, 10 DNP. Mask check: 0 openings on 313 vias (all tented).
+- **Board saved 14:55 by user (item 3 VBAT vias) FAILS DRC** `progress/drc_p12_fab_export.rpt`: 9 hole_to_hole + 1 via
+  0.199 mm from U3 pad 3, all in the VBAT via cluster x 70.5-71.9, y 26.5-27.1. Packages marked NOT ORDER-READY.
+- Stack-up not written into the board yet: waiting for user decision on inner copper (JLC04161H-7628 = 0.5 oz inner;
+  r3 PCBWay spec was 1 oz all layers because In2 = VBAT plane).
+
+## Custom rules fix (2026-12-07)
+- KiCad GUI: "could not compile custom design rules". Cause: `A.Parent.Reference` is not a valid property (2 J12 ring rules).
+  kicad-cli never reports this: an invalid condition just never matches (a syntax error drops ALL custom rules silently).
+  Effect until now: the PTH ring >= 0.25 rule never ran. Fixed to `A.memberOfFootprint('J12')` / `!A.memberOfFootprint('J12')`.
+  Backup `sniffi_main_before_parentfix.kicad_dru.bak`. DRC `progress/drc_p13_rulesfix.rpt`: no new errors (all PTH rings OK);
+  the same 10 U3 VIN VBAT via-cluster errors remain (user to fix).
+- 2026-12-07 15:34: user fixed the U3 VIN via cluster. DRC `progress/drc_p14_viafix.rpt`: 0 errors, 0 unconnected, 0 parity
+  (F1/U5 lib warnings only). JLCPROD + PCBWAYPROD regenerated from this board, READMEs set to DRC-clean. 314 vias, 0 mask
+  openings on vias. Open: stack-up inner copper (0.5 vs 1 oz) and writing the stack-up into the board.
+- 2026-12-07: user chose 1 oz inner. Stack-up "JLC04161H-7628, 1 oz inner" inserted into the board as text (pcbnew has
+  no stack-up API); backup `board_p15_before_stackup.kicad_pcb`. KiCad reloads + re-saves it intact; thickness 1.6258.
+  DRC `progress/drc_p15_stackup.rpt`: 0 errors, 0 unconnected, 0 parity. Packages regenerated (gbrjob carries the stack-up);
+  READMEs + CLAUDE.md name the stack-up.

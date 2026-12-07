@@ -1,0 +1,24 @@
+** Drc report for sniffi_main.kicad_pcb **
+** Created on 2026-12-07T15:34:27 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano2_154x' does not match copy in library 'Fuse'
+    Local override; warning
+    @(17.1200 mm, 37.5500 mm): Footprint F1
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenna_Keepout17' does not match copy in library 'sniffi'
+    Local override; warning
+    @(70.5000 mm, 9.7500 mm): Footprint U5
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

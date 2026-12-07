@@ -1,0 +1,28 @@
+
+Thanks for the JLC rework - getting all the vias out of the SMD pads and adding the LCSC numbers is a big step. We re-ran DRC/ERC here and got the same clean result, and the outline and part positions are unchanged, which is what we need for the case. A few things before we order:
+
+1. Lid gasket band: five vias now sit on the 1.6 mm band around the sensor chamber (x 4-38, y 11-29). 
+Four are on the x = 38 side (PUMP_PWM at 37.6/23.2, COL_KP at 37.1/22.3, COL_KN at 37.3/20.4 and 37.7/17.2) 
+and one GND via at 30.4/27.3 touches the y = 29 side. The lid seals on that band, 
+so please move them off it and extend the “lid gasket band” keep-out rule area to all four sides 
+(right now it only covers the y = 11 side, so DRC can’t catch these).
+-- Done
+2. Ground stitching: with the in-pad vias gone, about 70 GND pads are now several mm from a plane via. Please add GND vias right next to (not in) the pads of the regulator U3 and its caps C13/C19, U8 and C33, the ESP32 decoupling caps (C20, C29, C30, C46) and the ESP32 GND pins.
+-- Not all of them can be added. Done until possible
+3. Battery path: the fuse F1 VBAT side had 8 vias (now 5 nearby) and U3’s VIN had 4 (now 1). Please bring them back to at least those counts, next to the pads.
+-- Added
+4. Vias inside the sensor chamber went from 21 to 28 - please keep them all tented on both sides (and move any that can go outside the chamber).
+-- All are already tented by DRC.
+
+5. LCSC numbers still missing: L2/L3 (4.7 uH, XGL4020-472MEC - a JLC-stocked 4.7 uH 4x4 mm shielded part with Isat >= 3 A is fine), RS2 (20 mOhm 2512 1% current sense), R10 5.23k / R46 63.4k / R49 24.3k (1% E96), J7 (JST S2B-PH-SM4-TB) and J12. U10 (TGS2620) we fit by hand.
+-- Those resistors and component are not available in LCSC. They are only available in DigiKey. So try PCBWAY manufacturer.
+6. Stock: WS2812B-2020 and AP63200WU-7 show out of stock at LCSC and the 22 uF GRM31CR61E226KE15L is obsolete - please suggest drop-in alternatives. The BME680 is marked not for new designs; list options but don’t change it yet.
+-- try PCBWAY manufacturer.
+7. Minor: CHG_CBSET has about 23 mm at 0.2 mm (its class is 0.3).
+-- Ignore it
+8. Bottom side: about 30 parts are on the bottom. What would it take to move them to the top for single-sided assembly, versus keeping two-sided?
+-- This attempt need to start routing from start again.
+9. Please export the fab set from the final board in both formats so we can get quotes from JLC and PCBWay: Gerbers + drill, BOM and CPL/centroid (JLC04161H-7628 stack-up for JLC).
+
+
+USB D+/D- as routed is fine for full-speed USB, and VBUS at 0.5 mm looks good. Please keep the outline, mounting holes and connector positions exactly as they are. Thanks!

@@ -7,12 +7,12 @@
 
 (rule "JLC: PTH pad annular ring >= 0.25 mm"
 	(constraint annular_width (min 0.25mm))
-	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Parent.Reference != 'J12'"))
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && !A.memberOfFootprint('J12')"))
 
 # J12 is a 1.27 mm pitch header: 0.65 drill / 1.0 pad = 0.175 ring, above JLC hard minimum 0.15 mm
 (rule "JLC: J12 1.27 mm header ring"
 	(constraint annular_width (min 0.15mm))
-	(condition "A.Type == 'Pad' && A.Parent.Reference == 'J12'"))
+	(condition "A.Type == 'Pad' && A.memberOfFootprint('J12')"))
 
 (rule "JLC: via annular ring >= 0.15 mm"
 	(constraint annular_width (min 0.15mm))
