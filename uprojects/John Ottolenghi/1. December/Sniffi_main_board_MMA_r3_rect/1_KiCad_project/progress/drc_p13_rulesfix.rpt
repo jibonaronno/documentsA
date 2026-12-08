@@ -1,0 +1,64 @@
+** Drc report for sniffi_main.kicad_pcb **
+** Created on 2026-12-07T15:27:15 **
+** Report includes: Errors, Warnings **
+
+** Found 12 DRC violations **
+[clearance]: Clearance violation (rule 'JLC: no via inside an SMD pad' clearance 0.2000 mm; actual 0.1993 mm)
+    Rule: JLC: no via inside an SMD pad; error
+    @(71.8820 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(72.8625 mm, 25.9500 mm): Pad 3 [/VBAT] of U3 on F.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.2080 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(70.4850 mm, 27.0510 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(70.4850 mm, 26.5430 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.4637 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(70.4850 mm, 27.0510 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.2470 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.3350 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.8820 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.2470 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.1504 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.8820 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.9000 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.4783 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.8820 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.2470 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.4620 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.2470 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(70.4850 mm, 26.5430 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.4930 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.2470 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.9000 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.1500 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.2470 mm, 26.5500 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.2470 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (rule 'JLC: hole to hole 0.5 mm' min 0.5000 mm; actual 0.3530 mm)
+    Rule: JLC: hole to hole 0.5 mm; warning
+    @(71.9000 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+    @(71.2470 mm, 27.0000 mm): Via [/VBAT] on F.Cu - B.Cu
+[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano2_154x' does not match copy in library 'Fuse'
+    Local override; warning
+    @(17.1200 mm, 37.5500 mm): Footprint F1
+[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenna_Keepout17' does not match copy in library 'sniffi'
+    Local override; warning
+    @(70.5000 mm, 9.7500 mm): Footprint U5
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

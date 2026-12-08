@@ -1,0 +1,2379 @@
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Opus 5.5 · Claude Pro
+ ▝▝   ▝▝   ~\Documents\documentsA\uprojects\John Ottolenghi\1. December\Sni…
+
+
+❯ please check for drc errors and jlc compatibility on                          
+  1_KiCad_project_jlc\sniffi_main.kicad_pcb                                     
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Bash(ls -la --time-style=+%H:%M sniffi_main.kicad_pcb
+      board_p4_autorouted.kicad_pcb ~sniffi_main.kicad_pro.lck; cmp -s
+      sniffi_main.kicad_pcb board_p4_autorouted.kica…)
+  ⎿  -rw-r--r-- 1 user 197121 1855683 12:38 board_p4_autorouted.kicad_pcb
+     -rw-r--r-- 1 user 197121 2520186 19:32 sniffi_main.kicad_pcb
+     -rw-r--r-- 1 user 197121      48 19:40 ~sniffi_main.kicad_pro.lck
+     … +5 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_check_now.rpt +169
+        1 +** Drc report for sniffi_main.kicad_pcb **                    
+        2 +** Created on 2026-12-06T19:42:06 **                          
+        3 +** Report includes: Errors, Warnings, Exclusions **           
+        4 +                                                              
+        5 +** Found 46 DRC violations **                                 
+        6 +[silk_edge_clearance]: Silkscreen clipped by board edge (board
+          + setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+        7 +    Rule: board setup constraints silk; warning               
+        8 +    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts          
+        9 +    @(12.1450 mm, 39.7150 mm): Segment of F1 on F.Silkscreen  
+       10 +[silk_edge_clearance]: Silkscreen clipped by board edge (board
+          + setup constraints silk clearance 0.1500 mm; actual 0.1150 mm)
+       11 +    Rule: board setup constraints silk; warning               
+       12 +    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts          
+       13 +    @(12.1450 mm, 40.1750 mm): Segment of F1 on F.Silkscreen  
+       14 +[silk_edge_clearance]: Silkscreen clipped by board edge (board
+          + setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+       15 +    Rule: board setup constraints silk; warning               
+       16 +    @(112.0000 mm, 40.0000 mm): Segment on Edge.Cuts          
+       17 +    @(22.0950 mm, 40.1750 mm): Segment of F1 on F.Silkscreen  
+       18 +[silk_edge_clearance]: Silkscreen clipped by board edge (board
+          + setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+       19 +    Rule: board setup constraints silk; warning               
+       20 +    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts             
+       21 +    @(62.4250 mm, -0.8500 mm): Segment of U5 on F.Silkscreen  
+       22 +[silk_edge_clearance]: Silkscreen clipped by board edge (board
+          + setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+       23 +    Rule: board setup constraints silk; warning               
+       24 +    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts             
+       25 +    @(62.7000 mm, 20.1000 mm): Segment of U5 on F.Silkscreen  
+       26 +[silk_edge_clearance]: Silkscreen clipped by board edge (board
+          + setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)
+       27 +    Rule: board setup constraints silk; warning               
+       28 +    @(2.0000 mm, 0.0000 mm): Segment on Edge.Cuts             
+       29 +    @(78.3000 mm, -0.6000 mm): Segment of U5 on F.Silkscreen  
+       30 +[text_thickness]: Text thickness out of range (board setup con
+          +straints silk text thickness min thickness 0.1500 mm; actual 0
+          +.1200 mm)                                                     
+       31 +    Rule: board setup constraints silk text thickness; warning
+       32 +    @(3.6000 mm, 9.9000 mm): PCB text 'WAND' on F.Silkscreen  
+       33 +[text_height]: Text height out of range (board setup constrain
+          +ts silk text height min height 0.8000 mm; actual 0.7000 mm)   
+       34 +    Rule: board setup constraints silk text height; warning   
+       35 +    @(3.6000 mm, 9.9000 mm): PCB text 'WAND' on F.Silkscreen  
+       36 +[text_thickness]: Text thickness out of range (board setup con
+          +straints silk text thickness min thickness 0.1500 mm; actual 0
+          +.1200 mm)                                                     
+       37 +    Rule: board setup constraints silk text thickness; warning
+       38 +    @(13.0000 mm, 7.6000 mm): PCB text 'QWIIC' on F.Silkscreen
+       39 +[text_height]: Text height out of range (board setup constrain
+          +ts silk text height min height 0.8000 mm; actual 0.7000 mm)   
+       40 +    Rule: board setup constraints silk text height; warning   
+     … +129 lines (ctrl+o to expand)
+  ⎿  (timeout 5m)
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+● Still working: DRC is clean on copper; now checking power-net widths, the
+  board outline and the stackup against JLC limits.
+
+  Ran 6 shell commands · 1 failed (ctrl+o to expand)
+
+● Checks are done; I'm adding the result to PLAN.md.
+
+● Bash(cat >> PLAN.md <<'EOF'…)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\PLAN.md +8
+      111 
+      112  ## Open questions
+      113  - None.
+      114 +                                                              
+      115 +## Check after user hand edits (2026-12-06, 19:40)            
+      116 +- `sniffi_main.kicad_pcb` edited by user since autoroute (save
+          +d 19:32). DRC `progress/drc_check_now.rpt`:                   
+      117 +  **0 copper errors, 0 unconnected, 0 parity, 0 via-in-pad.** 
+          +46 silkscreen warnings (Phase 7, unchanged).                  
+      118 +- JLC: 4L 1.6 mm, outline closed (114.1 x 52.8), min track 0.1
+          +5, vias 0.6/0.3 + 0.8/0.4, PTH ring OK except J12 (exempt).   
+      119 +- Still open: VBUS 221 mm at 0.2 mm (needs ~0.5-1.0 for 3 A); 
+          +short under-class necks on VBAT (4.1 mm), +3V3, +5V,          
+      120 +  REGN, SGP_VDD, CHG_CBSET (22.9 mm at 0.2, low current, OK). 
+          +COL_P 0.2 mm piece is only the R37 tap (OK).                  
+      121 +  Stackup not set to JLC04161H-7628 (Phase 8).                
+
+● The board passes DRC on copper, but it isn't ready to order yet. VBUS is still
+  too thin and 46 silkscreen warnings are left.
+
+  I ran DRC (with schematic check and zone refill) on the saved file. You've
+  changed the board since the autoroute: the 14 unconnected items are now 0.
+  KiCad still has the project open, so any unsaved changes weren't checked.
+
+  DRC result (progress/drc_check_now.rpt)
+  - 0 copper errors, 0 unconnected, 0 schematic mismatches.
+  - No vias inside or within 0.2 mm of an SMD pad.
+  - 46 warnings, all silkscreen:
+    - 33 text too small (16 height, 17 stroke).
+    - 6 silkscreen clipped by the board edge, at (112, 40) and (2, 0).
+    - 5 silkscreen items overlapping each other (U5 outline, "BOOT", "+", the
+      bottom title).
+    - 2 silkscreen over copper.
+
+  These won't stop JLC from making the board, but they print badly. They're the
+  Phase 7 work in PLAN.md.
+
+  JLC compatibility
+
+  ┌──────────────────┬─────────────────────┬──────────────┬───────────────┐
+  │       Item       │        Board        │     JLC      │      OK?      │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │ Layers /         │ 4 layers, 1.6 mm    │ standard     │ ✅            │
+  │ thickness        │                     │              │               │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │ Board outline    │ 1 closed outline,   │              │ ✅            │
+  │                  │ 114.1 × 52.8 mm     │              │               │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │ Minimum track /  │ 0.15 / 0.15 mm (2   │              │               │
+  │ gap              │ tracks at 0.15, on  │ 0.09 / 0.09  │ ✅            │
+  │                  │ AIN3)               │              │               │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │                  │ 267 × 0.6/0.3, 22 × │ 0.3 mm drill │               │
+  │ Vias             │  0.8/0.4            │  is standard │ ✅            │
+  │                  │                     │  price       │               │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │ Through-hole pad │ ≥ 0.25 mm, except   │              │ ✅ (J12       │
+  │  rings           │ J12 at 0.175        │ 0.15 minimum │ exception was │
+  │                  │                     │              │  approved)    │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │ Hole-to-hole,    │ 0.5 / 0.3 mm (rules │              │               │
+  │ copper-to-edge   │  in place, DRC      │ 0.5 / 0.3    │ ✅            │
+  │                  │ clean)              │              │               │
+  ├──────────────────┼─────────────────────┼──────────────┼───────────────┤
+  │                  │ not set to          │              │ ⚠️ set before │
+  │ Stackup          │ JLC04161H-7628      │              │  ordering     │
+  │                  │                     │              │ (Phase 8)     │
+  └──────────────────┴─────────────────────┴──────────────┴───────────────┘
+
+  Tracks thinner than their net class
+  - VBUS: about 221 mm is at 0.2 mm, and VBUS sits in the Default class (0.2
+    mm). That's fine for the board maker, but too thin for 3 A USB input. I'd
+    widen the main path from J3 through D2 to U1.23 to 0.5–1.0 mm and move VBUS
+    into the Pwr class.
+  - Short thin necks: VBAT (4.1 mm total), +5V (0.9 mm), +3V3 (2.3 mm), REGN
+    (1.8 mm), SGP_VDD (0.7 mm). Each is worth widening where it's easy.
+  - Fine as they are:
+    - CHG_CBSET has 22.9 mm at 0.2 mm, but it carries little current.
+    - The 0.2 mm piece on COL_P is only the line from Q2.5 to R37.1 (100 Ω), so
+      the coil current doesn't go through it.
+
+  Two jobs remain before ordering:
+  - Assembly: LCSC part numbers (Phase 1) and the JLC BOM/placement files
+    (Phase 8).
+  - Second assembly side: 30 parts on the bottom need a second assembly pass,
+    which JLC charges extra for.
+
+  I added these results to PLAN.md. Want me to start on the silkscreen fixes
+  (Phase 7)? You'd need to close the board in KiCad first.
+
+✻ Churned for 1m 54s · done 7:43 PM
+
+❯ board closed, go ahead with silkscreen fixes                                  
+
+● Bash(ls ~sniffi_main* 2>/dev/null; cp sniffi_main.kicad_pcb
+      board_p7_before_silk.kicad_pcb && echo backup ok; grep -A3 -E
+      '^\[(text_|silk_)' progress/drc_check_now.r…)
+  ⎿  backup ok
+     [silk_edge_clearance]: Silkscreen clipped by board edge (board setup c
+     onstraints silk clearance 0.1500 mm; actual 0.0000 mm)
+     … +131 lines (ctrl+o to expand)
+  ⎿  1 file changed (binary, mode only or too large to show)
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\board_p7_before_silk.kicad_pcb
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Bash(S="C:/Users/user/AppData/Local/Temp/claude/7cbf44a0f229027b/d26288ab-e30b
+      -4462-9534-9886c930d782/scratchpad/silkfix.py"; cat > "$S" <<'EOF'
+      import pcbnew; b=pcb…)
+  ⎿  texts resized 17
+     moved RST
+     moved BOOT
+     … +45 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_p7_silk.rpt +56
+       1 +** Drc report for sniffi_main.kicad_pcb **                     
+       2 +** Created on 2026-12-06T19:50:19 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 10 DRC violations **                                  
+       6 +[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+         +2_154x' does not match copy in library 'Fuse'                  
+       7 +    Local override; warning                                    
+       8 +    @(17.1200 mm, 37.5500 mm): Footprint F1                    
+       9 +[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+         +a_Keepout17' does not match copy in library 'sniffi'           
+      10 +    Local override; warning                                    
+      11 +    @(70.5000 mm, 9.7500 mm): Footprint U5                     
+      12 +[silk_overlap]: Silkscreen clearance (board setup constraints s
+         +ilk clearance 0.1500 mm; actual 0.1059 mm)                     
+      13 +    Rule: board setup constraints silk; warning                
+      14 +    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      15 +    @(79.8000 mm, 12.5500 mm): Segment of SW3 on F.Silkscreen  
+      16 +[silk_overlap]: Silkscreen clearance (board setup constraints s
+         +ilk clearance 0.1500 mm; actual 0.1210 mm)                     
+      17 +    Rule: board setup constraints silk; warning                
+      18 +    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      19 +    @(79.8000 mm, 11.0500 mm): Segment of SW3 on F.Silkscreen  
+      20 +[silk_overlap]: Silkscreen clearance (board setup constraints s
+         +ilk clearance 0.1500 mm; actual 0.0027 mm)                     
+      21 +    Rule: board setup constraints silk; warning                
+      22 +    @(79.8000 mm, 7.0500 mm): Segment of SW2 on F.Silkscreen   
+      23 +    @(79.3000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen   
+      24 +[silk_over_copper]: Silkscreen clipped by solder mask          
+      25 +    Local override; warning                                    
+      26 +    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      27 +    @(79.9500 mm, 11.8000 mm): Pad 2 [/GND] of SW3 on F.Cu     
+      28 +[silk_over_copper]: Silkscreen clipped by solder mask          
+      29 +    Local override; warning                                    
+      30 +    @(79.3000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen   
+      31 +    @(79.9500 mm, 7.8000 mm): Pad 2 [/GND] of SW2 on F.Cu      
+      32 +[silk_over_copper]: Silkscreen clipped by solder mask          
+      33 +    Local override; warning                                    
+      34 +    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      35 +    @(79.9500 mm, 10.2000 mm): Pad 1 [/BOOT] of SW3 on F.Cu    
+      36 +[silk_over_copper]: Silkscreen clipped by solder mask          
+      37 +    Local override; warning                                    
+      38 +    @(79.3000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen   
+      39 +    @(79.9500 mm, 6.2000 mm): Pad 1 [/ESP_EN] of SW2 on F.Cu   
+      40 +[silk_over_copper]: Silkscreen clipped by solder mask          
+     … +16 lines (ctrl+o to expand)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_pcb +80 -100
+      5737                  )
+      5738                  (fp_line
+      5739                          (start -4.975 2.165)
+      5740 -                        (end -4.975 2.625)                   
+      5740 +                        (end -4.975 2.2)                     
+      5741                          (stroke
+      5742                                  (width 0.12)
+      5743                                  (type solid)
+     ...
+      5746                          (uuid "2a93e9dd-2124-46e4-9242-0b990c
+            df10c2")
+      5747                  )
+      5748                  (fp_line
+      5749 -                        (start -4.975 2.625)                 
+      5750 -                        (end 4.975 2.625)                    
+      5749 +                        (start -4.975 2.2)                   
+      5750 +                        (end 4.975 2.2)                      
+      5751                          (stroke
+      5752                                  (width 0.12)
+      5753                                  (type solid)
+     ...
+      5766                          (uuid "dac728f7-7ebb-4258-96c8-04d994
+            8a91b1")
+      5767                  )
+      5768                  (fp_line
+      5769 -                        (start 4.975 2.625)                  
+      5769 +                        (start 4.975 2.2)                    
+      5770                          (end 4.975 2.165)
+      5771                          (stroke
+      5772                                  (width 0.12)
+     ...
+      5777                  )
+      5778                  (fp_line
+      5779                          (start -5.56 -2.77)
+      5780 -                        (end -5.56 2.77)                     
+      5780 +                        (end -5.56 2.2)                      
+      5781                          (stroke
+      5782                                  (width 0.05)
+      5783                                  (type solid)
+     ...
+      5796                          (uuid "304a3b7d-0d25-42c3-b688-3b1ea6
+            4983f6")
+      5797                  )
+      5798                  (fp_line
+      5799 -                        (start -5.56 2.77)                   
+      5800 -                        (end 5.56 2.77)                      
+      5799 +                        (start -5.56 2.2)                    
+     … +347 lines (ctrl+o to expand)
+  ⎿  (timeout 5m)
+
+● RST/BOOT moved too far into the switches, and the bottom title now hits J2.
+  I'll centre RST/BOOT in the gap and search for a free spot on the bottom for
+  the title.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Bash(S="C:/Users/user/AppData/Local/Temp/claude/7cbf44a0f229027b/d26288ab-e30b
+      -4462-9534-9886c930d782/scratchpad/silkfix2.py"; cat > "$S" <<'EOF'
+      import pcbnew; b=pc…)
+  ⎿  Found 2 violations
+     Found 0 unconnected items
+     Found 0 schematic parity issues
+     … +9 lines (ctrl+o to expand)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_p7_silk.rpt +2 -34
+       1  ** Drc report for sniffi_main.kicad_pcb **
+       2 -** Created on 2026-12-06T19:50:19 **                           
+       2 +** Created on 2026-12-06T19:50:52 **                           
+       3  ** Report includes: Errors, Warnings, Exclusions **
+       4 
+       5 -** Found 10 DRC violations **                                  
+       5 +** Found 2 DRC violations **                                   
+       6  [lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+          2_154x' does not match copy in library 'Fuse'
+       7      Local override; warning
+       8      @(17.1200 mm, 37.5500 mm): Footprint F1
+       9  [lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+          a_Keepout17' does not match copy in library 'sniffi'
+      10      Local override; warning
+      11      @(70.5000 mm, 9.7500 mm): Footprint U5
+      12 -[silk_overlap]: Silkscreen clearance (board setup constraints s
+         -ilk clearance 0.1500 mm; actual 0.1059 mm)                     
+      13 -    Rule: board setup constraints silk; warning                
+      14 -    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      15 -    @(79.8000 mm, 12.5500 mm): Segment of SW3 on F.Silkscreen  
+      16 -[silk_overlap]: Silkscreen clearance (board setup constraints s
+         -ilk clearance 0.1500 mm; actual 0.1210 mm)                     
+      17 -    Rule: board setup constraints silk; warning                
+      18 -    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      19 -    @(79.8000 mm, 11.0500 mm): Segment of SW3 on F.Silkscreen  
+      20 -[silk_overlap]: Silkscreen clearance (board setup constraints s
+         -ilk clearance 0.1500 mm; actual 0.0027 mm)                     
+      21 -    Rule: board setup constraints silk; warning                
+      22 -    @(79.8000 mm, 7.0500 mm): Segment of SW2 on F.Silkscreen   
+      23 -    @(79.3000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen   
+      24 -[silk_over_copper]: Silkscreen clipped by solder mask          
+      25 -    Local override; warning                                    
+      26 -    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      27 -    @(79.9500 mm, 11.8000 mm): Pad 2 [/GND] of SW3 on F.Cu     
+      28 -[silk_over_copper]: Silkscreen clipped by solder mask          
+      29 -    Local override; warning                                    
+      30 -    @(79.3000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen   
+      31 -    @(79.9500 mm, 7.8000 mm): Pad 2 [/GND] of SW2 on F.Cu      
+      32 -[silk_over_copper]: Silkscreen clipped by solder mask          
+      33 -    Local override; warning                                    
+      34 -    @(79.3000 mm, 11.0000 mm): PCB text 'BOOT' on F.Silkscreen 
+      35 -    @(79.9500 mm, 10.2000 mm): Pad 1 [/BOOT] of SW3 on F.Cu    
+      36 -[silk_over_copper]: Silkscreen clipped by solder mask          
+      37 -    Local override; warning                                    
+      38 -    @(79.3000 mm, 7.0000 mm): PCB text 'RST' on F.Silkscreen   
+     … +8 lines (ctrl+o to expand)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_pcb +3 -3
+      37535                  )
+      37536          )
+      37537          (gr_text "RST"
+      37538 -                (at 79.3 7 90)                              
+      37538 +                (at 79.05 7 90)                             
+      37539                  (layer "F.SilkS")
+      37540                  (uuid "ba0c6fbf-6510-4601-800e-f6129f7551d4"
+             )
+      37541                  (effects
+     ...
+      37546                  )
+      37547          )
+      37548          (gr_text "BOOT"
+      37549 -                (at 79.3 11 90)                             
+      37549 +                (at 79.05 11 90)                            
+      37550                  (layer "F.SilkS")
+      37551                  (uuid "002ddb08-ef3c-402f-8017-bec0f1bb9f38"
+             )
+      37552                  (effects
+     ...
+      37612                  )
+      37613          )
+      37614          (gr_text "SNIFFI MMA r3 - bottom"
+      37615 -                (at 85.6 37 0)                              
+      37615 +                (at 63 34.5 0)                              
+      37616                  (layer "B.SilkS")
+      37617                  (uuid "b18ac22e-210e-462a-8012-b4f613e4eff1"
+             )
+      37618                  (effects
+  ⎿  (timeout 5m)
+
+● Bash(cp sniffi_main.kicad_pcb board_p7_silk_fixed.kicad_pcb
+      sed -i 's/^| 7 | Silkscreen fixes (33 text size, 13 silk clearance) |
+      Claude | todo |/| 7 | Silkscreen fi…)
+  ⎿  56:| 7 | Silkscreen fixes (33 text size, 13 silk clearance) | Claude |
+      done |
+     108:| 7 | Heater/charger | COL_P: R37.1 ↔ (45.4,25.5). COL_KP: RS2.2 →
+     … +4 lines (ctrl+o to expand)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\PLAN.md +9 -1
+      53  | 4 | Routing step 1: power + plane dog-bones (VBAT, +5V, +6V,
+          VBUS, GND islands, heater/charger) | You | **needs-user** |
+      54  | 5 | Routing step 2: ESP32 U5 signals | You | todo |
+      55  | 6 | Routing step 3: I²C, sensors, analog, misc | You | todo |
+      56 -| 7 | Silkscreen fixes (33 text size, 13 silk clearance) | Clau
+         -de | todo |                                                    
+      56 +| 7 | Silkscreen fixes (33 text size, 13 silk clearance) | Clau
+         +de | done |                                                    
+      57  | 8 | Final DRC 0 errors, JLC BOM/CPL/gerbers, stackup JLC04161
+          H-7628 note | Claude | todo |
+      58 
+      59  ## Decisions
+     ...
+      119  - Still open: VBUS 221 mm at 0.2 mm (needs ~0.5-1.0 for 3 A);
+           short under-class necks on VBAT (4.1 mm), +3V3, +5V,
+      120    REGN, SGP_VDD, CHG_CBSET (22.9 mm at 0.2, low current, OK).
+           COL_P 0.2 mm piece is only the R37 tap (OK).
+      121    Stackup not set to JLC04161H-7628 (Phase 8).
+      122 +                                                              
+      123 +## Phase 7 silkscreen result (2026-12-06)                     
+      124 +- Backup before: `board_p7_before_silk.kicad_pcb`; after: `boa
+          +rd_p7_silk_fixed.kicad_pcb`. Script: scratchpad silkfix.py/sil
+          +kfix2.py (silk only, no copper, no footprint moves).          
+      125 +- 17 texts (8 board texts, 8 J3 pin labels, J3 ref) raised to 
+          +0.8 mm / 0.15 mm.                                             
+      126 +- F1 silk bottom line pulled in from y 40.175 to 39.75 (was ov
+          +er board edge).                                               
+      127 +- U5 (module overhangs top edge): 2 silk lines above the edge 
+          +removed, side lines trimmed to start at y 0.25.               
+      128 +- Moved board texts: RST/BOOT x 78.9 -> 79.05; "+" at J11 y 31
+          +.6 -> 31.4; "SNIFFI MMA r3 - bottom" (B.Silk) (80,37) -> (63,3
+          +4.5).                                                         
+      129 +- DRC `progress/drc_p7_silk.rpt`: **0 errors, 0 unconnected, 0
+          + parity.** Only 2 warnings: F1/U5 "footprint differs from libr
+          +ary" (expected, from the silk edits).                         
+  ⎿  … +1 file changed
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\board_p7_silk_fixed.kicad_pcb
+
+● All 46 silkscreen warnings are fixed. DRC now shows 0 errors, 0 unconnected
+  and 0 schematic mismatches, with only 2 harmless warnings left. I changed
+  silkscreen only: no copper and no footprint positions.
+
+  What I changed:
+  - Text size: 17 texts were raised to JLC's minimum (0.8 mm high, 0.15 mm
+    stroke). That covers both previous warning types (text height and stroke)
+    and includes WAND, QWIIC, SNIFFI MMA r3, NO WASH, PUMP, FAN, RST, BOOT, J3's
+    8 pin labels and J3's reference.
+  - F1 at the board edge: its bottom outline line sat outside the board, so I
+    moved it inside (y 40.175 → 39.75).
+  - U5 (ESP32 module): the module hangs 0.6 mm over the top edge. I removed the
+    2 outline lines that were off the board and trimmed the side lines to start
+    just inside it. The silk mark that sat off the board for U5's first pin is
+    now shorter.
+  - Moved texts:
+    - RST and BOOT: x 78.9 → 79.05, centred between U5 and the switches.
+    - "+" at J11: moved up 0.2 mm.
+    - Bottom title "SNIFFI MMA r3 - bottom": from (80, 37) → (63, 34.5). At the
+      old spot it overlapped D7, and the bigger text made it hit J2. I picked
+      the new spot with a script that looked for a clear area. Check that you're
+      happy with where it sits.
+
+  The 2 remaining warnings: KiCad says F1 and U5 no longer match their library
+  footprints. That's expected because I edited their outlines on this board. If
+  you update those footprints from the library later, the fixes will be undone.
+
+  The backups are board_p7_before_silk.kicad_pcb and
+  board_p7_silk_fixed.kicad_pcb, the report is progress/drc_p7_silk.rpt, and
+  PLAN.md is updated. Reload the board in KiCad before you edit it again.
+
+  VBUS is still about 221 mm of 0.2 mm track. That needs widening by hand before
+  ordering.
+
+✻ Crunched for 1m 43s · done 7:51 PM
+
+※ recap: We're getting the Sniffi board ready to order from JLC; the silkscreen fixes are done and DRC is clean. Next, you widen VBUS from 0.2 mm to 0.5–1.0 mm by hand, after reloading the board in KiCad. (turn off recaps in /config)
+
+❯ check again                                                                   
+
+● Bash(ls -la --time-style=+%H:%M sniffi_main.kicad_pcb
+      board_p7_silk_fixed.kicad_pcb ~sniffi_main* 2>&1; cmp -s
+      sniffi_main.kicad_pcb board_p7_silk_fixed.kicad_pcb &&…)
+  ⎿  -rw-r--r-- 1 user 197121 2519786 19:51 board_p7_silk_fixed.kicad_pcb
+     -rw-r--r-- 1 user 197121 2491441 21:23 sniffi_main.kicad_pcb
+     -rw-r--r-- 1 user 197121      48 20:05 ~sniffi_main.kicad_pro.lck
+     … +7 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_check2.rpt +27
+       1 +** Drc report for sniffi_main.kicad_pcb **                     
+       2 +** Created on 2026-12-06T21:24:16 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 3 DRC violations **                                   
+       6 +[via_dangling]: Via is not connected or connected on only one l
+         +ayer                                                           
+       7 +    Local override; warning                                    
+       8 +    @(9.3000 mm, 13.1000 mm): Via [/VBUS] on F.Cu - B.Cu       
+       9 +[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+         +2_154x' does not match copy in library 'Fuse'                  
+      10 +    Local override; warning                                    
+      11 +    @(17.1200 mm, 37.5500 mm): Footprint F1                    
+      12 +[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+         +a_Keepout17' does not match copy in library 'sniffi'           
+      13 +    Local override; warning                                    
+      14 +    @(70.5000 mm, 9.7500 mm): Footprint U5                     
+      15 +                                                               
+      16 +** Found 0 unconnected pads **                                 
+      17 +                                                               
+      18 +** Found 0 Footprint errors **                                 
+      19 +                                                               
+      20 +** Ignored checks **                                           
+      21 +    - Footprint has no courtyard defined                       
+      22 +    - Track endpoint not centered on via                       
+      23 +    - Tuning profile track geometries                          
+      24 +    - Footprint doesn't match symbol's footprint filters       
+      25 +    - Footprint component type doesn't match footprint pads    
+      26 +                                                               
+      27 +** End of Report **                                            
+  ⎿  (timeout 5m)
+
+  Ran 2 shell commands (ctrl+o to expand)
+
+● Bash(cat >> PLAN.md <<'EOF'…)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\PLAN.md +5
+      127  - U5 (module overhangs top edge): 2 silk lines above the edge
+           removed, side lines trimmed to start at y 0.25.
+      128  - Moved board texts: RST/BOOT x 78.9 -> 79.05; "+" at J11 y 31
+           .6 -> 31.4; "SNIFFI MMA r3 - bottom" (B.Silk) (80,37) -> (63,3
+           4.5).
+      129  - DRC `progress/drc_p7_silk.rpt`: **0 errors, 0 unconnected, 0
+            parity.** Only 2 warnings: F1/U5 "footprint differs from libr
+           ary" (expected, from the silk edits).
+      130 +                                                              
+      131 +## Check 2 (2026-12-06, after user VBUS rework, board saved 21
+          +:23)                                                          
+      132 +- DRC `progress/drc_check2.rpt`: 0 errors, 0 unconnected, 0 pa
+          +rity, 0 via-in-pad. Warnings: 1 dangling VBUS via (9.3,13.1); 
+          +F1/U5 lib mismatch (expected).                                
+      133 +- VBUS now mostly 0.5-1.0 mm; still 0.2 mm: J3 via (97.4,-4.7)
+          + -> (97.4,3.1) -> U2.5 (~8.7 mm) and C4.1 -> U1.23 (~3.6 mm). 
+      134 +- Other under-class necks unchanged (VBAT 4.1 mm, +3V3 2.3, +5
+          +V 0.9, REGN 1.8, SGP_VDD 0.7).                                
+
+● The board still has no DRC errors and nothing unconnected, and it still meets
+  JLC's limits. Your 21:23 save is what I checked, and the silkscreen fixes are
+  still in it. Two things are left.
+
+  DRC (progress/drc_check2.rpt): 0 errors, 0 unconnected, 0 schematic
+  mismatches, no vias in pads. There are 3 warnings:
+  - A VBUS via at (9.3, 13.1) that goes nowhere. It connects on one layer only,
+    so it's left over from your rework. Delete it, or I can remove it once the
+    board is closed.
+  - F1 and U5 differ from their library footprints. That's expected after my
+    silkscreen edits.
+
+  JLC limits: unchanged. The board is 4 layers, 1.6 mm, with a closed outline.
+  The smallest track and gap are 0.15 mm, vias are 0.6/0.3 and 0.8/0.4, and
+  every through-hole pad ring is fine except J12, which you already approved.
+
+  VBUS: much better. Thin track went from about 221 mm to 14 mm, and VBUS is now
+  mostly 0.5–1.0 mm. Two 0.2 mm runs remain on the USB input side:
+  1. From the J3 via at (97.4, −4.7) down x = 97.4 to (97.4, 3.1) and on to
+     U2.5, about 8.7 mm. If this is the main path from J3 into the charger, it
+     should be 0.5 mm or wider.
+  2. From C4.1 (95.4, 11.9) to U1.23 (97.25, 15.0), about 3.6 mm. You'll need a
+     narrow neck right at the U1 pin, but the rest can be wider.
+
+  The other short thin stretches haven't changed: VBAT 4.1 mm, +3V3 2.3 mm, REGN
+  1.8 mm, +5V 0.9 mm and SGP_VDD 0.7 mm. They're worth widening where you have
+  room, but they don't block ordering.
+
+  I added this check to PLAN.md. KiCad still has the project open, so I haven't
+  touched the board file.
+
+✻ Brewed for 1m 2s · done 9:24 PM
+
+※ recap: You're getting the Sniffi board ready for JLCPCB; it now has no DRC errors and nothing unconnected. Next, widen the two 0.2 mm VBUS runs near J3/U2 and C4 to U1, and delete the stray via at (9.3, 13.1). (turn off recaps in /config)
+
+❯ board closed, remove the dangling via, check again                            
+
+● Bash(ls ~sniffi_main* 2>/dev/null; cp sniffi_main.kicad_pcb
+      board_p7_before_rmvia.kicad_pcb && "/c/Program
+      Files/KiCad/10.0/bin/python.exe" -c "
+      import pcbnew;b=pcbn…)  ⎿  found 1
+     saved
+     Found 2 violations
+     … +4 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_check3.rpt +24
+       1 +** Drc report for sniffi_main.kicad_pcb **                     
+       2 +** Created on 2026-12-06T21:41:47 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 2 DRC violations **                                   
+       6 +[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+         +2_154x' does not match copy in library 'Fuse'                  
+       7 +    Local override; warning                                    
+       8 +    @(17.1200 mm, 37.5500 mm): Footprint F1                    
+       9 +[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+         +a_Keepout17' does not match copy in library 'sniffi'           
+      10 +    Local override; warning                                    
+      11 +    @(70.5000 mm, 9.7500 mm): Footprint U5                     
+      12 +                                                               
+      13 +** Found 0 unconnected pads **                                 
+      14 +                                                               
+      15 +** Found 0 Footprint errors **                                 
+      16 +                                                               
+      17 +** Ignored checks **                                           
+      18 +    - Footprint has no courtyard defined                       
+      19 +    - Track endpoint not centered on via                       
+      20 +    - Tuning profile track geometries                          
+      21 +    - Footprint doesn't match symbol's footprint filters       
+      22 +    - Footprint component type doesn't match footprint pads    
+      23 +                                                               
+      24 +** End of Report **                                            
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_pcb -8
+      49765                  (net "/VBUS")
+      49766                  (uuid "398265c9-b915-4e55-8cc7-f8989ac2abdb"
+             )
+      49767          )
+      49768 -        (via                                                
+      49769 -                (at 9.3 13.1)                               
+      49770 -                (size 0.6)                                  
+      49771 -                (drill 0.3)                                 
+      49772 -                (layers "F.Cu" "B.Cu")                      
+      49773 -                (net "/VBUS")                               
+      49774 -                (uuid "4a7122ff-51e1-4ae7-a26b-101031015515"
+            -)                                                           
+      49775 -        )                                                   
+      49768          (via
+      49769                  (at 95 10.2)
+      49770                  (size 0.8)
+  ⎿  … +1 file changed
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\board_p7_before_rmvia.kicad_pcb
+  ⎿  (timeout 5m)
+
+● Bash(cat >> PLAN.md <<'EOF'
+      - 2026-12-06: Removed dangling VBUS via (9.3,13.1) (backup
+      `board_p7_before_rmvia.kicad_pcb`). DRC `progress/drc_check3.rpt`:…)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\PLAN.md +2
+      132  - DRC `progress/drc_check2.rpt`: 0 errors, 0 unconnected, 0 pa
+           rity, 0 via-in-pad. Warnings: 1 dangling VBUS via (9.3,13.1);
+           F1/U5 lib mismatch (expected).
+      133  - VBUS now mostly 0.5-1.0 mm; still 0.2 mm: J3 via (97.4,-4.7)
+            -> (97.4,3.1) -> U2.5 (~8.7 mm) and C4.1 -> U1.23 (~3.6 mm).
+      134  - Other under-class necks unchanged (VBAT 4.1 mm, +3V3 2.3, +5
+           V 0.9, REGN 1.8, SGP_VDD 0.7).
+      135 +- 2026-12-06: Removed dangling VBUS via (9.3,13.1) (backup `bo
+          +ard_p7_before_rmvia.kicad_pcb`). DRC `progress/drc_check3.rpt`
+          +:                                                             
+      136 +  0 errors, 0 unconnected, 0 parity; only warnings F1/U5 lib m
+          +ismatch (expected). VBUS 0.2 mm runs near J3/U1 still open (us
+          +er).                                                          
+
+● I removed the unused VBUS via at (9.3, 13.1) and re-ran DRC: 0 errors, 0
+  unconnected, 0 schematic mismatches. That via was the only thing deleted.
+
+  Only 2 warnings are left: F1 and U5 differ from their library footprints,
+  which is expected after the silkscreen edits.
+
+  - Report: progress/drc_check3.rpt
+  - Backup from before the change: board_p7_before_rmvia.kicad_pcb
+  - PLAN.md is updated.
+
+  Two VBUS runs are still 0.2 mm and should be widened by hand:
+  - From the J3 via at (97.4, −4.7) to U2.5, about 8.7 mm.
+  - From C4.1 to U1.23, about 3.6 mm.
+
+  Once you've widened those, I can move on to Phase 8: set the JLC stackup and
+  make the gerbers and the parts list and placement file for assembly. The LCSC
+  part numbers (Phase 1) still need adding first.
+
+✻ Brewed for 20s · done 9:41 PM
+
+※ recap: We're getting the Sniffi board ready to order from JLC; the silkscreen is fixed, the unused via is removed, and DRC shows 0 errors. Next, widen the two VBUS runs still at 0.2 mm, from J3 to U2.5 and from C4 to U1.23. (turn off recaps in /config)
+
+❯ check                                                                         
+
+● Bash(ls -la --time-style=+%H:%M sniffi_main.kicad_pcb ~sniffi_main* 2>&1 | cut
+      -c30-; "/c/Program Files/KiCad/10.0/bin/kicad-cli.exe" pcb drc
+      --schematic-parity --re…)
+  ⎿  in*': No such file or directory
+     294 22:06 sniffi_main.kicad_pcb
+     Found 2 violations
+     … +22 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_check4.rpt +24
+       1 +** Drc report for sniffi_main.kicad_pcb **                     
+       2 +** Created on 2026-12-06T22:06:28 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 2 DRC violations **                                   
+       6 +[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+         +2_154x' does not match copy in library 'Fuse'                  
+       7 +    Local override; warning                                    
+       8 +    @(17.1200 mm, 37.5500 mm): Footprint F1                    
+       9 +[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+         +a_Keepout17' does not match copy in library 'sniffi'           
+      10 +    Local override; warning                                    
+      11 +    @(70.5000 mm, 9.7500 mm): Footprint U5                     
+      12 +                                                               
+      13 +** Found 0 unconnected pads **                                 
+      14 +                                                               
+      15 +** Found 0 Footprint errors **                                 
+      16 +                                                               
+      17 +** Ignored checks **                                           
+      18 +    - Footprint has no courtyard defined                       
+      19 +    - Track endpoint not centered on via                       
+      20 +    - Tuning profile track geometries                          
+      21 +    - Footprint doesn't match symbol's footprint filters       
+      22 +    - Footprint component type doesn't match footprint pads    
+      23 +                                                               
+      24 +** End of Report **                                            
+  ⎿  (timeout 5m)
+
+● Bash(cat >> PLAN.md <<'EOF'
+      - 2026-12-06 (board saved 22:06, user widened VBUS/VBAT): DRC
+      `progress/drc_check4.rpt` 0 errors, 0 unconnected, 0 parity,…)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\PLAN.md +3
+      134  - Other under-class necks unchanged (VBAT 4.1 mm, +3V3 2.3, +5
+           V 0.9, REGN 1.8, SGP_VDD 0.7).
+      135  - 2026-12-06: Removed dangling VBUS via (9.3,13.1) (backup `bo
+           ard_p7_before_rmvia.kicad_pcb`). DRC `progress/drc_check3.rpt`
+           :
+      136    0 errors, 0 unconnected, 0 parity; only warnings F1/U5 lib m
+           ismatch (expected). VBUS 0.2 mm runs near J3/U1 still open (us
+           er).
+      137 +- 2026-12-06 (board saved 22:06, user widened VBUS/VBAT): DRC 
+          +`progress/drc_check4.rpt` 0 errors, 0 unconnected, 0 parity,  
+      138 +  0 via-in-pad; only F1/U5 lib-mismatch warnings. VBUS now >= 
+          +0.5 mm except pad necks (longest 1.0 mm into U1.23). VBAT unde
+          +r-class 0.5 mm total.                                         
+      139 +  Routing considered done; next: Phase 1 (LCSC fields) + Phase
+          + 8 (stackup, gerbers, BOM/CPL).                               
+
+● Your 22:06 save passes DRC with 0 errors, 0 unconnected and 0 schematic
+  mismatches, and the two thin VBUS runs are now widened. The only warnings are
+  still F1 and U5 differing from their library footprints, which is expected.
+
+  VBUS: the run from J3 to U2 and the run from C4 to U1 are now 0.5 mm or wider.
+  What's left at 0.2 mm are short necks into pads, the longest about 1.0 mm
+  into U1.23 (BQ25887). That's normal for a small chip pin.
+
+  VBAT: thin track is down from 4.1 mm to 0.5 mm in total.
+
+  JLC limits: still met. There are no vias in pads, vias are 266 × 0.6/0.3 and
+  22 × 0.8/0.4, and the outline, track widths and pad rings are unchanged.
+
+  Still thinner than their net class but fine:
+
+  ┌───────────┬──────────────┬──────────────────────────────────────────────┐
+  │    Net    │ Total thin   │                Why it's fine                 │
+  │           │    length    │                                              │
+  ├───────────┼──────────────┼──────────────────────────────────────────────┤
+  │ CHG_CBSET │ 22.9 mm      │ carries little current                       │
+  ├───────────┼──────────────┼──────────────────────────────────────────────┤
+  │ COL_P     │ 15.9 mm      │ the 0.2 mm part is only the line to R37 (100 │
+  │           │              │  Ω), not the coil path                       │
+  ├───────────┼──────────────┼──────────────────────────────────────────────┤
+  │ +3V3      │ 2.3 mm       │ short necks                                  │
+  ├───────────┼──────────────┼──────────────────────────────────────────────┤
+  │ REGN      │ 1.8 mm       │ short necks                                  │
+  ├───────────┼──────────────┼──────────────────────────────────────────────┤
+  │ +5V       │ 0.9 mm       │ short necks                                  │
+  ├───────────┼──────────────┼──────────────────────────────────────────────┤
+  │ SGP_VDD   │ 0.7 mm       │ short necks                                  │
+  └───────────┴──────────────┴──────────────────────────────────────────────┘
+
+  I'd treat the routing as finished; PLAN.md is updated. Next:
+  - Phase 1: add LCSC part numbers to the schematic.
+  - Phase 8: set the JLC04161H-7628 stackup, then make the gerbers and the parts
+    list and placement file for assembly.
+
+  Want me to start on Phase 1?
+
+✻ Cooked for 26s · done 10:06 PM
+
+❯ go ahead with phase 1                                                         
+
+● Bash(ls ~* 2>/dev/null; ls *.kicad_sch; "/c/Program
+      Files/KiCad/10.0/bin/kicad-cli.exe" sch export bom --fields
+      'Reference,Value,Footprint,Manufacturer,MPN,LCSC,${QU…)
+  ⎿  sniffi_main.kicad_sch
+     Wrote bill of materials to 'progress/bom_raw.csv'.
+     66 progress/bom_raw.csv
+     … +85 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\bom_raw.csv +66
+       1 +"Reference","Value","Footprint","Manufacturer","MPN","LCSC","QU
+         +ANTITY","DNP"                                                  
+       2 +"C1,C2,C5,C6,C9,C10,C11,C15,C16,C35,C36","22u","Capacitor_SMD:C
+         +_1206_3216Metric","","GRM31CR61E226KE15L","","11",""           
+       3 +"C3,C14,C20,C23,C24,C26,C27,C28,C29,C30,C31,C32,C34,C40,C41,C42
+         +,C43,C44","100n","Capacitor_SMD:C_0603_1608Metric","","CL10B104
+         +KB8NNNC","","18",""                                            
+       4 +"C4,C17,C21,C25,C38,C39,C45,C46","1u","Capacitor_SMD:C_0603_160
+         +8Metric","","CL10A105KA8NNNC","","8",""                        
+       5 +"C7","47n","Capacitor_SMD:C_0603_1608Metric","","CL10B473KB8NNN
+         +C","","1",""                                                   
+       6 +"C8","4.7u","Capacitor_SMD:C_0603_1608Metric","","CL10A475KP8NN
+         +NC","","1",""                                                  
+       7 +"C12,C13,C18,C19,C33","10u","Capacitor_SMD:C_0805_2012Metric","
+         +","GRM21BR61E106KA73L","","5",""                               
+       8 +"C37","100p","Capacitor_SMD:C_0603_1608Metric","","CL10C101JB8N
+         +NNC","","1",""                                                 
+       9 +"D1","SS34","Diode_SMD:D_SMA","onsemi","SS34","","1",""        
+      10 +"D2,D3","BAT54C","Package_TO_SOT_SMD:SOT-23","Nexperia","BAT54C
+         +","","2",""                                                    
+      11 +"D5,D6,D7,D8","MBR0540","Diode_SMD:D_SOD-123","onsemi","MBR0540
+         +T1G","","4","DNP"                                              
+      12 +"D9","1N4148WS","Diode_SMD:D_SOD-323","onsemi","1N4148WS","","1
+         +",""                                                           
+      13 +"D10","BAT54S","Package_TO_SOT_SMD:SOT-23","Nexperia","BAT54S",
+         +"","1",""                                                      
+      14 +"F1","5A","Fuse:Fuseholder_Littelfuse_Nano2_154x","Littelfuse",
+         +"0154005.DR","","1",""                                         
+      15 +"J1","BATTERY","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horizo
+         +ntal","DEGSON","DG350-3.5-02P-14-00A(H)","","1",""             
+      16 +"J2","CELL MID","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horiz
+         +ontal","DEGSON","DG350-3.5-02P-14-00A(H)","","1",""            
+      17 +"J3","USB lead pads","sniffi:USB_Lead_Pads_2x4_P3.0mm","","",""
+         +,"1","DNP"                                                     
+      18 +"J5","COL coil","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horiz
+         +ontal_Pin1Right","DEGSON","DG350-3.5-02P-14-00A(H)","","1",""  
+      19 +"J6","pump","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horizonta
+         +l","DEGSON","DG350-3.5-02P-14-00A(H)","","1",""                
+      20 +"J7","valve","Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00
+         +mm_Horizontal","JST","S2B-PH-SM4-TB","","1","DNP"              
+      21 +"J9","QWIIC","Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00
+         +mm_Horizontal","JST","SM04B-SRSS-TB","","1",""                 
+      22 +"J10","WAND HALL","Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_
+         +P1.00mm_Horizontal","JST","SM03B-SRSS-TB","","1",""            
+      23 +"J11","fan 5V","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horizo
+         +ntal","DEGSON","DG350-3.5-02P-14-00A(H)","","1",""             
+      24 +"J12","PROG","Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm
+         +_Vertical","","","","1","DNP"                                  
+      25 +"L1","1uH","Inductor_SMD:L_Coilcraft_XAL4020-XXX","Coilcraft","
+         +XGL4020-102MEC","","1",""                                      
+      26 +"L2,L3","4.7uH","Inductor_SMD:L_Coilcraft_XAL4020-XXX","Coilcra
+         +ft","XGL4020-472MEC","","2",""                                 
+      27 +"LED1","WS2812B-2020","LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm
+         +","Worldsemi","WS2812B-2020","","1",""                         
+      28 +"Q2","DMP3013SFV","Package_SON:Diodes_PowerDI3333-8","Diodes In
+         +c","DMP3013SFV-7","","1",""                                    
+      29 +"Q4,Q8","2N7002","Package_TO_SOT_SMD:SOT-23","Nexperia","2N7002
+         +","","2",""                                                    
+      30 +"Q5,Q6,Q7,Q10","AO3400A","Package_TO_SOT_SMD:SOT-23","Alpha & O
+         +mega","AO3400A","","4","DNP"                                   
+      31 +"Q9","BSS84","Package_TO_SOT_SMD:SOT-23","Nexperia","BSS84","",
+         +"1",""                                                         
+      32 +"R1,R22","220k","Resistor_SMD:R_0603_1608Metric","","","","2","
+         +"                                                              
+      33 +"R2,R5,R6,R7,R8,R16,R17,R23","100k","Resistor_SMD:R_0603_1608Me
+         +tric","","","","8",""                                          
+      34 +"R3,R4","5.1k","Resistor_SMD:R_0603_1608Metric","","","","2",""
+      35 +"R9","383","Resistor_SMD:R_0603_1608Metric","","","","1",""    
+      36 +"R10","5.23k","Resistor_SMD:R_0603_1608Metric","","","","1","" 
+      37 +"R11","30.1k","Resistor_SMD:R_0603_1608Metric","","","","1","" 
+      38 +"R12,R18,R19,R24,R29,R34,R36,R39,R41,R43,R52,R55,R56","10k","Re
+         +sistor_SMD:R_0603_1608Metric","","","","13","DNP"              
+      39 +"R13","300","Resistor_SMD:R_0603_1608Metric","","","","1",""   
+      40 +"R14,R15","100","Resistor_SMD:R_1206_3216Metric","","","","2","
+         +"                                                              
+     … +26 lines (ctrl+o to expand)
+
+● The board side is finished. Phase 1 means finding LCSC part numbers for about
+  64 BOM lines. I'll look them up in LCSC's catalogue rather than from memory.
+  Checking whether I can query it directly:
+
+  Did not run 1 call (ctrl+o to expand)
+  ⎿  $ curl -s -m 20 -A "Mozilla/5.0" "https://wmsc.lcsc.com/ftps/wm/search/global?keyword=USBLC6-2SC6" | head -c 1500; echo; echo ----; curl -s -m 20 -A "Mozilla/5.0" -H 'Content-Type: application/json' -X POST https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList -d …
+  ⎿  Blocked by auto mode
+     │ Auto mode: [Unauthorized Access]
+
+● Direct API calls were blocked, so I'll use web search for the lookups instead.
+
+● Bash("/c/Program Files/KiCad/10.0/bin/kicad-cli.exe" sch export bom --fields
+      'Reference,Value,${DNP}' --group-by '' -o progress/bom_flat.csv
+      sniffi_main.kicad_sch >/…)
+  ⎿  11
+     "Reference","Value","DNP" "D7","MBR0540","DNP" "J3","USB lead pads","D
+     NP" "J7","valve","DNP" "J12","PROG","DNP" "Q6","AO3400A","DNP" "R40","
+     … +2 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\bom_flat.csv +148
+        1 +"Reference","Value","DNP"                                     
+        2 +"C1","22u",""                                                 
+        3 +"C2","22u",""                                                 
+        4 +"C3","100n",""                                                
+        5 +"C4","1u",""                                                  
+        6 +"C5","22u",""                                                 
+        7 +"C6","22u",""                                                 
+        8 +"C7","47n",""                                                 
+        9 +"C8","4.7u",""                                                
+       10 +"C9","22u",""                                                 
+       11 +"C10","22u",""                                                
+       12 +"C11","22u",""                                                
+       13 +"C12","10u",""                                                
+       14 +"C13","10u",""                                                
+       15 +"C14","100n",""                                               
+       16 +"C15","22u",""                                                
+       17 +"C16","22u",""                                                
+       18 +"C17","1u",""                                                 
+       19 +"C18","10u",""                                                
+       20 +"C19","10u",""                                                
+       21 +"C20","100n",""                                               
+       22 +"C21","1u",""                                                 
+       23 +"C23","100n",""                                               
+       24 +"C24","100n",""                                               
+       25 +"C25","1u",""                                                 
+       26 +"C26","100n",""                                               
+       27 +"C27","100n",""                                               
+       28 +"C28","100n",""                                               
+       29 +"C29","100n",""                                               
+       30 +"C30","100n",""                                               
+       31 +"C31","100n",""                                               
+       32 +"C32","100n",""                                               
+       33 +"C33","10u",""                                                
+       34 +"C34","100n",""                                               
+       35 +"C35","22u",""                                                
+       36 +"C36","22u",""                                                
+       37 +"C37","100p",""                                               
+       38 +"C38","1u",""                                                 
+       39 +"C39","1u",""                                                 
+       40 +"C40","100n",""                                               
+     … +108 lines (ctrl+o to expand)
+
+● Web Search("BQ25887RGER LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("DMP3013SFV-7 LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("AP63205WU-7 LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("AP63200WU-7 LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("ESP32-S3-MINI-1-N8 LCSC")
+  ⎿  Did 1 search in 4s
+
+● Web Search("SGP41-D-R4 LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("BME680 Bosch LCSC part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("INA226AIDGSR LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("ADS1115IDGSR LCSC")
+  ⎿  Did 1 search in 5s
+● Web Search("WS2812B-2020 Worldsemi LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("KMR221NGLFS LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("WSK2512R0200FEA LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("XGL4020-472MEC LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("XGL4020-102MEC LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("Littelfuse 0154005.DR fuse holder LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("DEGSON DG350-3.5-02P-14-00A(H) LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("JST SM04B-SRSS-TB LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("JST SM03B-SRSS-TB LCSC")
+  ⎿  Did 1 search in 4s
+
+● Web Search("XAL4020-472MEC OR XGL4020-472MEC jlcpcb 4.7uH Coilcraft")
+  ⎿  Did 1 search in 4s
+
+● Web Search("MBR0540T1G onsemi LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("Nexperia BAT54C,215 LCSC")
+  ⎿  Did 1 search in 4s
+
+● Web Search("Nexperia BAT54S,215 LCSC")
+  ⎿  Did 1 search in 4s
+
+● Web Search("Nexperia BSS84,215 LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("Nexperia 2N7002,215 LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("onsemi SS34 SMA LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("onsemi 1N4148WS SOD-323 LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("AP2112K-3.3TRG1 LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("USBLC6-2SC6 STMicroelectronics LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("AO3400A Alpha Omega LCSC")
+  ⎿  Did 1 search in 5s
+● Web Search("Vishay WSK2512R0200FEA 4-terminal 20mOhm LCSC")
+  ⎿  Did 1 search in 5s
+
+● Still on Phase 1: about two thirds of the parts have LCSC numbers so far. Next
+  are the capacitors and resistors.
+
+● Web Search("GRM31CR61E226KE15L LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("GRM21BR61E106KA73L LCSC")
+  ⎿  Did 1 search in 4s
+
+● Web Search("CL10A105KA8NNNC LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("CL10A475KP8NNNC LCSC")
+  ⎿  Did 1 search in 6s
+
+● Web Search("CL10B104KB8NNNC LCSC C14663")
+  ⎿  Did 1 search in 5s
+
+● Web Search("CL10B473KB8NNNC LCSC")
+  ⎿  Did 1 search in 4s
+
+● Web Search("CL10C101JB8NNNC LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("0603WAF1002T5E 0603WAF1003T5E 0603WAF1001T5E LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("0603WAF4701T5E 0603WAF2201T5E 0603WAF5101T5E LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("0603WAF2203T5E 0603WAF4703T5E 0603WAF1004T5E LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("0603WAF1000T5E 0603WAF3000T5E 0603WAF470JT5E LCSC")
+  ⎿  Did 1 search in 5s
+
+● Web Search("0603WAF3830T5E 0603WAF5231T5E 0603WAF3012T5E LCSC")
+  ⎿  Did 1 search in 7s
+
+● Web Search("0603WAF6342T5E 0603WAF1372T5E 0603WAF1583T5E 0603WAF2432T5E LCSC")
+  ⎿  Did 1 search in 7s
+
+● Web Search("1206W4F1000T5E LCSC 100 ohm 1206")
+  ⎿  Did 1 search in 5s
+
+● Web Search(""0603WAF3000T5E"")
+  ⎿  Did 1 search in 5s
+
+● Web Search(""0603WAF3830T5E"")
+  ⎿  Did 1 search in 5s
+
+● Web Search(""0603WAF5231T5E"")
+  ⎿  Did 1 search in 5s
+
+● Web Search(""0603WAF3012T5E"")
+  ⎿  Did 1 search in 5s
+
+● Web Search(""0603WAF6342T5E"")  ⎿  Did 1 search in 7s
+
+● Web Search(""0603WAF1372T5E"")
+  ⎿  Did 1 search in 4s
+
+● Web Search(""0603WAF1583T5E"")
+  ⎿  Did 1 search in 5s
+
+● Web Search(""0603WAF2432T5E"")
+  ⎿  Did 1 search in 4s
+
+● Web Search(""0603WAF470KT5E" 4.7 ohm")
+  ⎿  Did 1 search in 6s
+
+● Seven odd resistor values (383 Ω, 5.23k, 30.1k, 63.4k, 13.7k, 158k, 24.3k)
+  didn't turn up yet. I'm trying a deeper search before falling back to asking
+  you.
+
+● Web Search("383Ω ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 5s
+
+● Web Search("5.23kΩ ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 5s
+
+● Web Search("30.1kΩ ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 4s
+
+● Web Search("63.4kΩ ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 5s
+
+● Web Search("13.7kΩ ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 7s
+
+● Web Search("158kΩ ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 5s
+
+● Web Search("24.3kΩ ±1% 0603 chip resistor LCSC part")
+  ⎿  Did 1 search in 6s
+
+● I have LCSC numbers for all but 6 parts. Now I'll look at how a symbol is
+  stored in the schematic so I can add the field safely.
+
+● Bash(ls -a | grep -i lck; cp sniffi_main.kicad_sch
+      sniffi_main_p1_before_lcsc.kicad_sch.bak && echo backup; grep -n
+      '(property "MPN"' sniffi_main.kicad_sch | head -3…)
+  ⎿  backup
+     9965:           (property "MPN" "DG350-3.5-02P-14-00A(H)"
+     10066:          (property "MPN" "DG350-3.5-02P-14-00A(H)"
+     … +54 lines (ctrl+o to expand)
+  ⎿  1 file changed (binary, mode only or too large to show)
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main_p1_before_lcsc.kicad_sch.bak
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Bash(S="C:/Users/user/AppData/Local/Temp/claude/7cbf44a0f229027b/d26288ab-e30b
+      -4462-9534-9886c930d782/scratchpad/lcsc.py"; grep -n 're.search(r' "$S" |
+      head -2; pyth…)
+  ⎿  26:    m=re.search(r'\(property "%s" "((?:[^"\]|\.)*)"'%re.escape(name
+     ),block); return m.group(1) if m else None
+     37:            at=re.search(r'\(property "Footprint".*?\n\t\t\t(\(at [
+     … +12 lines (ctrl+o to expand)
+  ⎿  1 file changed (binary, mode only or too large to show)
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_sch
+
+● Bash(K="/c/Program Files/KiCad/10.0/bin/kicad-cli.exe"; "$K" sch export bom
+      --fields 'Reference,Value,Footprint,MPN,LCSC,${QUANTITY},${DNP}'
+      --group-by 'Value,Footpr…)
+  ⎿  Wrote bill of materials to 'progress/bom_lcsc.csv'.
+     "J3","USB lead pads","sniffi:USB_Lead_Pads_2x4_P3.0mm","","","1","DNP"
+     "J7","valve","Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Hori
+     … +16 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\bom_lcsc.csv +66
+       1 +"Reference","Value","Footprint","MPN","LCSC","QUANTITY","DNP"  
+       2 +"C1,C2,C5,C6,C9,C10,C11,C15,C16,C35,C36","22u","Capacitor_SMD:C
+         +_1206_3216Metric","GRM31CR61E226KE15L","C77091","11",""        
+       3 +"C3,C14,C20,C23,C24,C26,C27,C28,C29,C30,C31,C32,C34,C40,C41,C42
+         +,C43,C44","100n","Capacitor_SMD:C_0603_1608Metric","CL10B104KB8
+         +NNNC","C1591","18",""                                          
+       4 +"C4,C17,C21,C25,C38,C39,C45,C46","1u","Capacitor_SMD:C_0603_160
+         +8Metric","CL10A105KA8NNNC","C5673","8",""                      
+       5 +"C7","47n","Capacitor_SMD:C_0603_1608Metric","CL10B473KB8NNNC",
+         +"C1622","1",""                                                 
+       6 +"C8","4.7u","Capacitor_SMD:C_0603_1608Metric","CL10A475KP8NNNC"
+         +,"C1705","1",""                                                
+       7 +"C12,C13,C18,C19,C33","10u","Capacitor_SMD:C_0805_2012Metric","
+         +GRM21BR61E106KA73L","C84416","5",""                            
+       8 +"C37","100p","Capacitor_SMD:C_0603_1608Metric","CL10C101JB8NNNC
+         +","C14858","1",""                                              
+       9 +"D1","SS34","Diode_SMD:D_SMA","SS34","C8678","1",""            
+      10 +"D2,D3","BAT54C","Package_TO_SOT_SMD:SOT-23","BAT54C","C37704",
+         +"2",""                                                         
+      11 +"D5,D6,D7,D8","MBR0540","Diode_SMD:D_SOD-123","MBR0540T1G","C21
+         +353","4","DNP"                                                 
+      12 +"D9","1N4148WS","Diode_SMD:D_SOD-323","1N4148WS","C118873","1",
+         +""                                                             
+      13 +"D10","BAT54S","Package_TO_SOT_SMD:SOT-23","BAT54S","C47546","1
+         +",""                                                           
+      14 +"F1","5A","Fuse:Fuseholder_Littelfuse_Nano2_154x","0154005.DR",
+         +"C206916","1",""                                               
+      15 +"J1","BATTERY","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horizo
+         +ntal","DG350-3.5-02P-14-00A(H)","C2760668","1",""              
+      16 +"J2","CELL MID","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horiz
+         +ontal","DG350-3.5-02P-14-00A(H)","C2760668","1",""             
+      17 +"J3","USB lead pads","sniffi:USB_Lead_Pads_2x4_P3.0mm","","","1
+         +","DNP"                                                        
+      18 +"J5","COL coil","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horiz
+         +ontal_Pin1Right","DG350-3.5-02P-14-00A(H)","C2760668","1",""   
+      19 +"J6","pump","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horizonta
+         +l","DG350-3.5-02P-14-00A(H)","C2760668","1",""                 
+      20 +"J7","valve","Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00
+         +mm_Horizontal","S2B-PH-SM4-TB","","1","DNP"                    
+      21 +"J9","QWIIC","Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00
+         +mm_Horizontal","SM04B-SRSS-TB","C160404","1",""                
+      22 +"J10","WAND HALL","Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_
+         +P1.00mm_Horizontal","SM03B-SRSS-TB","C160403","1",""           
+      23 +"J11","fan 5V","sniffi:Degson_DG350-3.5-02P_1x02_P3.50mm_Horizo
+         +ntal","DG350-3.5-02P-14-00A(H)","C2760668","1",""              
+      24 +"J12","PROG","Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm
+         +_Vertical","","","1","DNP"                                     
+      25 +"L1","1uH","Inductor_SMD:L_Coilcraft_XAL4020-XXX","XGL4020-102M
+         +EC","C5357696","1",""                                          
+      26 +"L2,L3","4.7uH","Inductor_SMD:L_Coilcraft_XAL4020-XXX","XGL4020
+         +-472MEC","","2",""                                             
+      27 +"LED1","WS2812B-2020","LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm
+         +","WS2812B-2020","C965555","1",""                              
+      28 +"Q2","DMP3013SFV","Package_SON:Diodes_PowerDI3333-8","DMP3013SF
+         +V-7","C264098","1",""                                          
+      29 +"Q4,Q8","2N7002","Package_TO_SOT_SMD:SOT-23","2N7002","C65189",
+         +"2",""                                                         
+      30 +"Q5,Q6,Q7,Q10","AO3400A","Package_TO_SOT_SMD:SOT-23","AO3400A",
+         +"C20917","4","DNP"                                             
+      31 +"Q9","BSS84","Package_TO_SOT_SMD:SOT-23","BSS84","C493579","1",
+         +""                                                             
+      32 +"R1,R22","220k","Resistor_SMD:R_0603_1608Metric","","C22961","2
+         +",""                                                           
+      33 +"R2,R5,R6,R7,R8,R16,R17,R23","100k","Resistor_SMD:R_0603_1608Me
+         +tric","","C25803","8",""                                       
+      34 +"R3,R4","5.1k","Resistor_SMD:R_0603_1608Metric","","C23186","2"
+         +,""                                                            
+      35 +"R9","383","Resistor_SMD:R_0603_1608Metric","","C245961","1",""
+      36 +"R10","5.23k","Resistor_SMD:R_0603_1608Metric","","","1",""    
+      37 +"R11","30.1k","Resistor_SMD:R_0603_1608Metric","","C137745","1"
+         +,""                                                            
+      38 +"R12,R18,R19,R24,R29,R34,R36,R39,R41,R43,R52,R55,R56","10k","Re
+         +sistor_SMD:R_0603_1608Metric","","C25804","13","DNP"           
+      39 +"R13","300","Resistor_SMD:R_0603_1608Metric","","C23025","1",""
+      40 +"R14,R15","100","Resistor_SMD:R_1206_3216Metric","","C17901","2
+         +",""                                                           
+     … +26 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\erc_p1.rpt +34
+       1 +ERC report (2026-12-06T22:12:05, Encoding UTF8)                
+       2 +Report includes: Errors, Warnings                              
+       3 +                                                               
+       4 +***** Sheet /                                                  
+       5 +[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in l
+         +ibrary 'Transistor_FET'                                        
+       6 +    ; warning                                                  
+       7 +    @(38.10 mm, 576.58 mm): Symbol Q5 [AO3400A]                
+       8 +[lib_symbol_mismatch]: Symbol '2N7002' doesn't match copy in li
+         +brary 'Transistor_FET'                                         
+       9 +    ; warning                                                  
+      10 +    @(93.98 mm, 436.88 mm): Symbol Q4 [2N7002]                 
+      11 +[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in l
+         +ibrary 'Transistor_FET'                                        
+      12 +    ; warning                                                  
+      13 +    @(139.70 mm, 515.62 mm): Symbol Q10 [AO3400A]              
+      14 +[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in l
+         +ibrary 'Transistor_FET'                                        
+      15 +    ; warning                                                  
+      16 +    @(147.32 mm, 576.58 mm): Symbol Q6 [AO3400A]               
+      17 +[lib_symbol_mismatch]: Symbol 'AO3400A' doesn't match copy in l
+         +ibrary 'Transistor_FET'                                        
+      18 +    ; warning                                                  
+      19 +    @(264.16 mm, 579.12 mm): Symbol Q7 [AO3400A]               
+      20 +[pin_to_pin]: Pins of type Bidirectional and Power output are c
+         +onnected                                                       
+      21 +    ; warning                                                  
+      22 +    @(276.86 mm, 640.08 mm): Symbol U11 Pin 5 [SDO, Bidirection
+         +al, Line]                                                      
+      23 +    @(165.10 mm, 246.38 mm): Symbol U4 Pin 5 [VOUT, Power outpu
+         +t, Line]                                                       
+      24 +[lib_symbol_mismatch]: Symbol '2N7002' doesn't match copy in li
+         +brary 'Transistor_FET'                                         
+      25 +    ; warning                                                  
+      26 +    @(388.62 mm, 259.08 mm): Symbol Q8 [2N7002]                
+      27 +                                                               
+      28 + ** ERC messages: 7  Errors 0  Warnings 7                      
+      29 +                                                               
+      30 + ** Ignored checks:                                            
+      31 +    - Global label only appears once in the schematic          
+      32 +    - Four connection points are joined together               
+      33 +    - SPICE model issue                                        
+      34 +    - Assigned footprint doesn't match footprint filters       
+  ⎿  … +1 file changed
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_p1_parity.rpt
+  ⎿  (timeout 5m)
+
+● DRC now reports 159 mismatches between schematic and board. That's expected,
+  because the board footprints don't have the new field yet. Checking that, and
+  whether the 7 ERC issues were already there:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● The 159 mismatches are all the missing LCSC field on the board footprints.
+  I'll copy the field onto the board, which is what KiCad's "Update PCB from
+  Schematic" would do.
+
+● Bash(ls -a | grep -i lck; cp sniffi_main.kicad_pcb
+      board_p1_before_lcsc.kicad_pcb; S="C:/Users/user/AppData/Local/Temp/claude
+      /7cbf44a0f229027b/d26288ab-e30b-4462-953…)
+  ⎿  set 147 missing ['H5', 'TP5', 'H6', 'H1', 'TP4', 'H4', 'TP1', 'H2', 'H
+     3', 'TP6', 'TP8', 'TP7']
+     Found 0 unconnected items
+     … +4 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\bom_flat_lcsc.csv +148
+        1 +"Reference","LCSC"                                            
+        2 +"C1","C77091"                                                 
+        3 +"C2","C77091"                                                 
+        4 +"C3","C1591"                                                  
+        5 +"C4","C5673"                                                  
+        6 +"C5","C77091"                                                 
+        7 +"C6","C77091"                                                 
+        8 +"C7","C1622"                                                  
+        9 +"C8","C1705"                                                  
+       10 +"C9","C77091"                                                 
+       11 +"C10","C77091"                                                
+       12 +"C11","C77091"                                                
+       13 +"C12","C84416"                                                
+       14 +"C13","C84416"                                                
+       15 +"C14","C1591"                                                 
+       16 +"C15","C77091"                                                
+       17 +"C16","C77091"                                                
+       18 +"C17","C5673"                                                 
+       19 +"C18","C84416"                                                
+       20 +"C19","C84416"                                                
+       21 +"C20","C1591"                                                 
+       22 +"C21","C5673"                                                 
+       23 +"C23","C1591"                                                 
+       24 +"C24","C1591"                                                 
+       25 +"C25","C5673"                                                 
+       26 +"C26","C1591"                                                 
+       27 +"C27","C1591"                                                 
+       28 +"C28","C1591"                                                 
+       29 +"C29","C1591"                                                 
+       30 +"C30","C1591"                                                 
+       31 +"C31","C1591"                                                 
+       32 +"C32","C1591"                                                 
+       33 +"C33","C84416"                                                
+       34 +"C34","C1591"                                                 
+       35 +"C35","C77091"                                                
+       36 +"C36","C77091"                                                
+       37 +"C37","C14858"                                                
+       38 +"C38","C5673"                                                 
+       39 +"C39","C5673"                                                 
+       40 +"C40","C1591"                                                 
+     … +108 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_p1.rpt +60
+       1 +** Drc report for sniffi_main.kicad_pcb **                     
+       2 +** Created on 2026-12-06T22:12:44 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 2 DRC violations **                                   
+       6 +[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+         +2_154x' does not match copy in library 'Fuse'                  
+       7 +    Local override; warning                                    
+       8 +    @(17.1200 mm, 37.5500 mm): Footprint F1                    
+       9 +[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+         +a_Keepout17' does not match copy in library 'sniffi'           
+      10 +    Local override; warning                                    
+      11 +    @(70.5000 mm, 9.7500 mm): Footprint U5                     
+      12 +                                                               
+      13 +** Found 0 unconnected pads **                                 
+      14 +                                                               
+      15 +** Found 12 Footprint errors **                                
+      16 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      17 +    Local override; warning                                    
+      18 +    @(32.0000 mm, 3.5000 mm): Footprint H1                     
+      19 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      20 +    Local override; warning                                    
+      21 +    @(32.0000 mm, 36.5000 mm): Footprint H2                    
+      22 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      23 +    Local override; warning                                    
+      24 +    @(111.0000 mm, 3.5000 mm): Footprint H3                    
+      25 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      26 +    Local override; warning                                    
+      27 +    @(111.0000 mm, 36.5000 mm): Footprint H4                   
+      28 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      29 +    Local override; warning                                    
+      30 +    @(21.0000 mm, 7.5000 mm): Footprint H5                     
+      31 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      32 +    Local override; warning                                    
+      33 +    @(21.0000 mm, 32.5000 mm): Footprint H6                    
+      34 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      35 +    Local override; warning                                    
+      36 +    @(19.0000 mm, 2.0000 mm): Footprint TP1                    
+      37 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+      38 +    Local override; warning                                    
+      39 +    @(22.5000 mm, 2.0000 mm): Footprint TP4                    
+      40 +[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         +in footprint                                                   
+     … +20 lines (ctrl+o to expand)
+  ⎿  … +2 files changed
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\board_p1_before_lcsc.kicad_pcb
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_pcb
+  ⎿  (timeout 5m)
+
+● Bash("/c/Program Files/KiCad/10.0/bin/python.exe" -c "
+      import pcbnew;b=pcbnew.LoadBoard('sniffi_main.kicad_pcb')…)
+  ⎿  Found 0 unconnected items
+     Found 0 schematic parity issues
+     Saved DRC Report to progress/drc_p1.rpt
+     … +2 lines (ctrl+o to expand)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\drc_p1.rpt +2 -38
+      1  ** Drc report for sniffi_main.kicad_pcb **
+      2 -** Created on 2026-12-06T22:12:44 **                            
+      2 +** Created on 2026-12-06T22:13:01 **                            
+      3  ** Report includes: Errors, Warnings, Exclusions **
+      4 
+      5  ** Found 2 DRC violations **
+     ...
+      12 
+      13  ** Found 0 unconnected pads **
+      14 
+      15 -** Found 12 Footprint errors **                                
+      16 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      17 -    Local override; warning                                    
+      18 -    @(32.0000 mm, 3.5000 mm): Footprint H1                     
+      19 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      20 -    Local override; warning                                    
+      21 -    @(32.0000 mm, 36.5000 mm): Footprint H2                    
+      22 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      23 -    Local override; warning                                    
+      24 -    @(111.0000 mm, 3.5000 mm): Footprint H3                    
+      25 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      26 -    Local override; warning                                    
+      27 -    @(111.0000 mm, 36.5000 mm): Footprint H4                   
+      28 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      29 -    Local override; warning                                    
+      30 -    @(21.0000 mm, 7.5000 mm): Footprint H5                     
+      31 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      32 -    Local override; warning                                    
+      33 -    @(21.0000 mm, 32.5000 mm): Footprint H6                    
+      34 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      35 -    Local override; warning                                    
+      36 -    @(19.0000 mm, 2.0000 mm): Footprint TP1                    
+      37 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      38 -    Local override; warning                                    
+      39 -    @(22.5000 mm, 2.0000 mm): Footprint TP4                    
+      40 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      41 -    Local override; warning                                    
+      42 -    @(51.0000 mm, 27.0000 mm): Footprint TP5                   
+      43 -[footprint_symbol_field_mismatch]: Missing symbol field 'LCSC' 
+         -in footprint                                                   
+      44 -    Local override; warning                                    
+      45 -    @(26.0000 mm, 2.0000 mm): Footprint TP6                    
+     … +10 lines (ctrl+o to expand)
+  ⎿  … +1 file changed
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_pcb
+  ⎿  (timeout 5m)
+
+● Bash(sed -i 's/^| 1 | Schematic: add `LCSC` field + fill LCSC numbers for JLC
+      PCBA | Claude | todo (after routing) |/| 1 | Schematic: add `LCSC` field +
+      fill LCSC nu…)  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\PLAN.md +14 -1
+      47  | Phase | What | Owner | Status |
+      48  |---|---|---|---|
+      49  | 0 | Intake | You | done |
+      50 -| 1 | Schematic: add `LCSC` field + fill LCSC numbers for JLC P
+         -CBA | Claude | todo (after routing) |                          
+      50 +| 1 | Schematic: add `LCSC` field + fill LCSC numbers for JLC P
+         +CBA | Claude | done, 6 lines need user |                       
+      51  | 2 | Apply JLC rules (`.kicad_pro` minimums + `sniffi_main.kic
+          ad_dru`) | Claude | done |
+      52  | 3 | Strip only bad copper (vias in/near SMD pads, close via p
+          airs, stubs left behind) | Claude | done |
+      53  | 4 | Routing step 1: power + plane dog-bones (VBAT, +5V, +6V,
+          VBUS, GND islands, heater/charger) | You | **needs-user** |
+     ...
+      137  - 2026-12-06 (board saved 22:06, user widened VBUS/VBAT): DRC
+           `progress/drc_check4.rpt` 0 errors, 0 unconnected, 0 parity,
+      138    0 via-in-pad; only F1/U5 lib-mismatch warnings. VBUS now >=
+           0.5 mm except pad necks (longest 1.0 mm into U1.23). VBAT unde
+           r-class 0.5 mm total.
+      139    Routing considered done; next: Phase 1 (LCSC fields) + Phase
+            8 (stackup, gerbers, BOM/CPL).
+      140 +                                                              
+      141 +## Phase 1 LCSC result (2026-12-06)                           
+      142 +- Backups: `sniffi_main_p1_before_lcsc.kicad_sch.bak`, `board_
+          +p1_before_lcsc.kicad_pcb`. LCSC numbers looked up on lcsc.com 
+          +/ jlcpcb.com (web search).                                    
+      143 +- Hidden `LCSC` field added to all 159 parts (schematic + boar
+          +d footprints, so parity stays 0). 137 filled, 50 distinct code
+          +s. BOM: `progress/bom_lcsc.csv`.                              
+      144 +- DRC `progress/drc_p1.rpt`: 0 errors, 0 unconnected, 0 parity
+          +. ERC: 7 (6 lib_symbol_mismatch, 1 pin_to_pin), not caused by 
+          +this change.                                                  
+      145 +- Substitutions made by Claude (check): SS34 -> MDD SS34 C8678
+          + (onsemi SS34 is SMC, footprint is SMA); 1N4148WS onsemi C1188
+          +73;                                                           
+      146 +  100n MPN CL10B104KB8NNNC = C1591; passives without MPN -> UN
+          +I-ROYAL 0603WAF (300R C23025, 4R7 C23164), YAGEO 383R C245961,
+      147 +  30.1k C137745, 13.7k C482771, RALEC 158k C103320.           
+      148 +- Stock warnings at lookup time: WS2812B-2020 C965555 out of s
+          +tock (WS2812B-2020-V6 C52917434 in stock, 3.3 V capable);     
+      149 +  AP63200WU-7 C2071868 out of stock.                          
+      150 +- **Left blank, user decision:** L2/L3 XGL4020-472MEC (not on 
+          +LCSC; nearest XFL4020-472MEC C5156236, Isat 2.7 A);           
+      151 +  RS2 WSK2512R0200FEA 4-terminal (not on LCSC; WSL2512R0200FEA
+          + C553969 is 2-terminal, footprint is Kelvin);                 
+      152 +  R10 5.23k, R46 63.4k, R49 24.3k (no 1 % 0603 found). DNP par
+          +ts (J3, J7, J12, U10) and H/TP have no LCSC (not assembled).  
+
+● I added an LCSC field to all 159 parts. 137 parts now have an LCSC number; 6
+  BOM lines still need your decision, and two parts were out of stock when I
+  looked. DRC is still clean: 0 errors, 0 unconnected, 0 schematic mismatches.
+
+  The field is hidden. I also copied it onto the board footprints so the
+  schematic and board still match; nothing else on the board changed.
+
+  Need your choice (left blank)
+
+  ┌─────────────────────┬───────────┬───────────────────────────────────────┐
+  │        Part         │  Problem  │            Nearest option             │
+  ├─────────────────────┼───────────┼───────────────────────────────────────┤
+  │ L2, L3 4.7 µH       │ Not sold  │ XFL4020-472MEC C5156236: same 4×4 mm  │
+  │ XGL4020-472MEC      │ on LCSC   │ size, but it only handles 2.7 A peak, │
+  │                     │           │  tight for a 2 A buck                 │
+  ├─────────────────────┼───────────┼───────────────────────────────────────┤
+  │                     │           │ WSL2512R0200FEA C553969 has only 2    │
+  │ RS2 20 mΩ           │ Not sold  │ pads, but the footprint has 4         │
+  │ WSK2512R0200FEA     │ on LCSC   │ (separate sense pads), so it doesn't  │
+  │                     │           │ fit                                   │
+  ├─────────────────────┼───────────┼───────────────────────────────────────┤
+  │ R10 5.23k, R46      │ No 1%     │ Pick another value, or have JLC buy   │
+  │ 63.4k, R49 24.3k    │ 0603      │ them for you (their global sourcing)  │
+  │                     │ found     │                                       │
+  └─────────────────────┴───────────┴───────────────────────────────────────┘
+
+  Out of stock when I looked
+  - LED1, WS2812B-2020 (C965555): the newer WS2812B-2020-V6 (C52917434) is in
+    stock and runs from 3.3 V.
+  - U8, AP63200WU-7 (C2071868): I found no substitute yet.
+
+  Substitutions I made (please check)
+  - D1, SS34: onsemi's SS34 is the larger SMC package, but your footprint is
+    SMA, so I used MDD SS34 (C8678).
+  - Resistors with no part number in the schematic: UNI-ROYAL 1% parts, plus 383
+    Ω C245961, 30.1k C137745, 13.7k C482771 and 158k C103320.
+
+  Everything else matches the part number already in the schematic, for example
+  BQ25887 C2761614, ESP32-S3-MINI-1-N8 C2913206 and DMP3013SFV-7 C264098. The
+  full list is in progress/bom_lcsc.csv.
+
+  Parts marked "do not place" (J3, J7, J12, U10) and the mounting holes and test
+  points have no LCSC number, since JLC won't fit them.
+
+  The schematic check reports 7 issues: 6 symbols differ from their library
+  copies, plus 1 pin-to-pin warning. Adding the hidden field doesn't change any
+  connections.
+
+  Backups are sniffi_main_p1_before_lcsc.kicad_sch.bak and
+  board_p1_before_lcsc.kicad_pcb. PLAN.md is updated, and you can reopen both
+  files in KiCad.
+
+  Tell me your choice for L2/L3, RS2 and the three resistors, and I'll fill them
+  in and move on to Phase 8.
+
+  Sources: lcsc.com and jlcpcb.com/parts product pages linked above, plus
+  C2071056, C125972, C49851, C37593, C269272, C5357696, C206916, C2760668,
+  C160404, C160403, C3659325, C21353, C37704, C47546, C493579, C65189, C118873,
+  C51118, C7519, C20917, C77091, C84416, C5673, C1705, C1591, C1622, C14858,
+  C25804, C23162, C22935, C22775, C23025, C23164, C17901, C22961.
+
+✻ Worked for 5m 25s · done 10:13 PM
+
+※ recap: We're getting the Sniffi board ready to order from JLC, and LCSC part numbers are now filled in for 137 of 159 parts. Next, you choose replacements for L2/L3, RS2 and resistors R10, R46 and R49.
+
+❯ can you also add DIGIKEY and MPN field for all components and try to add them 
+  ?                                                                             
+
+● I'll fill MPN wherever it's empty, using the manufacturer part number of the
+  LCSC part already chosen, so MPN and LCSC point to the same part. Then I'll
+  look up a Digi-Key number for each MPN. First, checking whether Digi-Key
+  search works:
+
+● Web Search("BQ25887RGER digikey")
+  ⎿  Did 1 search in 5s
+
+● Web Search("INA226AIDGSR ADS1115IDGSR digikey part number")
+  ⎿  Did 1 search in 6s
+
+● Digi-Key search works. I'll use their cut-tape part numbers (the ones ending
+  in "-1-ND" or "CT-ND"), which suit small quantities, and look up the rest in
+  batches.
+
+● Web Search("BQ25887RGER digikey "296-" CT-ND part number")
+  ⎿  Did 1 search in 4s
+
+● Web Search("USBLC6-2SC6 digikey part number 497-")
+  ⎿  Did 1 search in 5s
+
+● Web Search("AP63205WU-7 AP63200WU-7 digikey part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("AP2112K-3.3TRG1 digikey part number")
+  ⎿  Did 1 search in 4s
+
+● Web Search("ESP32-S3-MINI-1-N8 digikey part number 1965-")
+  ⎿  Did 1 search in 5s
+
+● Web Search("BME680 Bosch digikey part number 828-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("SGP41-D-R4 digikey part number 1649-")
+  ⎿  Did 1 search in 4s
+
+● Web Search("DMP3013SFV-7 digikey part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("KMR221NGLFS digikey part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("WSK2512R0200FEA digikey part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("XGL4020-102MEC XGL4020-472MEC digikey part number")
+  ⎿  Did 1 search in 6s
+
+● Web Search("Littelfuse 0154005.DR digikey part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("SM04B-SRSS-TB(LF)(SN) SM03B-SRSS-TB(LF)(SN) digikey 455-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("S2B-PH-SM4-TB(LF)(SN) digikey part number")
+  ⎿  Did 1 search in 6s
+
+● Web Search("BAT54C,215 BAT54S,215 Nexperia digikey 1727-")  ⎿  Did 1 search in 6s
+
+● Web Search("2N7002,215 BSS84,215 Nexperia digikey part number")
+  ⎿  Did 1 search in 6s
+
+● Web Search("MBR0540T1G onsemi digikey part number")
+  ⎿  Did 1 search in 5s
+
+● Web Search("AO3400A Alpha Omega digikey part number 785-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("1N4148WS onsemi SOD-323 digikey part number")
+  ⎿  Did 1 search in 6s
+
+● Web Search("SS34 Schottky 40V 3A DO-214AC SMA digikey onsemi SS34 package")
+  ⎿  Did 1 search in 6s
+
+● Web Search("WS2812B-2020 Worldsemi digikey")
+  ⎿  Did 1 search in 6s
+
+● Web Search("DEGSON DG350-3.5-02P-14-00A(H) digikey")
+  ⎿  Did 1 search in 4s
+
+● Web Search("Figaro TGS2620-C00 digikey part number")
+  ⎿  Did 1 search in 3s
+
+● Web Search("GRM31CR61E226KE15L GRM21BR61E106KA73L digikey part number 490-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("GRM31CR61E226KE15L Murata digikey 490-")
+  ⎿  Did 1 search in 4s
+
+● Web Search("CL10B104KB8NNNC digikey 1276-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("CL10A105KA8NNNC digikey 1276-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("CL10B473KB8NNNC digikey 1276-")
+  ⎿  Did 1 search in 7s
+
+● Web Search("CL10A475KP8NNNC digikey 1276-")
+  ⎿  Did 1 search in 6s
+
+● Web Search("CL10C101JB8NNNC digikey 1276-")
+  ⎿  Did 1 search in 7s
+
+● Web Search("YAGEO RC0603FR-07383RL digikey 311-")
+  ⎿  Did 1 search in 5s
+
+● Web Search("YAGEO RC0603FR-0730K1L digikey 311-")
+  ⎿  Did 1 search in 5s
+
+● Web Search("YAGEO RC0603FR-0713K7L digikey 311-")
+  ⎿  Did 1 search in 6s
+
+● I have Digi-Key numbers for 39 of the 45 distinct parts. Next I'll write MPN,
+  Manufacturer and DIGIKEY into the schematic and copy them onto the board so
+  DRC stays clean.
+
+● Bash(ls -a | grep -i lck; cp sniffi_main.kicad_sch
+      sniffi_main_p1_before_digikey.kicad_sch.bak; cp sniffi_main.kicad_pcb
+      board_p1_before_digikey.kicad_pcb
+      S="C:/User…)
+  ⎿  ~sniffi_main.kicad_pcb.lck
+     ~sniffi_main.kicad_pro.lck
+     ~sniffi_main.kicad_sch.lck
+     … +6 lines (ctrl+o to expand)
+  ⎿  3 files changed (binary, mode only or too large to show)
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\board_p1_before_digikey.kicad_pcb
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main.kicad_sch
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\sniffi_main_p1_before_digikey.kicad_sch.bak
+● KiCad has the project locked, and I'd already edited the schematic, so I'm
+  leaving the board alone and running a read-only check that the schematic still
+  loads. · summary
+
+● Bash("/c/Program Files/KiCad/10.0/bin/kicad-cli.exe" sch export bom --fields
+      'Reference,Value,Manufacturer,MPN,LCSC,DIGIKEY,${DNP}' --group-by
+      'Value,MPN,LCSC,DIGIKE…)
+  ⎿  Wrote bill of materials to 'progress/bom_lcsc_digikey.csv'.
+     66
+     159
+     … +3 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\1_Ki
+     Cad_project_jlc\progress\bom_lcsc_digikey.csv +66
+       1 +"Reference","Value","Manufacturer","MPN","LCSC","DIGIKEY","DNP"
+       2 +"C1,C2,C5,C6,C9,C10,C11,C15,C16,C35,C36","22u","Murata","GRM31C
+         +R61E226KE15L","C77091","490-5527-1-ND",""                      
+       3 +"C3,C14,C20,C23,C24,C26,C27,C28,C29,C30,C31,C32,C34,C40,C41,C42
+         +,C43,C44","100n","Samsung Electro-Mechanics","CL10B104KB8NNNC",
+         +"C1591","1276-1000-1-ND",""                                    
+       4 +"C4,C17,C21,C25,C38,C39,C45,C46","1u","Samsung Electro-Mechanic
+         +s","CL10A105KA8NNNC","C5673","1276-1102-1-ND",""               
+       5 +"C7","47n","Samsung Electro-Mechanics","CL10B473KB8NNNC","C1622
+         +","1276-1063-1-ND",""                                          
+       6 +"C8","4.7u","Samsung Electro-Mechanics","CL10A475KP8NNNC","C170
+         +5","1276-1044-1-ND",""                                         
+       7 +"C12,C13,C18,C19,C33","10u","Murata","GRM21BR61E106KA73L","C844
+         +16","490-5523-1-ND",""                                         
+       8 +"C37","100p","Samsung Electro-Mechanics","CL10C101JB8NNNC","C14
+         +858","1276-1008-1-ND",""                                       
+       9 +"D1","SS34","onsemi","SS34","C8678","",""                      
+      10 +"D2,D3","BAT54C","Nexperia","BAT54C","C37704","1727-2902-1-ND",
+         +""                                                             
+      11 +"D5,D6,D7,D8","MBR0540","onsemi","MBR0540T1G","C21353","MBR0540
+         +T1GOSCT-ND","DNP"                                              
+      12 +"D9","1N4148WS","onsemi","1N4148WS","C118873","1N4148WSFSCT-ND"
+         +,""                                                            
+      13 +"D10","BAT54S","Nexperia","BAT54S","C47546","1727-2904-1-ND",""
+      14 +"F1","5A","Littelfuse","0154005.DR","C206916","F1228CT-ND",""  
+      15 +"J1","BATTERY","DEGSON","DG350-3.5-02P-14-00A(H)","C2760668",""
+         +,""                                                            
+      16 +"J2","CELL MID","DEGSON","DG350-3.5-02P-14-00A(H)","C2760668","
+         +",""                                                           
+      17 +"J3","USB lead pads","","","","","DNP"                         
+      18 +"J5","COL coil","DEGSON","DG350-3.5-02P-14-00A(H)","C2760668","
+         +",""                                                           
+      19 +"J6","pump","DEGSON","DG350-3.5-02P-14-00A(H)","C2760668","",""
+      20 +"J7","valve","JST","S2B-PH-SM4-TB","","455-1749-1-ND","DNP"    
+      21 +"J9","QWIIC","JST","SM04B-SRSS-TB","C160404","455-1804-1-ND",""
+      22 +"J10","WAND HALL","JST","SM03B-SRSS-TB","C160403","455-1803-1-N
+         +D",""                                                          
+      23 +"J11","fan 5V","DEGSON","DG350-3.5-02P-14-00A(H)","C2760668",""
+         +,""                                                            
+      24 +"J12","PROG","","","","","DNP"                                 
+      25 +"L1","1uH","Coilcraft","XGL4020-102MEC","C5357696","2457-XGL402
+         +0-102MEC-ND",""                                                
+      26 +"L2,L3","4.7uH","Coilcraft","XGL4020-472MEC","","2457-XGL4020-4
+         +72MEC-ND",""                                                   
+      27 +"LED1","WS2812B-2020","Worldsemi","WS2812B-2020","C965555","","
+         +"                                                              
+      28 +"Q2","DMP3013SFV","Diodes Inc","DMP3013SFV-7","C264098","DMP301
+         +3SFV-7DICT-ND",""                                              
+      29 +"Q4,Q8","2N7002","Nexperia","2N7002","C65189","1727-2764-1-ND",
+         +""                                                             
+      30 +"Q5,Q6,Q7,Q10","AO3400A","Alpha & Omega","AO3400A","C20917","78
+         +5-1000-1-ND","DNP"                                             
+      31 +"Q9","BSS84","Nexperia","BSS84","C493579","1727-2931-1-ND",""  
+      32 +"R1,R22","220k","UNI-ROYAL(Uniroyal Elec)","0603WAF2203T5E","C2
+         +2961","",""                                                    
+      33 +"R2,R5,R6,R7,R8,R16,R17,R23","100k","UNI-ROYAL(Uniroyal Elec)",
+         +"0603WAF1003T5E","C25803","",""                                
+      34 +"R3,R4","5.1k","UNI-ROYAL(Uniroyal Elec)","0603WAF5101T5E","C23
+         +186","",""                                                     
+      35 +"R9","383","YAGEO","RC0603FR-07383RL","C245961","311-383HRCT-ND
+         +",""                                                           
+      36 +"R10","5.23k","","","","",""                                   
+      37 +"R11","30.1k","YAGEO","RC0603FR-0730K1L","C137745","311-30.1KHR
+         +CT-ND",""                                                      
+      38 +"R12,R18,R19,R24,R29,R34,R36,R39,R41,R43,R52,R55,R56","10k","UN
+         +I-ROYAL(Uniroyal Elec)","0603WAF1002T5E","C25804","","DNP"     
+      39 +"R13","300","UNI-ROYAL(Uniroyal Elec)","0603WAF3000T5E","C23025
+         +","",""                                                        
+      40 +"R14,R15","100","UNI-ROYAL(Uniroyal Elec)","1206W4F1000T5E","C1
+         +7901","",""                                                    
+     … +26 lines (ctrl+o to expand)
+
+● I filled the MPN and DIGIKEY fields in the schematic. But KiCad already had
+  the schematic and board open when I wrote the file, so your open session
+  doesn't have these changes, and the board hasn't been updated yet.
+
+  Before you save anything in KiCad: your schematic window still has the old
+  version. If you save from it, the new fields are lost. Pick one:
+  - Keep my changes (recommended): close the schematic editor without saving,
+    then reopen it. KiCad may also offer to reload the changed file; accept
+    that. Then close the board editor and tell me, and I'll copy the fields onto
+    the board footprints. Until I do, DRC will report the schematic and board
+    as not matching.
+  - Undo my changes: say so and I'll restore
+    sniffi_main_p1_before_digikey.kicad_sch.bak.
+
+  What's in the schematic file now (it loads fine):
+  - MPN filled for 52 parts that had none, using the part number of the LCSC
+    part chosen earlier: UNI-ROYAL resistors, plus YAGEO for 383 Ω, 30.1k and
+    13.7k and RALEC for 158k. I also filled 45 empty Manufacturer fields on
+    capacitors.
+  - DIGIKEY field added to all 159 parts, as hidden fields. 85 parts got a
+    Digi-Key number; I used the cut-tape numbers, for example BQ25887
+    296-53517-1-ND and ESP32-S3-MINI-1-N8 5407-ESP32-S3-MINI-1-N8CT-ND.
+  - Good news for the 6 open lines: Digi-Key stocks the two parts LCSC doesn't
+    sell: L2/L3 XGL4020-472MEC 2457-XGL4020-472MEC-ND and RS2 WSK2512R0200FEA
+    541-WSK2512R0200FEACT-ND. So you could send those to JLC yourself instead of
+    substituting.
+
+  No Digi-Key number (left blank)
+  - UNI-ROYAL and RALEC resistors: Digi-Key doesn't sell these brands. I can add
+    YAGEO equivalents if you want Digi-Key numbers for them.
+  - SS34: the schematic says onsemi SS34, but onsemi only makes it in the larger
+    SMC package, and the footprint is SMA.
+  - DEGSON DG350 terminals, WS2812B-2020 LED and TGS2620 sensor: not found at
+    Digi-Key. TGS2620 isn't fitted anyway.
+
+  Digi-Key status warnings when I looked
+  - C1 and 10 other 22 µF caps (GRM31CR61E226KE15L): Digi-Key lists this part as
+    obsolete. LCSC still had stock.
+  - U11 (BME680): marked "not for new designs" and out of stock.
+  - Out of stock or on backorder: BAT54C, BAT54S, BSS84 and DMP3013SFV-7.
+
+  The BOM with all four fields is progress/bom_lcsc_digikey.csv.
+
+✻ Sautéed for 2m 42s · done 10:31 PM
+
+※ recap: I'm preparing the Sniffi board for JLC and just added MPN and Digi-Key fields to the schematic while KiCad had it open. Next, close the schematic editor without saving and reopen it, close the board editor, then tell me so I can update the board.
+
+❯ I renamed the working folder to 1_KiCad_project while deleted previous        
+  1_KiCad_project folder. Now add MPN, LCSC and DIGIKEY fileds for all          
+  components in 4_tail_USB_board\KiCad_project\sniffi_tail_usb.kicad_pcb and    
+  try to fill them                                                              
+
+  Listed 1 directory, ran 1 shell command · 1 failed (ctrl+o to expand)
+
+● No lock files, so nothing is open in KiCad. Checking that the main board's
+  schematic still has the fields, then looking at the tail board:
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● The tail board has 5 parts. C1 and U1 reuse parts from the main board, H1 is a
+  mounting hole and J2 is not fitted. Only J1, the USB-C connector, needs a
+  lookup:
+
+● Web Search("GCT USB4105-GF-A LCSC part number")
+  ⎿  Did 1 search in 4s
+
+● Web Search("GCT USB4105-GF-A digikey part number 2073-")
+  ⎿  Did 1 search in 6s
+
+● Bash(cp sniffi_tail_usb.kicad_sch sniffi_tail_usb_before_fields.kicad_sch.bak;
+      cp sniffi_tail_usb.kicad_pcb sniffi_tail_usb_before_fields.kicad_pcb
+      S="C:/Users/user/…)
+  ⎿  sch symbols: ['J1', 'U1', 'C1', 'J2', 'H1']
+     board: {'J1': {'Manufacturer': 'GCT', 'MPN': 'USB4105-GF-A', 'LCSC': '
+     C3020560', 'DIGIKEY': '2073-USB4105-GF-ACT-ND'}, 'U1': {'Manufacturer'
+     … +5 lines (ctrl+o to expand)
+  ⎿  Updated ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\sniffi_tail_usb.kicad_pcb +121 -11
+      151                  )
+      152                  (property "MPN" ""
+      153                          (at 0 0 0)
+      154 -                        (layer "F.SilkS")                     
+      154 +                        (layer "F.Fab")                       
+      155                          (hide yes)
+      156                          (uuid "5bb7bc05-27e8-4af6-b6dc-a80e62c
+           9ea65")
+      157                          (effects
+     ...
+      163                  )
+      164                  (property "Manufacturer" ""
+      165                          (at 0 0 0)
+      166 -                        (layer "F.SilkS")                     
+      166 +                        (layer "F.Fab")                       
+      167                          (hide yes)
+      168                          (uuid "573b95ad-17b4-4097-8ecd-3a401b5
+           710b8")
+      169                          (effects
+     ...
+      173                                  )
+      174                          )
+      175                  )
+      176 +                (property "LCSC" ""                           
+      177 +                        (at 0 0 0)                            
+      178 +                        (layer "F.Fab")                       
+      179 +                        (hide yes)                            
+      180 +                        (uuid "c346b60b-343c-4bc6-ad53-af1ccc4
+          +82c8b")                                                       
+      181 +                        (effects                              
+      182 +                                (font                         
+      183 +                                        (size 1.27 1.27)      
+      184 +                                )                             
+      185 +                        )                                     
+      186 +                )                                             
+      187 +                (property "DIGIKEY" ""                        
+      188 +                        (at 0 0 0)                            
+      189 +                        (layer "F.Fab")                       
+      190 +                        (hide yes)                            
+      191 +                        (uuid "20b9c78c-9f16-4dd8-90a1-7503873
+          +b9b4a")                                                       
+      192 +                        (effects                              
+      193 +                                (font                         
+      194 +                                        (size 1.27 1.27)      
+      195 +                                )                             
+      196 +                        )                                     
+     … +183 lines (ctrl+o to expand)
+  ⎿  … +3 files changed
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\sniffi_tail_usb.kicad_sch
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\sniffi_tail_usb_before_fields.kicad_pcb
+     ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\sniffi_tail_usb_before_fields.kicad_sch.bak
+
+● Bash(K="/c/Program Files/KiCad/10.0/bin/kicad-cli.exe"; "$K" sch export bom
+      --fields 'Reference,Value,Manufacturer,MPN,LCSC,DIGIKEY,${DNP}' --group-by
+      '' -o bom_tail…)
+  ⎿  "Reference","Value","Manufacturer","MPN","LCSC","DIGIKEY","DNP"
+     "C1","1u","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","1276-
+     1102-1-ND",""
+     … +14 lines (ctrl+o to expand)
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\bom_tail_fields.csv +5
+      1 +"Reference","Value","Manufacturer","MPN","LCSC","DIGIKEY","DNP" 
+      2 +"C1","1u","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673",
+        +"1276-1102-1-ND",""                                             
+      3 +"J1","USB-C","GCT","USB4105-GF-A","C3020560","2073-USB4105-GF-AC
+        +T-ND",""                                                        
+      4 +"J2","USB lead pads","","","","","DNP"                          
+      5 +"U1","USBLC6-2SC6","STMicroelectronics","USBLC6-2SC6","C7519","4
+        +97-5235-1-ND",""                                                
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\drc_tail_fields.rpt +18
+       1 +** Drc report for sniffi_tail_usb.kicad_pcb **                 
+       2 +** Created on 2026-12-06T22:42:26 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 0 DRC violations **                                   
+       6 +                                                               
+       7 +** Found 0 unconnected pads **                                 
+       8 +                                                               
+       9 +** Found 0 Footprint errors **                                 
+      10 +                                                               
+      11 +** Ignored checks **                                           
+      12 +    - Footprint has no courtyard defined                       
+      13 +    - Track endpoint not centered on via                       
+      14 +    - Tuning profile track geometries                          
+      15 +    - Footprint doesn't match symbol's footprint filters       
+      16 +    - Footprint component type doesn't match footprint pads    
+      17 +                                                               
+      18 +** End of Report **                                            
+  ⎿  Created ~\Documents\documentsA\uprojects\John Ottolenghi\1. 
+     December\Sniffi_main_board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\4_ta
+     il_USB_board\KiCad_project\sniffi_tail_usb_before_fields.kicad_prl
+     +105
+        1 +{                                                             
+        2 +  "board": {                                                  
+        3 +    "active_layer": 0,                                        
+        4 +    "active_layer_preset": "",                                
+        5 +    "auto_track_width": true,                                 
+        6 +    "hidden_netclasses": [],                                  
+        7 +    "hidden_nets": [],                                        
+        8 +    "high_contrast_mode": 0,                                  
+        9 +    "net_color_mode": 1,                                      
+       10 +    "opacity": {                                              
+       11 +      "images": 0.6,                                          
+       12 +      "pads": 1.0,                                            
+       13 +      "shapes": 1.0,                                          
+       14 +      "tracks": 1.0,                                          
+       15 +      "vias": 1.0,                                            
+       16 +      "zones": 0.6                                            
+       17 +    },                                                        
+       18 +    "prototype_zone_fills": false,                            
+       19 +    "selection_filter": {                                     
+       20 +      "dimensions": true,                                     
+       21 +      "footprints": true,                                     
+       22 +      "graphics": true,                                       
+       23 +      "keepouts": true,                                       
+       24 +      "lockedItems": false,                                   
+       25 +      "otherItems": true,                                     
+       26 +      "pads": true,                                           
+       27 +      "text": true,                                           
+       28 +      "tracks": true,                                         
+       29 +      "vias": true,                                           
+       30 +      "zones": true                                           
+       31 +    },                                                        
+       32 +    "visible_items": [                                        
+       33 +      "vias",                                                 
+       34 +      "footprint_text",                                       
+       35 +      "footprint_anchors",                                    
+       36 +      "ratsnest",                                             
+       37 +      "grid",                                                 
+       38 +      "footprints_front",                                     
+       39 +      "footprints_back",                                      
+       40 +      "footprint_values",                                     
+     … +65 lines (ctrl+o to expand)
+  ⎿  (timeout 5m)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● I added Manufacturer, MPN, LCSC and DIGIKEY fields to every part on the tail
+  USB board, in both the schematic and the board file. DRC on the tail board is
+  clean: 0 violations, 0 unconnected, 0 schematic mismatches.
+
+  ┌─────┬─────────────┬─────────────────┬──────────┬────────────────────────┐
+  │ Ref │    Part     │       MPN       │   LCSC   │        Digi-Key        │
+  ├─────┼─────────────┼─────────────────┼──────────┼────────────────────────┤
+  │ C1  │ 1 µF 0603   │ CL10A105KA8NNNC │ C5673    │ 1276-1102-1-ND         │
+  │     │             │  (Samsung)      │          │                        │
+  ├─────┼─────────────┼─────────────────┼──────────┼────────────────────────┤
+  │ U1  │ USB ESD     │ USBLC6-2SC6     │ C7519    │ 497-5235-1-ND          │
+  │     │ protection  │ (ST)            │          │                        │
+  ├─────┼─────────────┼─────────────────┼──────────┼────────────────────────┤
+  │ J1  │ USB-C       │ USB4105-GF-A    │ C3020560 │ 2073-USB4105-GF-ACT-ND │
+  │     │ socket      │ (GCT)           │          │                        │
+  ├─────┼─────────────┼─────────────────┼──────────┼────────────────────────┤
+  │     │ USB lead    │                 │          │                        │
+  │ J2  │ pads (not   │ —               │ —        │ —                      │
+  │     │ fitted)     │                 │          │                        │
+  ├─────┼─────────────┼─────────────────┼──────────┼────────────────────────┤
+  │ H1  │ M3 mounting │ —               │ —        │ —                      │
+  │     │  hole       │                 │          │                        │
+  └─────┴─────────────┴─────────────────┴──────────┴────────────────────────┘
+
+  C1 and U1 are the same parts as on the main board. J2 is just pads on the
+  board and H1 is a hole, so their fields are empty. One LCSC snapshot showed J1
+  out of stock and another showed it in stock, so check before ordering.
+
+  The backups are sniffi_tail_usb_before_fields.kicad_sch.bak and
+  sniffi_tail_usb_before_fields.kicad_pcb, and the parts list with all fields is
+  bom_tail_fields.csv, all in 4_tail_USB_board/KiCad_project/.
+
+  The main board's schematic still has its DIGIKEY fields after your folder
+  rename. Its board file doesn't have them yet, because KiCad was open when I
+  added them. I can add them now that KiCad is closed, or you can run Update PCB
+  from Schematic in KiCad. Until then DRC there reports the schematic and board
+  as not matching.
+
+  CLAUDE.md and PLAN.md still say 1_KiCad_project_jlc and describe
+  1_KiCad_project as the untouched original. Want me to update them for the new
+  folder layout?
+
+✻ Sautéed for 1m 10s · done 10:42 PM
+
+❯ yes, sync the main board fields and update CLAUDE.md                          
+
+● Bash(cd ../../1_KiCad_project && ls -a | grep -i lck; cp sniffi_main.kicad_pcb
+      board_p1_before_dk_sync.kicad_pcb; K="/c/Program
+      Files/KiCad/10.0/bin/kicad-cli.exe";…)
+  ⎿  synced 159 missing []
+     Found 0 unconnected items
+     Found 0 schematic parity issues
+     … +3 lines (ctrl+o to expand)
+  ⎿  Created progress\bom_flat_fields.csv +148
+        1 +"Reference","Manufacturer","MPN","LCSC","DIGIKEY"             
+        2 +"C1","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"   
+        3 +"C2","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"   
+        4 +"C3","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","12
+          +76-1000-1-ND"                                                 
+        5 +"C4","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","12
+          +76-1102-1-ND"                                                 
+        6 +"C5","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"   
+        7 +"C6","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"   
+        8 +"C7","Samsung Electro-Mechanics","CL10B473KB8NNNC","C1622","12
+          +76-1063-1-ND"                                                 
+        9 +"C8","Samsung Electro-Mechanics","CL10A475KP8NNNC","C1705","12
+          +76-1044-1-ND"                                                 
+       10 +"C9","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"   
+       11 +"C10","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"  
+       12 +"C11","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"  
+       13 +"C12","Murata","GRM21BR61E106KA73L","C84416","490-5523-1-ND"  
+       14 +"C13","Murata","GRM21BR61E106KA73L","C84416","490-5523-1-ND"  
+       15 +"C14","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       16 +"C15","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"  
+       17 +"C16","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"  
+       18 +"C17","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","1
+          +276-1102-1-ND"                                                
+       19 +"C18","Murata","GRM21BR61E106KA73L","C84416","490-5523-1-ND"  
+       20 +"C19","Murata","GRM21BR61E106KA73L","C84416","490-5523-1-ND"  
+       21 +"C20","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       22 +"C21","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","1
+          +276-1102-1-ND"                                                
+       23 +"C23","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       24 +"C24","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       25 +"C25","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","1
+          +276-1102-1-ND"                                                
+       26 +"C26","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       27 +"C27","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       28 +"C28","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       29 +"C29","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       30 +"C30","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       31 +"C31","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       32 +"C32","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       33 +"C33","Murata","GRM21BR61E106KA73L","C84416","490-5523-1-ND"  
+       34 +"C34","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+       35 +"C35","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"  
+       36 +"C36","Murata","GRM31CR61E226KE15L","C77091","490-5527-1-ND"  
+       37 +"C37","Samsung Electro-Mechanics","CL10C101JB8NNNC","C14858","
+          +1276-1008-1-ND"                                               
+       38 +"C38","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","1
+          +276-1102-1-ND"                                                
+       39 +"C39","Samsung Electro-Mechanics","CL10A105KA8NNNC","C5673","1
+          +276-1102-1-ND"                                                
+       40 +"C40","Samsung Electro-Mechanics","CL10B104KB8NNNC","C1591","1
+          +276-1000-1-ND"                                                
+     … +108 lines (ctrl+o to expand)
+  ⎿  Created progress\drc_p1_fields.rpt +24
+       1 +** Drc report for sniffi_main.kicad_pcb **                     
+       2 +** Created on 2026-12-06T22:51:43 **                           
+       3 +** Report includes: Errors, Warnings, Exclusions **            
+       4 +                                                               
+       5 +** Found 2 DRC violations **                                   
+       6 +[lib_footprint_mismatch]: Footprint 'Fuseholder_Littelfuse_Nano
+         +2_154x' does not match copy in library 'Fuse'                  
+       7 +    Local override; warning                                    
+       8 +    @(17.1200 mm, 37.5500 mm): Footprint F1                    
+       9 +[lib_footprint_mismatch]: Footprint 'ESP32-S3-MINI-1_EdgeAntenn
+         +a_Keepout17' does not match copy in library 'sniffi'           
+      10 +    Local override; warning                                    
+      11 +    @(70.5000 mm, 9.7500 mm): Footprint U5                     
+      12 +                                                               
+      13 +** Found 0 unconnected pads **                                 
+      14 +                                                               
+      15 +** Found 0 Footprint errors **                                 
+      16 +                                                               
+      17 +** Ignored checks **                                           
+      18 +    - Footprint has no courtyard defined                       
+      19 +    - Track endpoint not centered on via                       
+      20 +    - Tuning profile track geometries                          
+      21 +    - Footprint doesn't match symbol's footprint filters       
+      22 +    - Footprint component type doesn't match footprint pads    
+      23 +                                                               
+      24 +** End of Report **                                            
+  ⎿  … +2 files changed
+     board_p1_before_dk_sync.kicad_pcb
+     sniffi_main.kicad_pcb
+  ⎿  (timeout 5m)
+
+● Board synced and DRC is clean. Now CLAUDE.md and PLAN.md:
+
+  Read 1 file (ctrl+o to expand)
+
+● Write(~\Documents\documentsA\uprojects\John Ottolenghi\1. December\Sniffi_main
+       _board_MMA_r3_REVIEW\Sniffi_main_board_MMA_r3\CLAUDE.md)
+  ⎿  Added 21 lines, removed 10 lines
+       1  # Sniffi main board r3: JLCPCB rework (session tracking)
+       2 
+       3  ## Read first, every session
+       4 -1. `1_KiCad_project_jlc/PLAN.md`: phases, status, decisions, cu
+         -rrent routing step. Update it after every step.                
+       4 +1. `1_KiCad_project/PLAN.md`: phases, status, decisions. Update
+         + it after every step.                                          
+       5  2. `00_READ_ME_FIRST_reviewer.md`: what the board is (written b
+          y an earlier AI session for a PCBWay review).
+       6 
+       7 +## Folder layout (changed 2026-12-06)                          
+       8 +- `1_KiCad_project/`: **the JLC working copy** (was `1_KiCad_pr
+         +oject_jlc/`; the user renamed it and deleted the               
+       9 +  original r3 folder). No untouched original remains, except th
+         +e `board_p*.kicad_pcb` backups inside it.                      
+      10 +- `4_tail_USB_board/KiCad_project/`: tail USB board (`sniffi_ta
+         +il_usb.*`). Fields MPN/LCSC/DIGIKEY filled 2026-12-06.         
+      11 +- `2_fab_package/`: old PCBWay fab output (to be regenerated fo
+         +r JLC in Phase 8).                                             
+      12 +                                                               
+      13  ## Ground rules
+       8 -- Work only in `1_KiCad_project_jlc/`. Never edit `1_KiCad_proj
+         -ect/` (original r3, kept as reference).                        
+       9 -- Split of work: Claude applies rules, runs DRC, removes bad co
+         -pper, writes the routing worklist.                             
+      14 +- Split of work: Claude applies rules, runs DRC, removes bad co
+         +pper, writes worklists.                                        
+      15    **The user routes by hand.** Claude does not autoroute or add
+           tracks unless asked.
+      16  - Never move footprints unless asked. Bottom-side parts stay on
+           the bottom (JLC two-sided PCBA).
+      12 -- Board must be closed in KiCad (or reloaded afterwards) before
+         - Claude edits `sniffi_main.kicad_pcb` by script.               
+      13 -- Back up before each scripted change: `board_pN_<what>.kicad_p
+         -cb` in the project folder.                                     
+      17 +- KiCad must be closed (no `~*.lck` files in the project folder
+         +) before Claude edits `.kicad_pcb` or `.kicad_sch`             
+      18 +  by script. Check for lock files first, every time.           
+      19 +- Back up before each scripted change: `board_pN_<what>.kicad_p
+         +cb` / `*_before_<what>.kicad_sch.bak` in the project folder.   
+      20 +- Schematic field edits must be copied to the board footprints 
+         +too (else DRC parity fails), or the user runs                  
+      21 +  "Update PCB from Schematic".                                 
+      22  - Never claim DRC-clean without running it after the last chang
+          e.
+      23 
+      24  ## Tools
+      25  - KiCad 10: `"/c/Program Files/KiCad/10.0/bin/kicad-cli.exe"` a
+          nd `"/c/Program Files/KiCad/10.0/bin/python.exe"` (has `pcbnew`
+          ).
+      26  - DRC: `kicad-cli pcb drc --schematic-parity --refill-zones -o
+          <rpt> sniffi_main.kicad_pcb`
+      19 -- Helper scripts in `1_KiCad_project_jlc/progress/` (stats.py: 
+         -track/via/via-in-pad counts; strip.py, rmdangle.py: copper stri
+         -p).                                                            
+      27 +- Helper scripts in `1_KiCad_project/progress/` (stats.py: trac
+         +k/via/via-in-pad counts; strip.py, rmdangle.py: copper strip). 
+      28 +- Part lookups: web search on lcsc.com / jlcpcb.com / digikey.c
+         +om (direct LCSC/JLC API calls are blocked).                    
+      29 
+      30  ## JLC rules (approved 2026-12-06)
+      31  In `sniffi_main.kicad_pro` + `sniffi_main.kicad_dru`: 0.15/0.15
+           mm track/space, vias 0.6/0.3 (min 0.5/0.3),
+     ...
+      33  silk text ≥ 0.8 mm / 0.15 mm, **no via inside or < 0.2 mm from
+          an SMD pad**.
+      34 
+      35  ## Status log
+      27 -- 2026-12-06: Rules applied; 182 bad vias + resulting stubs rem
+         -oved; DRC 0 copper errors, 92 unconnected.                     
+      28 -  Waiting for user: routing step 1 (power) in PLAN.md.         
+      29 -- 2026-12-06: At user request, autorouted with KiCadRoutingTool
+         -s (see PLAN.md "Phase 4 autoroute result").                    
+      30 -  DRC 0 copper errors, 14 unconnected. VBUS widths need user re
+         -view.                                                          
+      36 +- 2026-12-06: Rules applied; 182 bad vias + stubs removed. Auto
+         +routed at user request, then user finished routing             
+      37 +  and widened VBUS by hand. Silkscreen fixed (Phase 7).        
+      38 +- 2026-12-06: Phase 1: MPN, LCSC, DIGIKEY fields on all 159 mai
+         +n-board parts (schematic + board).                             
+      39 +  DRC 0 errors, 0 unconnected, 0 parity (only 2 lib_footprint_m
+         +ismatch warnings, F1/U5, from silk edits).                     
+      40 +- Open (user decision): L2/L3 4.7 µH and RS2 not on LCSC (Digi-
+         +Key has both); R10 5.23k, R46 63.4k, R49 24.3k no LCSC.        
+      41 +  Next: Phase 8 (JLC stackup, gerbers, BOM/CPL).               
+
+● Bash(sed -i 's#^Work copy: `1_KiCad_project_jlc/` (the original
+      `1_KiCad_project/` is left untouched).#Work copy: `1_KiCad_project/`
+      (renamed from `1_KiCad_project_j…)
+  ⎿  Work copy: `1_KiCad_project/` (renamed from `1_KiCad_project_jlc/` on
+     2026-12-06; the original r3 folder was deleted by the user).
+  ⎿  Updated PLAN.md +10 -1
+      1  # Sniffi main board r3 -> JLCPCB rework plan
+      2 
+      3 -Work copy: `1_KiCad_project_jlc/` (the original `1_KiCad_project
+        -/` is left untouched).                                          
+      3 +Work copy: `1_KiCad_project/` (renamed from `1_KiCad_project_jlc
+        +/` on 2026-12-06; the original r3 folder was deleted by the user
+        +).                                                              
+      4  Started 2026-12-06. Tools: KiCad 10.0.7 `kicad-cli` + `pcbnew` P
+         ython (found in `C:\Program Files\KiCad\10.0\bin`).
+      5 
+      6  ## Who does what
+     ...
+      150  - **Left blank, user decision:** L2/L3 XGL4020-472MEC (not on
+           LCSC; nearest XFL4020-472MEC C5156236, Isat 2.7 A);
+      151    RS2 WSK2512R0200FEA 4-terminal (not on LCSC; WSL2512R0200FEA
+            C553969 is 2-terminal, footprint is Kelvin);
+      152    R10 5.23k, R46 63.4k, R49 24.3k (no 1 % 0603 found). DNP par
+           ts (J3, J7, J12, U10) and H/TP have no LCSC (not assembled).
+      153 +                                                              
+      154 +## MPN / DIGIKEY fields (2026-12-06)                          
+      155 +- Folder renamed by user: `1_KiCad_project_jlc/` -> `1_KiCad_p
+          +roject/`; original r3 folder deleted.                         
+      156 +- MPN filled for 52 parts that had none (= MPN of the chosen L
+          +CSC part), Manufacturer for 45 caps; DIGIKEY field on all 159 
+      157 +  (85 filled, cut-tape numbers). No Digi-Key number: UNI-ROYAL
+          +/RALEC resistors, SS34 (onsemi SS34 is SMC, footprint SMA),   
+      158 +  DG350 terminals, WS2812B-2020, TGS2620. Digi-Key warnings: G
+          +RM31CR61E226KE15L obsolete, BME680 not for new designs.       
+      159 +- Fields copied to board footprints (backup `board_p1_before_d
+          +k_sync.kicad_pcb`). DRC `progress/drc_p1_fields.rpt`:         
+      160 +  0 errors, 0 unconnected, 0 parity; 2 lib_footprint_mismatch 
+          +warnings (F1/U5).                                             
+      161 +- Tail USB board (`4_tail_USB_board/KiCad_project`): MPN/LCSC/
+          +DIGIKEY on C1, U1, J1 (J2 DNP, H1 hole blank). DRC clean.     
+
+● The main board's footprints now have all four fields (Manufacturer, MPN, LCSC,
+  DIGIKEY), copied from the schematic for all 159 parts. DRC is clean: 0
+  errors, 0 unconnected, 0 schematic mismatches. Only the 2 known warnings
+  remain: F1 and U5 differ from their library footprints because of the
+  silkscreen edits. Copper is unchanged.
+
+  The backup from before this sync is board_p1_before_dk_sync.kicad_pcb, and the
+  report is progress/drc_p1_fields.rpt.
+
+  CLAUDE.md is rewritten for the new folder layout:
+  - Working folder: 1_KiCad_project/ is now the JLC working copy. I removed the
+    old "never edit 1_KiCad_project/" rule, and the file now notes that the
+    original r3 board is gone, apart from the board_p* backups in that folder.
+  - Tail USB board: added 4_tail_USB_board/KiCad_project/.
+  - Two new ground rules:
+    - Check for KiCad lock files before editing any file by script, schematic
+      included. That's the mistake from earlier.
+    - When fields change in the schematic, copy them to the board footprints
+      too.
+  - Status log: brought up to date, with the open part choices and Phase 8 as
+    the next step.
+
+  PLAN.md now uses the new folder name and logs the MPN/DIGIKEY work for both
+  boards.
+
+  Phase 8 (JLC stackup, gerbers, and the parts list and placement file) is next.
+  Still open for you: L2/L3 and RS2 (not on LCSC; Digi-Key has both), and R10,
+  R46 and R49 (no 1% 0603 found on LCSC).
+
+✻ Sautéed for 43s · done 10:52 PM

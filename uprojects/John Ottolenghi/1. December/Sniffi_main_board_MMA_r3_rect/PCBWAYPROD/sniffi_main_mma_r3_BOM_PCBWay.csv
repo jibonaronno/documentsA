@@ -1,0 +1,62 @@
+﻿Item #,*Designator,*Qty,Manufacturer,*Mfg Part #,Description / Value,*Package / Footprint,Type,Digi-Key Part #,LCSC Part #,Your Instructions / Notes
+1,"C1,C2,C5,C6,C9,C10,C11,C15,C16,C35,C36",11,Murata,GRM31CR61E226KE15L,22 uF 25 V X5R 1206 (22u),C_1206_3216Metric,SMD,490-5527-1-ND,C77091,Both sides
+2,"C3,C14,C20,C23,C24,C26,C27,C28,C29,C30,C31,C32,C34,C40,C41,C42,C43,C44",18,Samsung Electro-Mechanics,CL10B104KB8NNNC,100 nF 50 V X7R 0603 (100n),C_0603_1608Metric,SMD,1276-1000-1-ND,C1591,Both sides
+3,"C4,C17,C21,C25,C38,C39,C45,C46",8,Samsung Electro-Mechanics,CL10A105KA8NNNC,1 uF 25 V X5R 0603 (1u),C_0603_1608Metric,SMD,1276-1102-1-ND,C5673,Both sides
+4,C7,1,Samsung Electro-Mechanics,CL10B473KB8NNNC,47 nF 50 V X7R 0603 (47n),C_0603_1608Metric,SMD,1276-1063-1-ND,C1622,
+5,C8,1,Samsung Electro-Mechanics,CL10A475KP8NNNC,4.7 uF 10 V X5R 0603 (4.7u),C_0603_1608Metric,SMD,1276-1044-1-ND,C1705,
+6,"C12,C13,C18,C19,C33",5,Murata,GRM21BR61E106KA73L,10 uF 25 V X5R 0805 (10u),C_0805_2012Metric,SMD,490-5523-1-ND,C84416,
+7,C37,1,Samsung Electro-Mechanics,CL10C101JB8NNNC,100 pF 50 V C0G 0603 (100p),C_0603_1608Metric,SMD,1276-1008-1-ND,C14858,
+8,D1,1,onsemi,SS34,reverse-battery clamp (blows F1) (SS34),D_SMA,SMD,,C8678,
+9,"D2,D3",2,Nexperia,BAT54C,"dual Schottky, common cathode (BAT54C)",SOT-23,SMD,1727-2902-1-ND,C37704,
+10,"D5,D6,D8",3,onsemi,MBR0540T1G,Schottky 40 V 0.5 A (MBR0540),D_SOD-123,SMD,MBR0540T1GOSCT-ND,C21353,
+11,D9,1,onsemi,1N4148WS,drops the LED supply so 3.3 V data is read reliably (1N4148WS),D_SOD-323,SMD,1N4148WSFSCT-ND,C118873,
+12,D10,1,Nexperia,BAT54S,"dual Schottky, series pair (charge pump) (BAT54S)",SOT-23,SMD,1727-2904-1-ND,C47546,Bottom side
+13,F1,1,Littelfuse,0154005.DR,5 A fast fuse in a clip holder (OMNI-BLOK); spare fuse 0451005.MRL (5A),Fuseholder_Littelfuse_Nano2_154x,SMD,F1228CT-ND,C206916,
+14,J1,1,DEGSON,DG350-3.5-02P-14-00A(H),"screw terminal 2-pole 3.5 mm, battery: pin 1 = pack - (black), pin 2 = pack + (red) (BATTERY)",Degson_DG350-3.5-02P_1x02_P3.50mm_Horizontal,THT,,C2760668,Through-hole: solder after reflow; wire openings face the board edge
+15,J2,1,DEGSON,DG350-3.5-02P-14-00A(H),"screw terminal 2-pole 3.5 mm, cell mid-point (yellow wire / pack B-M pad) into pin 2; pin 1 not connected. The charger needs the real mid-point to charge a 2-cell pack. (CELL MID)",Degson_DG350-3.5-02P_1x02_P3.50mm_Horizontal,THT,,C2760668,Through-hole: solder after reflow; wire openings face the board edge
+16,J5,1,DEGSON,DG350-3.5-02P-14-00A(H),"screw terminal 2-pole 3.5 mm, heater coil: pin 1 = high side, pin 2 = to the shunt (COL coil)",Degson_DG350-3.5-02P_1x02_P3.50mm_Horizontal_Pin1Right,THT,,C2760668,Through-hole: solder after reflow; wire openings face the board edge
+17,J6,1,DEGSON,DG350-3.5-02P-14-00A(H),"screw terminal 2-pole 3.5 mm, pump: pin 1 = +6V, pin 2 = PUMP_N (low-side switch) (pump)",Degson_DG350-3.5-02P_1x02_P3.50mm_Horizontal,THT,,C2760668,Through-hole: solder after reflow; wire openings face the board edge
+18,J9,1,JST,SM04B-SRSS-TB,"JST SH 4-pin, Qwiic/STEMMA QT expansion (QWIIC)",JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,SMD,455-1804-1-ND,C160404,
+19,J10,1,JST,SM03B-SRSS-TB,"JST SH 3-pin, wand Hall sensor (WAND HALL)",JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,SMD,455-1803-1-ND,C160403,
+20,J11,1,DEGSON,DG350-3.5-02P-14-00A(H),"screw terminal 2-pole 3.5 mm, fan 5V: pin 1 = +5V, pin 2 = BLOWER_N (low-side switch) (fan 5V)",Degson_DG350-3.5-02P_1x02_P3.50mm_Horizontal,THT,,C2760668,Through-hole: solder after reflow; wire openings face the board edge
+21,L1,1,Coilcraft,XGL4020-102MEC,"1 uH shielded inductor 4x4x2 mm (XGL4020 replaces the discontinued XAL4020, same land pattern) (1uH)",L_Coilcraft_XAL4020-XXX,SMD,2457-XGL4020-102MEC-ND,C5357696,
+22,"L2,L3",2,Coilcraft,XGL4020-472MEC,4.7 uH shielded inductor 4x4x2 mm (XGL4020 replaces the discontinued XAL4020) (4.7uH),L_Coilcraft_XAL4020-XXX,SMD,2457-XGL4020-472MEC-ND,,
+23,LED1,1,Worldsemi,WS2812B-2020,RGB status LED (WS2812B-2020),LED_WS2812B-2020_PLCC4_2.0x2.0mm,SMD,,C965555,
+24,Q2,1,Diodes Inc,DMP3013SFV-7,"P-channel MOSFET 30 V 17 mOhm, heater high-side switch (DMP3013SFV)",Diodes_PowerDI3333-8,SMD,DMP3013SFV-7DICT-ND,C264098,
+25,"Q4,Q8",2,Nexperia,2N7002,"N-channel MOSFET, gate driver (2N7002)",SOT-23,SMD,1727-2764-1-ND,C65189,Both sides
+26,"Q5,Q7,Q10",3,Alpha & Omega,AO3400A,N-channel MOSFET 30 V 5.7 A (AO3400A),SOT-23,SMD,785-1000-1-ND,C20917,Both sides
+27,Q9,1,Nexperia,BSS84,P-channel MOSFET 50 V 130 mA (feeds the low-battery divider) (BSS84),SOT-23,SMD,1727-2931-1-ND,C493579,
+28,"R1,R22",2,UNI-ROYAL(Uniroyal Elec),0603WAF2203T5E,resistor 220k 1% 0603 (220k),R_0603_1608Metric,SMD,,C22961,
+29,"R2,R5,R6,R7,R8,R16,R17,R23",8,UNI-ROYAL(Uniroyal Elec),0603WAF1003T5E,resistor 100k 1% 0603 (100k),R_0603_1608Metric,SMD,,C25803,
+30,"R3,R4",2,UNI-ROYAL(Uniroyal Elec),0603WAF5101T5E,resistor 5.1k 1% 0603 (5.1k),R_0603_1608Metric,SMD,,C23186,
+31,R9,1,YAGEO,RC0603FR-07383RL,resistor 383R 1% 0603 (input-current ceiling about 3.3 A) (383),R_0603_1608Metric,SMD,311-383HRCT-ND,C245961,
+32,R10,1,,,resistor 5.23k 1% 0603 (5.23k),R_0603_1608Metric,SMD,,,"Generic 1% 0603 thick-film (E96 value), any brand"
+33,R11,1,YAGEO,RC0603FR-0730K1L,resistor 30.1k 1% 0603 (30.1k),R_0603_1608Metric,SMD,311-30.1KHRCT-ND,C137745,
+34,"R12,R18,R19,R24,R29,R34,R36,R39,R43,R52,R55,R56",12,UNI-ROYAL(Uniroyal Elec),0603WAF1002T5E,stands in for the pack thermistor (10k),R_0603_1608Metric,SMD,,C25804,Both sides
+35,R13,1,UNI-ROYAL(Uniroyal Elec),0603WAF3000T5E,resistor 300 1% 0603 (300),R_0603_1608Metric,SMD,,C23025,
+36,"R14,R15",2,UNI-ROYAL(Uniroyal Elec),1206W4F1000T5E,"resistor 100R 1% 1206 (balance current, 2 in parallel) (100)",R_1206_3216Metric,SMD,,C17901,
+37,"R20,R44,R50",3,UNI-ROYAL(Uniroyal Elec),0603WAF1001T5E,resistor 1k 1% 0603 (1k),R_0603_1608Metric,SMD,,C21190,Both sides
+38,"R21,R51",2,UNI-ROYAL(Uniroyal Elec),0603WAF4703T5E,resistor 470k 1% 0603 (470k),R_0603_1608Metric,SMD,,C23178,Both sides
+39,"R25,R26,R53,R54",4,UNI-ROYAL(Uniroyal Elec),0603WAF4701T5E,resistor 4.7k 1% 0603 (4.7k),R_0603_1608Metric,SMD,,C23162,Both sides
+40,"R27,R28",2,UNI-ROYAL(Uniroyal Elec),0603WAF2201T5E,resistor 2.2k 1% 0603 (2.2k),R_0603_1608Metric,SMD,,C4190,
+41,"R35,R37,R38,R42",4,UNI-ROYAL(Uniroyal Elec),0603WAF1000T5E,resistor 100 1% 0603 (100),R_0603_1608Metric,SMD,,C22775,
+42,R45,1,UNI-ROYAL(Uniroyal Elec),0603WAF1004T5E,resistor 1M 1% 0603 (1M),R_0603_1608Metric,SMD,,C22935,
+43,R46,1,,,resistor 63.4k 1% 0603 (63.4k),R_0603_1608Metric,SMD,,,"Generic 1% 0603 thick-film (E96 value), any brand"
+44,R47,1,YAGEO,RC0603FR-0713K7L,resistor 13.7k 1% 0603 (13.7k),R_0603_1608Metric,SMD,311-13.7KHRCT-ND,C482771,
+45,R48,1,RALEC,RTT031583FTP,resistor 158k 1% 0603 (158k),R_0603_1608Metric,SMD,,C103320,
+46,R49,1,,,resistor 24.3k 1% 0603 (24.3k),R_0603_1608Metric,SMD,,,"Generic 1% 0603 thick-film (E96 value), any brand"
+47,R57,1,UNI-ROYAL(Uniroyal Elec),0603WAF470KT5E,resistor 4.7 1% 0603 (4.7),R_0603_1608Metric,SMD,,C23164,Bottom side
+48,RS2,1,Vishay,WSK2512R0200FEA,4-terminal current shunt 20m 1% 1 W (20m),R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm,SMD,541-WSK2512R0200FEACT-ND,,
+49,SW1,1,C&K,KMR221NGLFS,top-push tactile switch (printed plunger from above) (POWER/START),SW_Push_1P1T_NO_CK_KMR2,SMD,CKN10244CT-ND,C269272,
+50,SW2,1,C&K,KMR221NGLFS,tactile switch (RESET),SW_Push_1P1T_NO_CK_KMR2,SMD,CKN10244CT-ND,C269272,
+51,SW3,1,C&K,KMR221NGLFS,tactile switch (BOOT),SW_Push_1P1T_NO_CK_KMR2,SMD,CKN10244CT-ND,C269272,
+52,U1,1,Texas Instruments,BQ25887RGER,"2-cell boost charger with cell balancing, 5 V USB input (BQ25887)",Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,SMD,296-53517-1-ND,C2761614,
+53,U2,1,STMicroelectronics,USBLC6-2SC6,USB ESD protection (USBLC6-2SC6),SOT-23-6,SMD,497-5235-1-ND,C7519,
+54,U3,1,Diodes Inc,AP63205WU-7,5 V 2 A buck regulator (AP63205),TSOT-23-6,SMD,AP63205WU-7DICT-ND,C2071056,
+55,U4,1,Diodes Inc,AP2112K-3.3TRG1,3.3 V 600 mA regulator (AP2112K-3.3),SOT-23-5,SMD,AP2112K-3.3TRG1DICT-ND,C51118,
+56,U5,1,Espressif,ESP32-S3-MINI-1-N8,"ESP32-S3 module, 8 MB flash, PCB antenna (ESP32-S3-MINI-1-N8)",ESP32-S3-MINI-1_EdgeAntenna_Keepout17,SMD,5407-ESP32-S3-MINI-1-N8CT-ND,C2913206,
+57,U7,1,Texas Instruments,INA226AIDGSR,current/voltage monitor (coil resistance = coil temperature) (INA226),TSSOP-10_3x3mm_P0.5mm,SMD,296-29034-1-ND,C49851,
+58,U8,1,Diodes Inc,AP63200WU-7,"adjustable 2 A buck regulator, set to 6.0 V (AP63200)",TSOT-23-6,SMD,AP63200WU-7DICT-ND,C2071868,
+59,U9,1,Texas Instruments,ADS1115IDGSR,"16-bit ADC, I2C address 0x48 (reads the Figaro sensor) (ADS1115)",TSSOP-10_3x3mm_P0.5mm,SMD,296-38849-1-ND,C37593,Bottom side
+60,U11,1,Bosch Sensortec,BME680,"gas / humidity / temperature sensor, I2C address 0x77 (BME680)",Bosch_LGA-8_3x3mm_P0.8mm_ClockwisePinNumbering,SMD,828-1077-1-ND,C125972,
+61,U12,1,Sensirion,SGP41-D-R4,"VOC + NOx sensor, I2C address 0x59 (SGP41)",Sensirion_SGP4x_DFN-6-1EP_2.44x2.44mm_P0.8mm,SMD,1649-SGP41-D-R4CT-ND,C3659325,"Reflow only, last reflow cycle; keep top opening uncovered"
