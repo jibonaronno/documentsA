@@ -1,0 +1,1 @@
+To make Claude Code load it, copy the pcb-workflow-a folder from workflow into .claude\skills\ in a project, or into C:\Users\tebun\.claude\skills\ to use it in all projects.

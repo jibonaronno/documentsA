@@ -1,0 +1,59 @@
+2026-12-03 00:55:08.553 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-03 00:55:08.817 INFO   Hardware: 24 CPU cores, 620 CPU score, 8048 MB RAM
+2026-12-03 00:55:08.819 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-03 00:55:09.926 WARN   The '-mp' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.max_passes' instead.
+2026-12-03 00:55:10.216 INFO   [A83AD8\D07EBD] Loading board file 'mse_control.dsn'...
+2026-12-03 00:55:10.620 WARN   DSN file 'mse_control.dsn' was loaded with 1 warning(s).
+2026-12-03 00:55:10.658 INFO   The board's own vias decide: router.autorouter.via_in_pad = true.
+2026-12-03 00:55:10.668 INFO   15 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-03 00:55:10.673 INFO   Auto-detected differential pair: /IR (/IR_P, /IR_N)
+2026-12-03 00:55:10.674 INFO   Auto-detected differential pair: /FAN (/FAN_P, /FAN_N)
+2026-12-03 00:55:10.674 INFO   Auto-detected differential pair: /USB (/USB_DP, /USB_DM)
+2026-12-03 00:55:10.674 INFO   Auto-detected differential pair: /RING (/RING_P, /RING_N)
+2026-12-03 00:55:10.674 INFO   Auto-detected differential pair: /GLOW (/GLOW_P, /GLOW_N)
+2026-12-03 00:55:10.674 INFO   Auto-detected differential pair: /SH_K (/SH_KP, /SH_KN)
+2026-12-03 00:55:10.674 INFO   Auto-detected differential pair: /INA_IN (/INA_INP, /INA_INN)
+2026-12-03 00:55:10.679 INFO   [A83AD8\D07EBD] Job 'A83AD8\D07EBD' started at 2026-12-03T08:55:10.679877500Z.
+2026-12-03 00:55:10.947 INFO   [A83AD8\D07EBD] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=23.
+2026-12-03 00:55:11.136 INFO   [A83AD8\D07EBD] Fanout stage started on board 'fc0a408963bb9456436e3609ce60cbb0' with 21 of 629 SMD pins needing fanout (604 already connected, 4 netless, 0 ignored).
+2026-12-03 00:55:11.143 INFO   BGA detector: evaluated 184 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-03 00:55:11.143 INFO   [A83AD8\D07EBD] BGA detector: evaluated 184 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-03 00:55:11.722 INFO   [A83AD8\D07EBD] Fanout pass #1 on board '8d44b136cc50da8e3b8b1ef0c4eb2c37' completed in 0.47 seconds with 2 SMD pins fanouted, 1 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=100).
+2026-12-03 00:55:11.962 INFO   [A83AD8\D07EBD] Fanout pass #2 on board '8d44b136cc50da8e3b8b1ef0c4eb2c37' completed in 0.20 seconds with 0 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-12-03 00:55:12.022 INFO   [A83AD8\D07EBD] Fanout stage completed: started with 625 total SMD pins, completed in 0.82 seconds, escaped pins: 575/625 (92.0%), using 0.80 total CPU seconds, 0.55 GB total allocated, and 151.4 MB peak heap usage.
+2026-12-03 00:55:12.234 INFO   [A83AD8\D07EBD] Auto-routing stage started on board '8d44b136cc50da8e3b8b1ef0c4eb2c37' with baseline score 997.83 for 1 unrouted item.
+2026-12-03 00:55:12.477 INFO   [A83AD8\D07EBD] Auto-routing pass #1 on board '8d44b136cc50da8e3b8b1ef0c4eb2c37' was completed in 0.15 seconds with score 997.83 (1 unrouted and 0 violations), using 0.73 CPU seconds and the job allocated 0.36 GB of memory so far.
+2026-12-03 00:55:12.705 INFO   [A83AD8\D07EBD] Auto-routing pass #2 on board '8d44b136cc50da8e3b8b1ef0c4eb2c37' was completed in 0.19 seconds with score 997.83 (1 unrouted and 0 violations), using 1.67 CPU seconds and the job allocated 1.01 GB of memory so far.
+2026-12-03 00:55:12.972 INFO   [A83AD8\D07EBD] Auto-routing pass #3 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.14 seconds with score 997.83 (1 unrouted and 0 violations), using 1.67 CPU seconds and the job allocated 1.01 GB of memory so far.
+2026-12-03 00:55:13.163 INFO   [A83AD8\D07EBD] Auto-routing pass #4 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.16 seconds with score 997.83 (1 unrouted and 0 violations), using 1.67 CPU seconds and the job allocated 1.01 GB of memory so far.
+2026-12-03 00:55:13.357 INFO   [A83AD8\D07EBD] Auto-routing pass #5 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.17 seconds with score 997.83 (1 unrouted and 0 violations), using 1.67 CPU seconds and the job allocated 1.01 GB of memory so far.
+2026-12-03 00:55:13.525 INFO   [A83AD8\D07EBD] Auto-routing pass #6 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.13 seconds with score 997.83 (1 unrouted and 0 violations), using 1.67 CPU seconds and the job allocated 1.01 GB of memory so far.
+2026-12-03 00:55:13.720 INFO   [A83AD8\D07EBD] Auto-routing pass #7 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.15 seconds with score 997.83 (1 unrouted and 0 violations), using 2.67 CPU seconds and the job allocated 1.84 GB of memory so far.
+2026-12-03 00:55:13.889 INFO   [A83AD8\D07EBD] Auto-routing pass #8 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.14 seconds with score 997.83 (1 unrouted and 0 violations), using 2.67 CPU seconds and the job allocated 1.84 GB of memory so far.
+2026-12-03 00:55:14.096 INFO   [A83AD8\D07EBD] Auto-routing pass #9 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.17 seconds with score 997.83 (1 unrouted and 0 violations), using 2.67 CPU seconds and the job allocated 1.84 GB of memory so far.
+2026-12-03 00:55:14.256 INFO   [A83AD8\D07EBD] Auto-routing pass #10 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.12 seconds with score 997.83 (1 unrouted and 0 violations), using 2.67 CPU seconds and the job allocated 1.84 GB of memory so far.
+2026-12-03 00:55:14.443 INFO   [A83AD8\D07EBD] Auto-routing pass #11 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.15 seconds with score 997.83 (1 unrouted and 0 violations), using 2.67 CPU seconds and the job allocated 1.84 GB of memory so far.
+2026-12-03 00:55:14.698 INFO   [A83AD8\D07EBD] Auto-routing pass #12 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.14 seconds with score 997.83 (1 unrouted and 0 violations), using 3.63 CPU seconds and the job allocated 2.67 GB of memory so far.
+2026-12-03 00:55:14.864 INFO   [A83AD8\D07EBD] Auto-routing pass #13 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.13 seconds with score 997.83 (1 unrouted and 0 violations), using 3.63 CPU seconds and the job allocated 2.67 GB of memory so far.
+2026-12-03 00:55:15.079 INFO   [A83AD8\D07EBD] Auto-routing pass #14 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.18 seconds with score 997.83 (1 unrouted and 0 violations), using 3.63 CPU seconds and the job allocated 2.67 GB of memory so far.
+2026-12-03 00:55:15.350 INFO   [A83AD8\D07EBD] Auto-routing pass #15 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.19 seconds with score 997.83 (1 unrouted and 0 violations), using 3.63 CPU seconds and the job allocated 2.67 GB of memory so far.
+2026-12-03 00:55:15.609 INFO   [A83AD8\D07EBD] Auto-routing pass #16 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.18 seconds with score 997.83 (1 unrouted and 0 violations), using 3.63 CPU seconds and the job allocated 2.67 GB of memory so far.
+2026-12-03 00:55:15.775 INFO   [A83AD8\D07EBD] Auto-routing pass #17 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.13 seconds with score 997.83 (1 unrouted and 0 violations), using 4.61 CPU seconds and the job allocated 3.45 GB of memory so far.
+2026-12-03 00:55:15.951 INFO   [A83AD8\D07EBD] Auto-routing pass #18 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.14 seconds with score 997.83 (1 unrouted and 0 violations), using 4.61 CPU seconds and the job allocated 3.45 GB of memory so far.
+2026-12-03 00:55:16.100 INFO   [A83AD8\D07EBD] Auto-routing pass #19 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.11 seconds with score 997.83 (1 unrouted and 0 violations), using 4.61 CPU seconds and the job allocated 3.45 GB of memory so far.
+2026-12-03 00:55:16.282 INFO   [A83AD8\D07EBD] Auto-routing pass #20 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.14 seconds with score 997.83 (1 unrouted and 0 violations), using 4.61 CPU seconds and the job allocated 3.45 GB of memory so far.
+2026-12-03 00:55:16.570 INFO   [A83AD8\D07EBD] Routing fallback skipped: the pass loop stopped at its pass limit with 1 unrouted, 0 new violations (0 total), score 997.83.
+2026-12-03 00:55:16.646 INFO   [A83AD8\D07EBD] Auto-routing stage completed: started with 2 unrouted nets, completed in 5.62 seconds, final score: 997.83 (1 unrouted and 0 violations), using 4.61 total CPU seconds, 3.45 GB total allocated, and 146.4 MB peak heap usage.
+2026-12-03 00:55:16.822 INFO   [A83AD8\D07EBD] Optimization stage started on board '08cf723c0138c6dfb6199565241f81f9'. Baseline router score: 997.83, optimizer score: 381.68, incomplete connections: 1, clearance violations: 0.
+2026-12-03 00:55:17.244 INFO   [A83AD8\D07EBD] Optimizer pass #1 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.14 seconds with the score of 381.68 (1 unrouted and 0 violations).
+2026-12-03 00:55:17.318 INFO   [A83AD8\D07EBD] Optimizer pass #1 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 381.68, incomplete connections: 1, clearance violations: 0).
+2026-12-03 00:55:17.486 INFO   [A83AD8\D07EBD] Optimizer pass #1: optimizer score 381.68 -> 381.68 (UNCHANGED, 0.0000%), router score: 997.83, incomplete connections: 1, clearance violations: 0.
+2026-12-03 00:55:17.849 INFO   [A83AD8\D07EBD] Optimizer pass #2 on board '08cf723c0138c6dfb6199565241f81f9' was completed in 0.11 seconds with the score of 381.68 (1 unrouted and 0 violations).
+2026-12-03 00:55:17.909 INFO   [A83AD8\D07EBD] Optimizer pass #2 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 381.68, incomplete connections: 1, clearance violations: 0).
+2026-12-03 00:55:18.054 INFO   [A83AD8\D07EBD] Optimizer pass #2: optimizer score 381.68 -> 381.68 (UNCHANGED, 0.0000%), router score: 997.83, incomplete connections: 1, clearance violations: 0.
+2026-12-03 00:55:18.054 INFO   [A83AD8\D07EBD] Stopping optimizer because the improvement in this pass (0.0000%) is below the threshold (2.50%).
+2026-12-03 00:55:18.324 INFO   [A83AD8\D07EBD] Step slide: 0 of 0 tried moves kept in 1 passes, trace length 6577.96 -> 6577.96 mm, bends 153 -> 153, vias 407 -> 407, incomplete connections 1 -> 1, clearance violations 0 -> 0, in 0.21 seconds using 0.19 CPU seconds.
+2026-12-03 00:55:18.386 INFO   [A83AD8\D07EBD] Optimization stage completed:. Baseline router score: 997.83, baseline optimizer score: 381.68, final router score: 997.83, final optimizer score: 381.68, completed in 1.51 seconds, using 1.48 total CPU seconds, 1.18 GB total allocated, and 205.8 MB peak heap usage.
+2026-12-03 00:55:18.407 INFO   [A83AD8\D07EBD] Job 'A83AD8\D07EBD' finished with state: COMPLETED (elapsed: 7.73 seconds, finished at UTC: 2026-12-03T08:55:18.406912Z).
+2026-12-03 00:55:18.442 INFO   Saving output file 'C:\Users\brett\OneDrive\Documents\MSE_Robot\pcb\control_r1\mse_control.ses' (SES)...
+2026-12-03 00:55:18.445 INFO   Successfully saved output file 'C:\Users\brett\OneDrive\Documents\MSE_Robot\pcb\control_r1\mse_control.ses' (314651 bytes).

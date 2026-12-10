@@ -1,0 +1,59 @@
+2026-12-03 00:43:38.008 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-03 00:43:38.275 INFO   Hardware: 24 CPU cores, 616 CPU score, 8048 MB RAM
+2026-12-03 00:43:38.276 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-03 00:43:39.387 WARN   The '-mp' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.max_passes' instead.
+2026-12-03 00:43:39.670 INFO   [AE6290\BDC2A4] Loading board file 'mse_control.dsn'...
+2026-12-03 00:43:39.939 INFO   The board's own vias decide: router.autorouter.via_touching_pad = true.
+2026-12-03 00:43:39.946 INFO   15 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-03 00:43:39.950 INFO   Auto-detected differential pair: /IR (/IR_P, /IR_N)
+2026-12-03 00:43:39.950 INFO   Auto-detected differential pair: /FAN (/FAN_P, /FAN_N)
+2026-12-03 00:43:39.951 INFO   Auto-detected differential pair: /USB (/USB_DP, /USB_DM)
+2026-12-03 00:43:39.951 INFO   Auto-detected differential pair: /RING (/RING_P, /RING_N)
+2026-12-03 00:43:39.951 INFO   Auto-detected differential pair: /GLOW (/GLOW_P, /GLOW_N)
+2026-12-03 00:43:39.951 INFO   Auto-detected differential pair: /SH_K (/SH_KP, /SH_KN)
+2026-12-03 00:43:39.951 INFO   Auto-detected differential pair: /INA_IN (/INA_INP, /INA_INN)
+2026-12-03 00:43:39.955 INFO   [AE6290\BDC2A4] Job 'AE6290\BDC2A4' started at 2026-12-03T08:43:39.955584600Z.
+2026-12-03 00:43:40.109 INFO   [AE6290\BDC2A4] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=23.
+2026-12-03 00:43:40.173 INFO   [AE6290\BDC2A4] Fanout stage started on board 'eaee223d9fa175520619afd32c8034ff' with 573 of 629 SMD pins needing fanout (52 already connected, 4 netless, 0 ignored).
+2026-12-03 00:43:40.178 INFO   BGA detector: evaluated 184 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-03 00:43:40.178 INFO   [AE6290\BDC2A4] BGA detector: evaluated 184 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-03 00:43:45.415 INFO   [AE6290\BDC2A4] Fanout pass #1 on board 'cbded13d4b683a2e1ebad99fd2db0467' completed in 5.19 seconds with 493 SMD pins fanouted, 0 not routed, 0 insert errors, +287 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-12-03 00:43:46.056 INFO   [AE6290\BDC2A4] Fanout pass #2 on board '10f2711a4e805ebb3aa432f217f0f399' completed in 0.63 seconds with 31 SMD pins fanouted, 2 not routed, 0 insert errors, +21 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-12-03 00:43:46.363 INFO   [AE6290\BDC2A4] Fanout pass #3 on board 'b9809f635ab74d924c54566576154ffc' completed in 0.29 seconds with 10 SMD pins fanouted, 0 not routed, 0 insert errors, +4 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-12-03 00:43:46.530 INFO   [AE6290\BDC2A4] Fanout pass #4 on board '00f6dd0625220b0df3837453574cccac' completed in 0.15 seconds with 1 SMD pin fanouted, 0 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=400).
+2026-12-03 00:43:46.647 INFO   [AE6290\BDC2A4] Fanout pass #5 on board '00f6dd0625220b0df3837453574cccac' completed in 0.10 seconds with 0 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-12-03 00:43:46.676 INFO   [AE6290\BDC2A4] Fanout stage completed: started with 625 total SMD pins, completed in 6.46 seconds, escaped pins: 502/625 (80.3%), using 6.36 total CPU seconds, 4.61 GB total allocated, and 165.0 MB peak heap usage.
+2026-12-03 00:43:46.803 INFO   [AE6290\BDC2A4] Auto-routing stage started on board '00f6dd0625220b0df3837453574cccac' with baseline score 604.78 for 182 unrouted items.
+2026-12-03 00:43:59.806 INFO   [AE6290\BDC2A4] Auto-routing pass #1 on board '00f6dd0625220b0df3837453574cccac' was completed in 12.95 seconds with score 871.88 (59 unrouted and 0 violations), using 18.59 CPU seconds and the job allocated 15.37 GB of memory so far.
+2026-12-03 00:44:14.246 INFO   [AE6290\BDC2A4] Auto-routing pass #2 on board 'd8c107d5c17f8128cf241c6df56c46b4' was completed in 14.36 seconds with score 913.14 (40 unrouted and 0 violations), using 33.39 CPU seconds and the job allocated 28.13 GB of memory so far.
+2026-12-03 00:44:30.114 INFO   [AE6290\BDC2A4] Auto-routing pass #3 on board 'ab4e13320020bfe1e2cb77dd1e6590fa' was completed in 15.78 seconds with score 939.20 (28 unrouted and 0 violations), using 49.16 CPU seconds and the job allocated 41.89 GB of memory so far.
+2026-12-03 00:44:42.908 INFO   [AE6290\BDC2A4] Auto-routing pass #4 on board 'a252a72052326c1397dd8cee6d689c23' was completed in 12.71 seconds with score 956.57 (20 unrouted and 0 violations), using 60.92 CPU seconds and the job allocated 52.40 GB of memory so far.
+2026-12-03 00:44:54.811 INFO   [AE6290\BDC2A4] Auto-routing pass #5 on board 'a57dc3be1c66806eeca706229828b14b' was completed in 11.81 seconds with score 965.26 (16 unrouted and 0 violations), using 72.81 CPU seconds and the job allocated 63.19 GB of memory so far.
+2026-12-03 00:45:06.793 INFO   [AE6290\BDC2A4] Auto-routing pass #6 on board '89db120f058f3ad594b77e9c47a802a0' was completed in 11.89 seconds with score 971.77 (13 unrouted and 0 violations), using 84.59 CPU seconds and the job allocated 73.46 GB of memory so far.
+2026-12-03 00:45:16.955 INFO   [AE6290\BDC2A4] Auto-routing pass #7 on board 'f94255f40d4cea9547fa78388dca21c2' was completed in 10.07 seconds with score 982.63 (8 unrouted and 0 violations), using 94.48 CPU seconds and the job allocated 82.02 GB of memory so far.
+2026-12-03 00:45:25.595 INFO   [AE6290\BDC2A4] Auto-routing pass #8 on board '7b6b0e5bca93d3861e246d3dcae01445' was completed in 8.52 seconds with score 984.80 (7 unrouted and 0 violations), using 103.45 CPU seconds and the job allocated 88.50 GB of memory so far.
+2026-12-03 00:45:33.814 INFO   [AE6290\BDC2A4] Auto-routing pass #9 on board 'a0c2d45946dd88bdcd481fa4e415e51c' was completed in 8.10 seconds with score 986.97 (6 unrouted and 0 violations), using 111.38 CPU seconds and the job allocated 94.48 GB of memory so far.
+2026-12-03 00:45:40.274 INFO   [AE6290\BDC2A4] Auto-routing pass #10 on board '213e87c6c2d303b916e3403c87e48502' was completed in 6.33 seconds with score 980.46 (9 unrouted and 0 violations), using 118.34 CPU seconds and the job allocated 99.89 GB of memory so far.
+2026-12-03 00:45:47.973 INFO   [AE6290\BDC2A4] Auto-routing pass #11 on board 'e10009985962b2f3ece0f3c2d5fb8428' was completed in 7.60 seconds with score 980.46 (9 unrouted and 0 violations), using 125.33 CPU seconds and the job allocated 105.26 GB of memory so far.
+2026-12-03 00:46:03.328 INFO   [AE6290\BDC2A4] Auto-routing pass #12 on board '9a0dfcf71f87000181348e7b164337b6' was completed in 15.24 seconds with score 989.14 (5 unrouted and 0 violations), using 141.17 CPU seconds and the job allocated 117.46 GB of memory so far.
+2026-12-03 00:46:09.839 INFO   [AE6290\BDC2A4] Auto-routing pass #13 on board 'd0f6b803fd5f0088ed9cd6a9bc419f90' was completed in 6.41 seconds with score 991.31 (4 unrouted and 0 violations), using 147.11 CPU seconds and the job allocated 122.33 GB of memory so far.
+2026-12-03 00:46:14.051 INFO   [AE6290\BDC2A4] Auto-routing pass #14 on board '51b690f2516bb3727016eb765a26c9cb' was completed in 4.11 seconds with score 991.31 (4 unrouted and 0 violations), using 151.03 CPU seconds and the job allocated 125.75 GB of memory so far.
+2026-12-03 00:46:14.311 INFO   [AE6290\BDC2A4] Routing fallback skipped: the pass loop stopped at its pass limit with 4 unrouted, 0 new violations (0 total), score 991.31.
+2026-12-03 00:46:14.377 INFO   [AE6290\BDC2A4] Auto-routing stage completed: started with 463 unrouted nets, completed in 154.20 seconds, final score: 991.31 (4 unrouted and 0 violations), using 152.03 total CPU seconds, 126.43 GB total allocated, and 670.9 MB peak heap usage.
+2026-12-03 00:46:14.536 INFO   [AE6290\BDC2A4] Optimization stage started on board 'f10b4d6fb89ccfe617639a02638e0fdb'. Baseline router score: 991.31, optimizer score: 108.19, incomplete connections: 4, clearance violations: 0.
+2026-12-03 00:47:01.311 INFO   [AE6290\BDC2A4] Optimizer pass #1 on board 'e77340d2a1dcbef81d56e30278a2552e' was completed in 46.50 seconds with the score of 147.35 (3 unrouted and 0 violations).
+2026-12-03 00:47:01.404 INFO   [AE6290\BDC2A4] Optimizer pass #1: optimizer score 108.19 -> 147.35 (IMPROVED, 36.1965%), router score: 993.49, incomplete connections: 3, clearance violations: 0.
+2026-12-03 00:47:30.689 INFO   [AE6290\BDC2A4] Optimizer pass #2 on board 'd3a42b584dbc024d841d925dc5d4669c' was completed in 29.06 seconds with the score of 113.40 (2 unrouted and 0 violations).
+2026-12-03 00:47:30.745 INFO   [AE6290\BDC2A4] Optimizer pass #2 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 147.35, incomplete connections: 3, clearance violations: 0).
+2026-12-03 00:47:30.889 INFO   [AE6290\BDC2A4] Optimizer pass #2: optimizer score 147.35 -> 113.40 (REGRESSED, -23.0437%), router score: 995.66, incomplete connections: 2, clearance violations: 0.
+2026-12-03 00:50:21.233 INFO   [AE6290\BDC2A4] Optimizer pass #3 on board '241c351fdaff5abf07e2757d6f6cd420' was completed in 170.04 seconds with the score of 153.51 (3 unrouted and 0 violations).
+2026-12-03 00:50:21.328 INFO   [AE6290\BDC2A4] Optimizer pass #3: optimizer score 147.35 -> 153.51 (IMPROVED, 4.1763%), router score: 993.49, incomplete connections: 3, clearance violations: 0.
+2026-12-03 00:52:37.766 INFO   [AE6290\BDC2A4] Optimizer pass #4 on board 'e52790826c83429c3800c6d8369eeda6' was completed in 136.21 seconds with the score of 148.47 (2 unrouted and 0 violations).
+2026-12-03 00:52:37.813 INFO   [AE6290\BDC2A4] Optimizer pass #4 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 153.51, incomplete connections: 3, clearance violations: 0).
+2026-12-03 00:52:37.925 INFO   [AE6290\BDC2A4] Optimizer pass #4: optimizer score 153.51 -> 148.47 (REGRESSED, -3.2831%), router score: 995.66, incomplete connections: 2, clearance violations: 0.
+2026-12-03 00:52:37.925 INFO   [AE6290\BDC2A4] Stopping optimizer because the improvement in this pass (0.0000%) is below the threshold (2.50%).
+2026-12-03 00:52:42.877 INFO   [AE6290\BDC2A4] Step slide: 38 of 4381 tried moves kept in 4 passes, trace length 6309.18 -> 6304.65 mm, bends 1332 -> 1320, vias 397 -> 397, incomplete connections 3 -> 3, clearance violations 0 -> 0, in 4.90 seconds using 4.84 CPU seconds.
+2026-12-03 00:52:42.993 INFO   [AE6290\BDC2A4] Optimization stage completed:. Baseline router score: 991.31, baseline optimizer score: 108.19, final router score: 993.49, final optimizer score: 158.10, completed in 388.41 seconds, using 6332.95 total CPU seconds, 3724.09 GB total allocated, and 4642.9 MB peak heap usage.
+2026-12-03 00:52:43.012 INFO   [AE6290\BDC2A4] Job 'AE6290\BDC2A4' finished with state: COMPLETED (elapsed: 9 minutes 3.05 seconds, finished at UTC: 2026-12-03T08:52:43.010535700Z).
+2026-12-03 00:52:43.034 INFO   Saving output file 'C:\Users\brett\OneDrive\Documents\MSE_Robot\pcb\control_r1\mse_control.ses' (SES)...
+2026-12-03 00:52:43.038 INFO   Successfully saved output file 'C:\Users\brett\OneDrive\Documents\MSE_Robot\pcb\control_r1\mse_control.ses' (151926 bytes).

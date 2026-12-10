@@ -1,0 +1,69 @@
+Item #,Ref Des,Qty,Manufacturer,Mfg Part #,Value,Description,Footprint,Type,Notes
+1,"C1, C7, C8, C24, C39, C45, C51, C57",8,Murata,GRM32ER71H106KA12L,10u,10 uF 50 V X7R 1210,C_1210_3225Metric,SMD,
+2,"C2, C9, C12, C13, C16, C17, C18, C19, C22, C27, C28, C29, C30, C35, C37, C38, C43, C44, C49, C50, C55, C56, C69, C70, C71",25,Samsung,CL10B104KB8NNNC,100n,100 nF 50 V X7R 0603,C_0603_1608Metric,SMD,
+3,C3,1,Samsung,CL10B224KO8NNNC,220n,220 nF 16 V X7R 0603,C_0603_1608Metric,SMD,
+4,C4,1,Samsung,CL10B473KB8NNNC,47n,47 nF 50 V X7R 0603,C_0603_1608Metric,SMD,
+5,C10,1,Samsung,CL21B225KBFNNNE,2.2u,2.2 uF 50 V X7R 0805,C_0805_2012Metric,SMD,
+6,C11,1,Samsung,CL21B475KAFNNNE,4.7u,4.7 uF 25 V X7R 0805,C_0805_2012Metric,SMD,
+7,"C14, C15, C31",3,Samsung,CL10A105KA8NNNC,1u,1 uF 25 V X5R 0603,C_0603_1608Metric,SMD,
+8,"C21, C25, C26, C32, C60",5,Samsung,CL21A106KAYNNNE,10u,10 uF 25 V X5R 0805 (5 V / 3.3 V rails only),C_0805_2012Metric,SMD,
+9,"C36, C42, C48, C54",4,Samsung,CL10B223KB8NNNC,22n,22 nF 50 V X7R 0603,C_0603_1608Metric,SMD,
+10,"C40, C46, C52, C58",4,Panasonic,EEE-FK1V101P,100u 35V,"100 uF 35 V aluminium electrolytic, 6.3 x 7.7 mm SMD",CP_Elec_6.3x7.7,SMD,
+11,"C61, C62, C63, C64, C65, C66, C67, C68",8,Samsung,CL10B102KB8NNNC,1n,1 nF 50 V X7R 0603,C_0603_1608Metric,SMD,
+12,"D1, D5",2,STMicroelectronics,SMBJ20CA-TR,SMBJ20CA,"TVS 600 W, 20 V stand-off, bidirectional, SMB",D_SMB,SMD,
+13,D2,1,STMicroelectronics,SMBJ18A-TR,SMBJ18A,"TVS 600 W, 18 V stand-off, unidirectional, SMB (cathode = VSYS)",D_SMB,SMD,
+14,"D3, D4",2,Diodes Inc,BAT54-7-F,BAT54,"Schottky 30 V 200 mA, SOT-23 (reverse-battery block for the always-on supply)",SOT-23,SMD,
+15,"D6, D7",2,Diodes Inc,B340A-13-F,B340A,"Schottky 40 V 3 A, SMA: 5 V -> Pico VSYS (OR-ed with the Pico's own USB diode, datasheet fig. 16)",D_SMA,SMD,
+16,F1,1,Keystone,3568,20A mini blade,"mini (ATM) blade fuse holder, PCB. Fuse itself (20 A mini blade, e.g. Littelfuse 0297020.WXNV) is a loose part",Fuseholder_Blade_Mini_Keystone_3568,THT,holder only - the 20 A mini blade fuse is NOT soldered (customer fits it)
+17,F2,1,Littelfuse,0154008.DR,8A,"8 A fast Nano2 fuse in OMNI-BLOK holder (replaceable, spare fuse 0451008.MRL)",Fuseholder_Littelfuse_Nano2_154x,SMD,
+18,"F3, F5",2,Littelfuse,0154005.DRT,5A slow,5 A time-lag Nano2 fuse in OMNI-BLOK holder (spare 0452005.MRL),Fuseholder_Littelfuse_Nano2_154x,SMD,
+19,F4,1,Bourns,MF-LSMF200/24X-2,2A PTC,"PTC 2.0 A hold / 4.0 A trip, 24 V, 2920",Bourns_MF-LSMF_2920,SMD,
+20,"F6, F10",2,Bourns,MF-LSMF050X-2,0.5A PTC,"PTC 0.5 A hold / 1.0 A trip, 60 V, 2920 (encoder supply)",Bourns_MF-LSMF_2920,SMD,
+21,"F7, F8, F9",3,Bourns,MF-LSMF300/24X-2,3A PTC,"PTC 3.0 A hold / 5.2 A trip, 24 V, 2920",Bourns_MF-LSMF_2920,SMD,
+22,J1,1,AMASS,XT60PW-M,BATTERY XT60,"battery plug, male, right-angle PCB. PIN POLARITY TO BE CONFIRMED against the AMASS drawing (footprint step)",AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,THT,
+23,"J2, J4, J5, J8, J10, J11, J12, J13, J18, J19, J20",11,WAGO,2601-1102,DOCK,"lever terminal, 2-pole, 3.5 mm, wire parallel to board, 0.14-1.5 mm2 (26-14 AWG). Dock contact pads: 1 = + , 2 = -  (16 AWG)",TerminalBlock_WAGO_2601-1102_1x02_P3.50mm_Horizontal,THT,
+24,J3,1,WAGO,2601-1105,BUTTON,"lever terminal, 5-pole, 3.5 mm, wire parallel to board, 0.14-1.5 mm2 (26-14 AWG). Power button: 1 C (green), 2 NO (blue), 3 NC (yellow, unused), 4 LED+ (red), 5 LED- (black)",TerminalBlock_WAGO_2601-1105_1x05_P3.50mm_Horizontal,THT,
+25,J6,1,JST,SM06B-GHS-TB(LF)(SN),SEN66,"SEN66 plug: 1 VDD, 2 GND, 3 SDA, 4 SCL, 5 GND, 6 VDD (SEN6x datasheet table 17: 1=6 and 2=5 inside the sensor)",JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,SMD,
+26,J7,1,GCT,USB4105-GF-A,USB-C JETSON,"USB-C receptacle, USB 2.0 device",USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,SMD,
+27,"J14, J15, J16, J17",4,Molex,53047-0410,ENCODER 1,"encoder plug, PicoBlade 1.25 mm vertical: 1 GND (black), 2 A (yellow), 3 B (green), 4 VCC (blue) - order confirmed from Brett's photos 3 Dec; plug orientation checked with a meter at first power-up",Molex_PicoBlade_53047-0410_1x04_P1.25mm_Vertical,THT,
+28,JP1,1,Wurth,61300211121,FORCE-ON,"FORCE-ON service jumper: shunt fitted = switch on regardless of the latch (shunt is a loose part, NOT fitted)",PinHeader_1x02_P2.54mm_Vertical,THT,fit the 2-pin header; do NOT fit a jumper shunt
+29,JP2,1,Wurth,61300311121,FAN SUPPLY,"fan supply select: shunt on 1-2 = battery (VSYS), 2-3 = 5 V. Shunt is a loose part (fit before use)",PinHeader_1x03_P2.54mm_Vertical,THT,fit the 3-pin header; do NOT fit a jumper shunt
+30,"Q1, Q2",2,Texas Instruments,CSD18510Q5B,CSD18510Q5B,"N-MOSFET 40 V 0.79 mOhm, SON 5x6 (input side M1)",TI_SON-8_5x6mm_CSD18510Q5B,SMD,exposed drain pad must be soldered
+31,Q3,1,Nexperia,"2N7002,215",2N7002,N-MOSFET 60 V SOT-23 (Pico PWR_OFF -> latch clear),SOT-23,SMD,
+32,"Q4, Q5, Q6, Q7, Q8",5,Diodes Inc,DMT6007LFG-7,DMT6007LFG,"N-MOSFET 60 V 8.5 mOhm @ 4.5 V, PowerDI3333-8",Diodes_PowerDI3333-8_DMT6007LFG,SMD,exposed drain pad must be soldered
+33,R1,1,Vishay Dale,WSK25121L000FEA,1m,"1 mOhm 1 % 1 W 4-terminal shunt (battery current, low side). pads 1/4 current, 2/3 Kelvin sense (checked against the footprint)",R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm,SMD,
+34,R2,1,Vishay Dale,WSK25122L000FEA,2m,2 mOhm 1 % 1 W 4-terminal sense resistor: 50 mV / 2 mOhm = 25 A breaker,R_Shunt_Vishay_WSK2512_6332Metric_T2.21mm,SMD,
+35,R3,1,Yageo,RC0603FR-075M1L,5.1M,resistor 5.1M 1% 0603,R_0603_1608Metric,SMD,
+36,R4,1,Yageo,RC0603FR-07137KL,137k,resistor 137k 1% 0603,R_0603_1608Metric,SMD,
+37,R5,1,Yageo,RC0603FR-07162KL,162k,resistor 162k 1% 0603,R_0603_1608Metric,SMD,
+38,R6,1,Yageo,RC0603FR-0722KL,22k,resistor 22k 1% 0603,R_0603_1608Metric,SMD,
+39,"R7, R11, R13, R14, R16, R17, R27, R80, R82, R83, R85, R86, R88, R89, R91",15,Yageo,RC0603FR-07100KL,100k,resistor 100k 1% 0603,R_0603_1608Metric,SMD,
+40,"R8, R61, R63, R65, R67, R69, R71, R73, R75",9,Yageo,RC0603FR-071KL,1k,resistor 1k 1% 0603 (always-on supply: limits surge into U2),R_0603_1608Metric,SMD,
+41,"R9, R12, R19, R21, R22, R30, R33, R60, R62, R64, R66, R68, R70, R72, R74",15,Yageo,RC0603FR-0710KL,10k,resistor 10k 1% 0603,R_0603_1608Metric,SMD,
+42,R10,1,Yageo,RC0603FR-071ML,1M,resistor 1M 1% 0603 (holds the switch off if the latch is missing),R_0603_1608Metric,SMD,
+43,R15,1,Yageo,RC0603FR-07100RL,100,resistor 100 1% 0603,R_0603_1608Metric,SMD,
+44,R18,1,Yageo,RC0603FR-0720KL,20k,resistor 20k 1% 0603,R_0603_1608Metric,SMD,
+45,"R20, R31",2,Yageo,RC0603JR-070RL,0,0 ohm link 0603 (cut / remove to isolate),R_0603_1608Metric,SMD,
+46,"R23, R24",2,Yageo,RC0603FR-075K1L,5.1k,resistor 5.1k 1% 0603,R_0603_1608Metric,SMD,
+47,R26,1,Yageo,RC0603FR-0768KL,68k,resistor 68k 1% 0603,R_0603_1608Metric,SMD,
+48,"R28, R29",2,Yageo,RC0603FR-0710RL,10,resistor 10 1% 0603,R_0603_1608Metric,SMD,
+49,"R38, R44, R50, R56",4,Yageo,RC0603FR-073K65L,3.65k,resistor 3.65k 1% 0603 (ITRIP = 3.3 V / (3.65 k x 450 uA/A) = 2.0 A),R_0603_1608Metric,SMD,
+50,"R81, R84, R87, R90",4,Yageo,RC0603FR-0722RL,22,resistor 22 1% 0603,R_0603_1608Metric,SMD,
+51,U1,1,Analog Devices,LTC4368IMS-1#PBF,LTC4368IMS-1,"UV/OV/reverse protection controller, bidirectional breaker (-1 = -50 mV reverse threshold)",MSOP-10_3x3mm_P0.5mm,SMD,"must be the -1 version (LTC4368IMS-1), not -2"
+52,U2,1,Texas Instruments,TPS70933DBVR,TPS70933,"3.3 V 150 mA LDO, 30 V in, 1 uA Iq. EN left open = enabled (datasheet table 5-1; EN max 6.5 V)",SOT-23-5,SMD,
+53,U3,1,Texas Instruments,SN74LVC2G17DBVR,74LVC2G17,dual Schmitt-trigger buffer (clean edges into the flip-flop),SOT-23-6,SMD,
+54,U4,1,Texas Instruments,SN74LVC1G74DCUR,74LVC1G74,D flip-flop = power latch (only /PRE and /CLR used),VSSOP-8_2.3x2mm_P0.5mm,SMD,
+55,U5,1,Texas Instruments,LM74700QDBVRQ1,LM74700-Q1,"ideal diode controller, EN tied to ANODE (always on when docked)",SOT-23-6,SMD,
+56,U8,1,Diodes Inc,AP2112K-3.3TRG1,AP2112K-3.3,3.3 V 600 mA LDO for the SEN66,SOT-23-5,SMD,
+57,U9,1,Raspberry Pi,SC0915,Pico,"Raspberry Pi Pico (RP2040), reflow-soldered as a castellated module; micro-USB stays usable at the board edge",RaspberryPi_Pico_SMD,SMD,"reflow as a castellated SMT module (Raspberry Pi Pico, no headers). Leave unprogrammed."
+58,U10,1,Texas Instruments,TCA9534PWR,TCA9534,"8-bit I2C I/O expander, address 0x20",TSSOP-16_4.4x5mm_P0.65mm,SMD,
+59,U11,1,Texas Instruments,INA226AIDGSR,INA226,"current / voltage / power monitor, address 0x40 (A0 = A1 = GND). Low-side: IN+ = GND side of R1",MSOP-10_3x3mm_P0.5mm,SMD,
+60,"U12, U13, U14, U15",4,Texas Instruments,DRV8874PWPR,DRV8874,"motor 1 H-bridge: PMODE high = PWM mode, IMODE GND = fixed off-time + auto retry",TI_PWP0016J_HTSSOP-16_ThermalVias,SMD,exposed thermal pad must be soldered (thermal vias under it)
+61,"U16, U17",2,Texas Instruments,SN74LVC14APWR,74LVC14A,"hex Schmitt inverter, 5 V tolerant inputs at 3.3 V supply (encoders 1-3)",TSSOP-14_4.4x5mm_P0.65mm,SMD,
+62,U18,1,Texas Instruments,SN74AHCT125PWR,74AHCT125,"quad buffer at 5 V: 3.3 V logic in, 5 V gate drive out",TSSOP-14_4.4x5mm_P0.65mm,SMD,
+63,U19,1,STMicroelectronics,USBLC6-2SC6,USBLC6-2SC6,USB ESD protection,SOT-23-6,SMD,
+
+NOT FITTED (footprint only)
+DNP,R25,0,Yageo,RC0603JR-070RL,0,0 ohm link 0603 (cut / remove to isolate),R_0603_1608Metric,-,DO NOT FIT / DO NOT BUY
+DNP,U6,0,Pololu,D36V50F5 (#4091),D36V50F5,5 V 5.5 A step-down module. NOT FITTED by PCBWay: Brett's team solders it on its header pins (solder all 12),Pololu_D36V50Fx,-,DO NOT FIT / DO NOT BUY (customer fits)
+DNP,U7,0,Pololu,S13V25F12 (#4984),S13V25F12,12 V 2.5 A step-up/down module (LiDAR only). NOT FITTED by PCBWay: hand-soldered on its 5-pin header,Pololu_S13V25Fx,-,DO NOT FIT / DO NOT BUY (customer fits)

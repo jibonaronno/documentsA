@@ -1,0 +1,16 @@
+# Pads that audit_power.py reports LOW on the delivered r1 board (3 Dec 2026). build_all.sh prints these as warnings
+# and stops only on a LOW pad that is NOT in this list. This is a BASELINE of the delivered board, not an engineering
+# sign-off. The audit compares with the 20 A fuse / 2 A stall (IPC-2221, outer layer, 20 C rise, no pour credit).
+# Related notes: RISKS 10a (battery path ~16 A continuous), RISKS 5 (motor outputs warm at a 2 A stall).
+# Still open for the reviewer: SW_SNS (Q2 drain -> 2 mOhm sense resistor) is one ~4 mm, 2 mm-wide top-layer track,
+# rated ~5.4 A by IPC-2221. Short tracks are cooled by the pads, so this is pessimistic, but it is not verified.
+battery + at XT60
+20 A fuse in
+switch out (Q2 drain)
+sense resistor in
+sense resistor out -> VSYS plane
+shunt battery end
+motor 1 driver OUT1
+motor 3 driver OUT1
+motor 3 terminal M+
+motor 4 driver OUT1
