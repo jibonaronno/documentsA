@@ -219,6 +219,29 @@ row(enc_c[0:4], 66.5, 68.2, 1.6, 0, 90, "B")
 row(enc_r[8:16], 66.5, 71.6, 1.6, 0, 90, "B")
 row(enc_c[4:8], 66.5, 75.0, 1.6, 0, 90, "B")
 
+# ------------------------------------------------------------------ owner's KiCad GUI moves (10-11 Dec 2026), copied back into source
+# Positions/rotations/sides read from 1_KiCad_project/mse_control.kicad_pcb (DRC 0 errors on 11 Dec 2026).
+# These override the rows above. The GUI hand tracks to these parts are NOT in TRACKS yet; the saved
+# autorouter result (mse_control_pass2.ses) was made for the old spots, so a rebuild needs a re-route/patch.
+for ref, x, y, rot, side in (
+    ("D3",  82.042, 61.341,   0, "B"),
+    ("C12", 78.613, 58.928, 180, "B"),
+    ("C13", 65.913, 61.341,  90, "B"),
+    ("R9",  57.35,  56.4,   -90, "B"),
+    ("C17", 23.241, 47.117,   0, "F"),
+    ("C25", 61.722, 88.011,   0, "F"),
+    ("C61", 82.169, 64.77,  -90, "B"),
+    ("C64", 71.882, 68.2,    90, "B"),
+    ("R50", 90.043, 55.65,   90, "B"),     # moved from the top side to the bottom side in the GUI
+    ("R65", 75.565, 64.8,    90, "B"),
+    ("R66", 77.216, 64.8,    90, "B"),
+    ("R67", 79.502, 64.8,    90, "B"),
+    ("R70", 70.358, 71.628,  90, "B"),
+    ("R71", 71.1,   79.7,   180, "B"),
+    ("R72", 72.009, 71.6,    90, "B"),
+):
+    at(ref, x, y, rot, side)
+
 # ====================================================================== hand-drawn power copper (locked; the autorouter keeps off it)
 # (net, layer, width, [points])   points may be "REF.PAD"
 TRACKS = []

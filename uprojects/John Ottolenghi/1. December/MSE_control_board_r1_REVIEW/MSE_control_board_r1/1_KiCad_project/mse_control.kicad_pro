@@ -264,7 +264,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "r1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -886,13 +886,18 @@
       {
         "filename": "mse_control.kicad_sch",
         "name": "mse_control",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "b23cc5cc-e80a-517c-8a0f-1dfe178cc246"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "b23cc5cc-e80a-517c-8a0f-1dfe178cc246",
+      "mse_control"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
